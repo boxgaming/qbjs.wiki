@@ -1,14 +1,120 @@
 QBJS supports a large subset of the QBasic and QB64 syntax as well as native support for the GX API.  
 The following standard keywords are currently supported: [Supported Keywords](Supported-Keywords).
 
-Current limitations include:
-* Variables must be declared with a DIM/REDIM statement
-  * STATIC variables are not currently supported.
-* All mathematical operators are supported with the exception of the integer division operator ( \\ )
-* All conditional operations are supported with the exception of XOR
-* All data types including custom TYPEs are supported with the exception of the following:
-  * Fixed length strings are not supported (String*n)
-  * QB64 data types
-    * _BIT type with specific length (_BIT*n)
-    * _MEM data type is not supported
-* QB64 precompiler directives (e.g. $Include, $Checking) are currently ignored
+## QBasic Compatibility
+Much effort has been made to allow QBJS to be as compatible as possible with applications built with classic QBasic and QB64. At the same time the goal is to allow access to powerful features of the browser's javascript engine.  In an effort to balance these goals the following differences exist between QBJS and QBasic/QB64.
+
+## Variable Declaration
+All variables must be declared with a DIM or REDIM statement. Errors will occur if a variable is referenced before it is declared.  
+Static variables are not currently supported but this is planned.
+
+## Data Types
+All data types from QBasic and QB64 (including custom types) are supported with the exception of the following:
+* Fixed length strings (String*n)
+* _BIT type with specific length (_BIT*n)
+* _MEM data type
+
+QBJS takes advantage of the fact that the underlying Javascript runtime is not strongly typed.  This allows for a more flexible variable assignment than would have been allowed in traditional QBasic.  For example, the following is valid in QBJS, but would cause an error in traditional QBasic:
+```vb
+Dim a As Integer
+a = 3
+Print a
+
+a = "test"
+Print a
+```
+
+## Pass by Value
+With traditional QBasic, values passed as arguments to functions and subs are passed by reference.  Any changes made to those values in the method will be reflected in the variable which was passed after the method execution has completed.  Consider the following example:
+```vb
+Dim x as Integer
+x = 3
+Print "result: "; Increment(x)
+Print "x:      "; x
+
+Function Increment (n as Integer)
+    n = n + 1
+    Increment = n
+End Function
+```
+In QBasic/QB64 this would output:
+```
+result: 4
+x:      4
+```
+However, in QBJS the result would be:
+```
+result: 4
+x:      3
+```
+To be more precise, what is passed by value in QBJS is the _pointer_ to the original value.  This means that while assigning the variable to a new value will not affect the value of the original variable (as shown above), if the value passed as the method argument is a complex variable (i.e. a custom type or array) and an element of that variable is modified, the change will be also reflected in the original variable.  For example:
+```vb
+Type Position
+    x As Integer
+    y As Integer
+End Type
+
+Dim testPos As Position
+testPos.x = 35
+testPos.y = 45
+
+UpdatePosition testPos
+
+Print "x: "; testPos.x
+Print "y: "; testPos.y
+
+Sub UpdatePosition (p As Position)
+    p.x = p.x * 2
+    p.y = p.y + 10
+End Sub
+```
+If executed in QBasic/QB64 or QBJS, the result will be the same:
+```
+x: 70
+y: 55
+```
+However, if we alter this example slightly to assign a new value to the p variable like so:
+```
+Type Position
+    x As Integer
+    y As Integer
+End Type
+
+Dim testPos As Position
+testPos.x = 35
+testPos.y = 45
+
+UpdatePosition testPos
+
+Print "x: "; testPos.x
+Print "y: "; testPos.y
+
+Sub UpdatePosition (p As Position)
+    Dim p1 As Position
+    p1.x = p.x * 2
+    p1.y = p.y + 10
+    p = p1
+End Sub
+```
+We will see the same result as above when executed with QBasic/QB64.  However, in QBJS, because we reassigned what p was pointing to in the UpdatePosition function, this results in the original values being printed in the program output:
+```
+x: 35
+y: 45
+```
+
+## Operators
+* All mathematical operators are supported with the exception of the integer division operator ( \\ ).
+* All logical operations are supported with the exception of XOR
+
+## Metacommands
+QBasic and QB64 support a number of metacommands prefixed with '$' (e.g. $Include, $Dynamic). All metacommands are currently ignored by QBJS with one exception.  Any content included between the $If Javascript...$End If will be evaluated as native javascript.
+```
+Dim n as Integer
+Input "Enter a number: ", n
+If n > 8 Then
+    $IF Javascript
+        alert("That number is too large");
+    $End If
+End If
+```
+Full support of the $If, $ElseIf, $Else and $Include metacommands is planned for future inclusion.
