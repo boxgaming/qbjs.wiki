@@ -12,8 +12,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Color](https://wiki.qb64.org/wiki/COLOR)|Partial|Only supports colors defined with RGB/RGB32 at present|
 |[Command$](https://wiki.qb64.org/wiki/COMMAND$)|Limited|Always returns an empty string|
 |[Cos](https://wiki.qb64.org/wiki/COS)|Full||
-|[Dim](https://wiki.qb64.org/wiki/DIM)|Partial|"Dim As [Type]" syntax is the best supported option currently|
-|[ReDim](https://wiki.qb64.org/wiki/REDIM)|Partial|"ReDim As [Type]" syntax is the best supported option currently|
+|[Dim](https://wiki.qb64.org/wiki/DIM)|Full||
+|[ReDim](https://wiki.qb64.org/wiki/REDIM)|Full||
 |[Do...Loop](https://wiki.qb64.org/wiki/DO...LOOP)|Full||
 |[End](https://wiki.qb64.org/wiki/END)|Partial|Optional return code parameter is ignored|
 |[Exit](https://wiki.qb64.org/wiki/EXIT)|Full||
