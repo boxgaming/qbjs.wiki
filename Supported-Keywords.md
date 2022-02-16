@@ -1,37 +1,8 @@
 The following table lists the QBasic and QB64 keywords that are currently supported by QBJS. If not listed here then the assumption can be made that the keyword is not supported.  This page will be updated as additional keyword support is added.
 
+## QBasic 4.5 Keywords
 |Keyword|Support|Notes|
 |-------|--------|--------|
-|[_Alpha32](https://wiki.qb64.org/wiki/ALPHA32)|Full||
-|[_Blue](https://wiki.qb64.org/wiki/BLUE)|Partial|Optional imageHandle parameter is not supported|
-|[_Blue32](https://wiki.qb64.org/wiki/BLUE32)|Full||
-|[_Continue](https://wiki.qb64.org/wiki/CONTINUE)|Full||
-|[_Delay](https://wiki.qb64.org/wiki/DELAY)|Full||
-|[_FontWidth](https://wiki.qb64.org/wiki/FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
-|[_Green](https://wiki.qb64.org/wiki/GREEN)|Partial|Optional imageHandle parameter is not supported|
-|[_Green32](https://wiki.qb64.org/wiki/GREEN32)|Full||
-|[_Height](https://wiki.qb64.org/wiki/HEIGHT)|Full||
-|[InStrRev](https://wiki.qb64.org/wiki/INSTRREV)|Full||
-|[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Limited|At present this is really just an arbitrary sleep|
-|[_KeyDown](https://wiki.qb64.org/wiki/KEYDOWN)|Limited|See [[GXKeyDown]]|
-|[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop. See [[GXKeyDown]]|
-|[_MouseButton](https://wiki.qb64.org/wiki/MOUSEINPUT)|Full||
-|[_MouseInput](https://wiki.qb64.org/wiki/MOUSEINPUT)|Partial|Not currently detecting scroll wheel events.|
-|[_MouseX](https://wiki.qb64.org/wiki/MOUSEX)|Full||
-|[_MouseY](https://wiki.qb64.org/wiki/MOUSEY)|Full||
-|[_NewImage](https://wiki.qb64.org/wiki/NEWIMAGE)|Limited|Only used presently for establishing custom screen sizes|
-|[_Pi](https://wiki.qb64.org/wiki/PI)|Full||
-|[_PrintString](https://wiki.qb64.org/wiki/PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
-|[_PrintWidth](https://wiki.qb64.org/wiki/PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
-|[_RGB](https://wiki.qb64.org/wiki/RGB)|Partial|The optional imageHandle parameter is not supported|
-|[_Red](https://wiki.qb64.org/wiki/RED)|Partial|The optional imageHandle parameter is not supported|
-|[_Red32](https://wiki.qb64.org/wiki/RED32)|Full||
-|[_RGB32](https://wiki.qb64.org/wiki/RGB32)|Full||
-|[_Round](https://wiki.qb64.org/wiki/ROUND)|Full||
-|[_ScreenExists](https://wiki.qb64.org/wiki/SCREENEXISTS)|Limited|Always returns true|
-|[_Title](https://wiki.qb64.org/wiki/TITLE)|Full||
-|[_Trim](https://wiki.qb64.org/wiki/TRIM)|Full||
-|[_Width](https://wiki.qb64.org/wiki/WIDTH)|Full||
 |[Abs](https://wiki.qb64.org/wiki/ABS)|Full||
 |[Asc](https://wiki.qb64.org/wiki/ASC)|Full||
 |[Atn](https://wiki.qb64.org/wiki/ATN)|Full||
@@ -81,3 +52,37 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[UCase$](https://wiki.qb64.org/wiki/UCASE$)|Full||
 |[Val](https://wiki.qb64.org/wiki/VAL)|Full||
 |[While...WEnd](https://wiki.qb64.org/wiki/WHILE...WEND)|Full||
+
+## QB64 Keywords
+|Keyword|Support|Notes|
+|-------|--------|--------|
+|[_Alpha32](https://wiki.qb64.org/wiki/ALPHA32)|Full||
+|[_Blue](https://wiki.qb64.org/wiki/BLUE)|Partial|Optional imageHandle parameter is not supported|
+|[_Blue32](https://wiki.qb64.org/wiki/BLUE32)|Full||
+|[_Continue](https://wiki.qb64.org/wiki/CONTINUE)|Full||
+|[_Delay](https://wiki.qb64.org/wiki/DELAY)|Full||
+|[_FontWidth](https://wiki.qb64.org/wiki/FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
+|[_Green](https://wiki.qb64.org/wiki/GREEN)|Partial|Optional imageHandle parameter is not supported|
+|[_Green32](https://wiki.qb64.org/wiki/GREEN32)|Full||
+|[_Height](https://wiki.qb64.org/wiki/HEIGHT)|Full||
+|[InStrRev](https://wiki.qb64.org/wiki/INSTRREV)|Full||
+|[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Limited|At present this is really just an arbitrary sleep|
+|[_KeyDown](https://wiki.qb64.org/wiki/KEYDOWN)|Limited|See [[GXKeyDown]]|
+|[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop. See [[GXKeyDown]]|
+|[_MouseButton](https://wiki.qb64.org/wiki/MOUSEINPUT)|Full||
+|[_MouseInput](https://wiki.qb64.org/wiki/MOUSEINPUT)|Partial|Not currently detecting scroll wheel events.|
+|[_MouseX](https://wiki.qb64.org/wiki/MOUSEX)|Full||
+|[_MouseY](https://wiki.qb64.org/wiki/MOUSEY)|Full||
+|[_NewImage](https://wiki.qb64.org/wiki/NEWIMAGE)|Limited|Only used presently for establishing custom screen sizes|
+|[_Pi](https://wiki.qb64.org/wiki/PI)|Full||
+|[_PrintString](https://wiki.qb64.org/wiki/PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
+|[_PrintWidth](https://wiki.qb64.org/wiki/PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
+|[_RGB](https://wiki.qb64.org/wiki/RGB)|Partial|The optional imageHandle parameter is not supported|
+|[_Red](https://wiki.qb64.org/wiki/RED)|Partial|The optional imageHandle parameter is not supported|
+|[_Red32](https://wiki.qb64.org/wiki/RED32)|Full||
+|[_RGB32](https://wiki.qb64.org/wiki/RGB32)|Full||
+|[_Round](https://wiki.qb64.org/wiki/ROUND)|Full||
+|[_ScreenExists](https://wiki.qb64.org/wiki/SCREENEXISTS)|Limited|Always returns true|
+|[_Title](https://wiki.qb64.org/wiki/TITLE)|Full||
+|[_Trim](https://wiki.qb64.org/wiki/TRIM)|Full||
+|[_Width](https://wiki.qb64.org/wiki/WIDTH)|Full||
