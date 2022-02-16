@@ -25,7 +25,7 @@ Print a
 ```
 
 ## Pass by Value
-With traditional QBasic, values passed as arguments to functions and subs are passed by reference.  Any changes made to those values in the method will be reflected in the variable which was passed after the method execution has completed.  Consider the following example:
+With traditional QBasic, values passed as arguments to functions and subs are passed by reference by default.  Any changes made to those values in the method will be reflected in the variable which was passed after the method execution has completed.  In QBJS, however, all values are passed by value.  Consider the following example:
 ```vb
 Dim x as Integer
 x = 3
@@ -74,7 +74,7 @@ x: 70
 y: 55
 ```
 However, if we alter this example slightly to assign a new value to the p variable like so:
-```
+```vb
 Type Position
     x As Integer
     y As Integer
