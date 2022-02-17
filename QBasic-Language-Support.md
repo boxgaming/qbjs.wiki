@@ -106,6 +106,17 @@ y: 45
 * All mathematical operators are supported with the exception of the integer division operator ( \\ ).
 * All logical operations are supported with the exception of XOR
 
+## Associative Arrays
+In addition to support for standard QBasic arrays, QBJS also provides the ability to create associative arrays, also called hashtable, map, or dictionary.
+```
+Dim stnames(0) As String
+stnames("CA") = "California"
+stnames("NY") = "New York"
+stnames("KY") = "Kentucky" 
+
+Print "Name: "; stnames("KY")
+```
+
 ## Metacommands
 QBasic and QB64 support a number of metacommands prefixed with '$' (e.g. $Include, $Dynamic). All metacommands are currently ignored by QBJS with one exception.  Any content included between the $If Javascript...$End If will be evaluated as native javascript.
 ```
