@@ -21,18 +21,18 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Fix](https://wiki.qb64.org/wiki/FIX)|Full||
 |[For...Next](https://wiki.qb64.org/wiki/FOR...NEXT)|Full||
 |[If...Then](https://wiki.qb64.org/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"|
-|[Input](https://wiki.qb64.org/wiki/INPUT)|Partial|No support for prompts or multiple input variables|
+|[Input](https://wiki.qb64.org/wiki/INPUT)|Full||
 |[InStr](https://wiki.qb64.org/wiki/INSTR)|Full||
 |[Int](https://wiki.qb64.org/wiki/INT)|Full||
 |[Left$](https://wiki.qb64.org/wiki/LEFT$)|Full||
 |[LCase$](https://wiki.qb64.org/wiki/LCASE$)|Full||
 |[Len](https://wiki.qb64.org/wiki/LEN)|Full||
 |[Line](https://wiki.qb64.org/wiki/LINE)|Partial|No support for dashed/dotted line patterns|
-|[Line Input](https://wiki.qb64.org/wiki/LINE_INPUT)|Partial|No support for optional prompt|
+|[Line Input](https://wiki.qb64.org/wiki/LINE_INPUT)|Full||
 |[Locate](https://wiki.qb64.org/wiki/LOCATE)|Partial|Only monotype font 16 supported at present|
 |[LTrim$](https://wiki.qb64.org/wiki/LTRIM$)|Full||
 |[Mid$](https://wiki.qb64.org/wiki/MID)|Full||
-|[Print](https://wiki.qb64.org/wiki/PRINT)|Partial|Only simple screen print statements. No support for line break prevention (;) or comma-separated lists of print values. No file handle support|
+|[Print](https://wiki.qb64.org/wiki/PRINT)|Partial|No file handle support|
 |[PSet](https://wiki.qb64.org/wiki/PSET)|Full||
 |[Right$](https://wiki.qb64.org/wiki/RIGHT$)|Full||
 |[RTrim$](https://wiki.qb64.org/wiki/RTRIM$)|Full||
@@ -66,7 +66,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Green32](https://wiki.qb64.org/wiki/GREEN32)|Full||
 |[_Height](https://wiki.qb64.org/wiki/HEIGHT)|Full||
 |[InStrRev](https://wiki.qb64.org/wiki/INSTRREV)|Full||
-|[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Limited|At present this is really just an arbitrary sleep|
+|[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Full||
 |[_KeyDown](https://wiki.qb64.org/wiki/KEYDOWN)|Limited|See [[GXKeyDown]]|
 |[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop. See [[GXKeyDown]]|
 |[_MouseButton](https://wiki.qb64.org/wiki/MOUSEINPUT)|Full||
