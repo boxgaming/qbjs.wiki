@@ -21,15 +21,17 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Fix](https://wiki.qb64.org/wiki/FIX)|Full||
 |[For...Next](https://wiki.qb64.org/wiki/FOR...NEXT)|Full||
 |[If...Then](https://wiki.qb64.org/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"|
+|[InKey$](https://wiki.qb64.org/wiki/INKEY)|Full||
 |[Input](https://wiki.qb64.org/wiki/INPUT)|Full||
 |[InStr](https://wiki.qb64.org/wiki/INSTR)|Full||
 |[Int](https://wiki.qb64.org/wiki/INT)|Full||
-|[Left$](https://wiki.qb64.org/wiki/LEFT$)|Full||
 |[LCase$](https://wiki.qb64.org/wiki/LCASE$)|Full||
+|[Left$](https://wiki.qb64.org/wiki/LEFT$)|Full||
 |[Len](https://wiki.qb64.org/wiki/LEN)|Full||
 |[Line](https://wiki.qb64.org/wiki/LINE)|Partial|No support for dashed/dotted line patterns|
 |[Line Input](https://wiki.qb64.org/wiki/LINE_INPUT)|Full||
 |[Locate](https://wiki.qb64.org/wiki/LOCATE)|Partial|Only monotype font 16 supported at present|
+|[Log](https://wiki.qb64.org/wiki/LOG)|Full||
 |[LTrim$](https://wiki.qb64.org/wiki/LTRIM$)|Full||
 |[Mid$](https://wiki.qb64.org/wiki/MID)|Full||
 |[Print](https://wiki.qb64.org/wiki/PRINT)|Partial|No file handle support|
@@ -56,19 +58,22 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QB64 Keywords
 |Keyword|Support|Notes|
 |-------|--------|--------|
+|[_Alpha](https://wiki.qb64.org/wiki/ALPHA)|Partial|Optional imageHandle parameter is not supported|
 |[_Alpha32](https://wiki.qb64.org/wiki/ALPHA32)|Full||
+|[_Atan2](https://wiki.qb64.org/wiki/ATAN2)|Full||
 |[_Blue](https://wiki.qb64.org/wiki/BLUE)|Partial|Optional imageHandle parameter is not supported|
 |[_Blue32](https://wiki.qb64.org/wiki/BLUE32)|Full||
 |[_Continue](https://wiki.qb64.org/wiki/CONTINUE)|Full||
 |[_Delay](https://wiki.qb64.org/wiki/DELAY)|Full||
+|[_FontHeight](https://wiki.qb64.org/wiki/FONTHEIGHT)|Partial|Only monotype default font 16 supported at present|
 |[_FontWidth](https://wiki.qb64.org/wiki/FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
 |[_Green](https://wiki.qb64.org/wiki/GREEN)|Partial|Optional imageHandle parameter is not supported|
 |[_Green32](https://wiki.qb64.org/wiki/GREEN32)|Full||
 |[_Height](https://wiki.qb64.org/wiki/HEIGHT)|Full||
-|[InStrRev](https://wiki.qb64.org/wiki/INSTRREV)|Full||
-|[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Full||
+|[_InStrRev](https://wiki.qb64.org/wiki/INSTRREV)|Full||
 |[_KeyDown](https://wiki.qb64.org/wiki/KEYDOWN)|Limited|See [[GXKeyDown]]|
 |[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop. See [[GXKeyDown]]|
+|[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Full||
 |[_MouseButton](https://wiki.qb64.org/wiki/MOUSEINPUT)|Full||
 |[_MouseInput](https://wiki.qb64.org/wiki/MOUSEINPUT)|Partial|Not currently detecting scroll wheel events.|
 |[_MouseX](https://wiki.qb64.org/wiki/MOUSEX)|Full||
@@ -77,9 +82,9 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Pi](https://wiki.qb64.org/wiki/PI)|Full||
 |[_PrintString](https://wiki.qb64.org/wiki/PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
 |[_PrintWidth](https://wiki.qb64.org/wiki/PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
-|[_RGB](https://wiki.qb64.org/wiki/RGB)|Partial|The optional imageHandle parameter is not supported|
 |[_Red](https://wiki.qb64.org/wiki/RED)|Partial|The optional imageHandle parameter is not supported|
 |[_Red32](https://wiki.qb64.org/wiki/RED32)|Full||
+|[_RGB](https://wiki.qb64.org/wiki/RGB)|Partial|The optional imageHandle parameter is not supported|
 |[_RGB32](https://wiki.qb64.org/wiki/RGB32)|Full||
 |[_Round](https://wiki.qb64.org/wiki/ROUND)|Full||
 |[_ScreenExists](https://wiki.qb64.org/wiki/SCREENEXISTS)|Limited|Always returns true|
