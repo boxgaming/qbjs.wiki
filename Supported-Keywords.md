@@ -71,8 +71,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Green32](https://wiki.qb64.org/wiki/GREEN32)|Full||
 |[_Height](https://wiki.qb64.org/wiki/HEIGHT)|Full||
 |[_InStrRev](https://wiki.qb64.org/wiki/INSTRREV)|Full||
-|[_KeyDown](https://wiki.qb64.org/wiki/KEYDOWN)|Limited|See [[GXKeyDown]]|
-|[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop. See [[GXKeyDown]]|
+|[_KeyDown](https://wiki.qb64.org/wiki/KEYDOWN)|Limited|See [GXKeyDown](https://github.com/boxgaming/gx/wiki/GXKeyDown)|
+|[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop. See [GXKeyDown](https://github.com/boxgaming/gx/wiki/GXKeyDown)|
 |[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Full||
 |[_MouseButton](https://wiki.qb64.org/wiki/MOUSEINPUT)|Full||
 |[_MouseInput](https://wiki.qb64.org/wiki/MOUSEINPUT)|Partial|Not currently detecting scroll wheel events.|
