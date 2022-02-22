@@ -20,6 +20,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Exp](https://wiki.qb64.org/wiki/EXP)|Full||
 |[Fix](https://wiki.qb64.org/wiki/FIX)|Full||
 |[For...Next](https://wiki.qb64.org/wiki/FOR...NEXT)|Full||
+|[Function](https://wiki.qb64.org/wiki/FUNCTION)|Full||
 |[If...Then](https://wiki.qb64.org/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"|
 |[InKey$](https://wiki.qb64.org/wiki/INKEY)|Partial|Non-printable key values do not match standard QBasic values. Control keys upper byte character codes are not being set.|
 |[Input](https://wiki.qb64.org/wiki/INPUT)|Full||
@@ -46,6 +47,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Sleep](https://wiki.qb64.org/wiki/SLEEP)|Full||
 |[Sqr](https://wiki.qb64.org/wiki/SQR)|Full||
 |[Str$](https://wiki.qb64.org/wiki/STR$)|Full||
+|[Sub](https://wiki.qb64.org/wiki/SUB)|Full||
 |[Swap](https://wiki.qb64.org/wiki/SWAP)|Full||
 |[System](https://wiki.qb64.org/wiki/SYSTEM)|Partial|Optional return code parameter is ignored|
 |[Tan](https://wiki.qb64.org/wiki/TAN)|Full||
