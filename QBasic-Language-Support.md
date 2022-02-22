@@ -7,7 +7,7 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 ### Differences from QBasic
 * All variables must be declared
 * Subs and function parameters are [pass by value](#pass-by-value) instead of pass by reference
-* Goto and GoSub are not supported
+* Goto, GoSub and labels are not supported
 * Bitwise operators are unsupported at present
 * Integer division operator is unsupported at present
 * Logical XOR operator is unsupported at present
@@ -18,18 +18,22 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * Functions do not require type suffix to return non-single values
 * QBJS takes advantage of [weak typing](#flexible-typing)
 * Support for [associative arrays](#associative-arrays) (i.e. hashtable, dictionary)
+* [Inline javascript](#metacommands)
 
 ### Known Issues
-_This list enumerates outstanding, known issues with the current live release and will be updated as updates are made to the system.  This is focused on issues with currently implemented features.  Planned new functionality and features will be maintained on the [[Roadmap]] page._
-* Keywords that perform a system wait or sleep (_Delay, _Limit, Sleep) do not work correctly when called from a Sub or Function
+* Keywords that perform a system wait or sleep (_Delay, _Limit, Sleep) do not wait correctly when called from a Sub.  
+The behavior is as expected when run from the main code block.
+* Keywords that perform a system wait (_Delay, _Limit, Sleep, Print, Input, Line Input) error when called from a Function
 * Declaring arrays
   * (x To y) syntax not supported at present (e.g. Dim myArray(0 To 10))
-  * Array declaration
+  * Multi-dimensional arrays are not initialized correctly unless using the "Dim As Type" format (e.g. Dim As Integer myArray(10, 20))
 * Single-line If/Then/Else statements are not converted correctly at present
 * If/Then statements with ":" to combine additional lines do not work correctly at present
 * Code editor
   * Syntax highlighting rules are incomplete.
   * Indentation rules do not work correctly for combined line statements.  This would include single-line IF/THEN statements as well as lines combined with ":".
+
+_**NOTE**: This list enumerates outstanding, known issues with the current live release and will be updated as updates are made to the system.  This is focused on issues with currently implemented features.  Planned new functionality and features will be maintained on the [[Roadmap]] page.  Known issues for specific keywords are indicated on the [[Supported Keywords]] page._
 
 
 ## Variable Declaration
