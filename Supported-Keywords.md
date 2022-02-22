@@ -21,7 +21,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Fix](https://wiki.qb64.org/wiki/FIX)|Full||
 |[For...Next](https://wiki.qb64.org/wiki/FOR...NEXT)|Full||
 |[If...Then](https://wiki.qb64.org/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"|
-|[InKey$](https://wiki.qb64.org/wiki/INKEY)|Full||
+|[InKey$](https://wiki.qb64.org/wiki/INKEY)|Partial|Non-printable key values do not match standard QBasic values. Control keys upper byte character codes are not being set.|
 |[Input](https://wiki.qb64.org/wiki/INPUT)|Full||
 |[InStr](https://wiki.qb64.org/wiki/INSTR)|Full||
 |[Int](https://wiki.qb64.org/wiki/INT)|Full||
