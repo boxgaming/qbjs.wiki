@@ -21,7 +21,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Fix](https://wiki.qb64.org/wiki/FIX)|Full||
 |[For...Next](https://wiki.qb64.org/wiki/FOR...NEXT)|Full||
 |[Function](https://wiki.qb64.org/wiki/FUNCTION)|Full||
-|[If...Then](https://wiki.qb64.org/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"|
+|[If...Then](https://wiki.qb64.org/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"<br/>Single-line If/Then/Else statements are not supported at present <br/>If/Then statements with ":" to combine additional lines are not supported at present
 |[InKey$](https://wiki.qb64.org/wiki/INKEY)|Partial|Non-printable key values do not match standard QBasic values. Control keys upper byte character codes are not being set.|
 |[Input](https://wiki.qb64.org/wiki/INPUT)|Full||
 |[InStr](https://wiki.qb64.org/wiki/INSTR)|Full||
@@ -73,8 +73,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Green32](https://wiki.qb64.org/wiki/GREEN32)|Full||
 |[_Height](https://wiki.qb64.org/wiki/HEIGHT)|Full||
 |[_InStrRev](https://wiki.qb64.org/wiki/INSTRREV)|Full||
-|[_KeyDown](https://wiki.qb64.org/wiki/KEYDOWN)|Limited|See [GXKeyDown](https://github.com/boxgaming/gx/wiki/GXKeyDown)|
-|[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop. See [GXKeyDown](https://github.com/boxgaming/gx/wiki/GXKeyDown)|
+|[_KeyDown](https://wiki.qb64.org/wiki/KEYDOWN)|Limited|Returned values only match QB64 key codes for 0-9 and uppercase A-Z at present. <br/>See [GXKeyDown](https://github.com/boxgaming/gx/wiki/GXKeyDown)|
+|[_KeyHit](https://wiki.qb64.org/wiki/KEYHIT)|None|Always returns 0 - really only here for existing games that are using any keypress as an exit condition for the game loop.<br/>See [GXKeyDown](https://github.com/boxgaming/gx/wiki/GXKeyDown)|
 |[_Limit](https://wiki.qb64.org/wiki/LIMIT)|Full||
 |[_MouseButton](https://wiki.qb64.org/wiki/MOUSEINPUT)|Full||
 |[_MouseInput](https://wiki.qb64.org/wiki/MOUSEINPUT)|Partial|Not currently detecting scroll wheel events.|
