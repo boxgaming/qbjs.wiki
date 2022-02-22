@@ -21,8 +21,8 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * [Inline javascript](#metacommands)
 
 ### Known Issues
-* Keywords that perform a system wait or sleep (_Delay, _Limit, Sleep) do not wait correctly when called from a Sub.  
-The behavior is as expected when run from the main code block.
+* Keywords that perform a system wait or sleep (_Delay, _Limit, Sleep) do not wait correctly when called from a Sub  
+The behavior works as expected when run from the main program code block.
 * Keywords that perform a system wait (_Delay, _Limit, Sleep, Print, Input, Line Input) error when called from a Function
 * Declaring arrays
   * (x To y) syntax not supported at present (e.g. Dim myArray(0 To 10))
