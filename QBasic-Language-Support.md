@@ -2,7 +2,7 @@ QBJS supports a large subset of the QBasic and [QB64](https://forum.qb64.org) sy
 The following standard keywords are currently implemented: [Supported Keywords](Supported-Keywords).
 
 ## QBasic Compatibility
-Much effort has been made to allow QBJS to be as compatible as possible with applications built with classic QBasic and QB64. At the same time the goal is to allow access to powerful features of the browser's javascript engine.  In an effort to balance these goals the following differences exist between QBJS and QBasic/QB64.
+Much effort has been made to allow QBJS to be as compatible as possible with applications built with classic QBasic and QB64. At the same time, another aspiration of this project is to allow access to powerful features of the browser's javascript engine.  In an effort to balance these goals the following differences exist between QBJS and QBasic/QB64.
 
 ### Differences from QBasic
 * All variables must be declared
