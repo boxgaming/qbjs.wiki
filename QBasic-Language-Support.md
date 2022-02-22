@@ -13,7 +13,7 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * Logical XOR operator is unsupported at present
 * Limited support of [metacommands](#metacommands)
 
-### Functionality new to QBJS
+### Functionality New to QBJS
 * Functions can return arrays and custom types
 * Functions do not require type suffix to return non-single values
 * QBJS takes advantage of [weak typing](#flexible-typing)
