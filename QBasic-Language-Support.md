@@ -1,8 +1,22 @@
-QBJS supports a large subset of the QBasic and QB64 syntax as well as native support for the GX API.  
+QBJS supports a large subset of the QBasic and [QB64](https://forum.qb64.org) syntax as well as native support for the [GX](https://github.com/boxgaming/gx/wiki) API.  
 The following standard keywords are currently supported: [Supported Keywords](Supported-Keywords).
 
 ## QBasic Compatibility
 Much effort has been made to allow QBJS to be as compatible as possible with applications built with classic QBasic and QB64. At the same time the goal is to allow access to powerful features of the browser's javascript engine.  In an effort to balance these goals the following differences exist between QBJS and QBasic/QB64.
+
+### Differences from QBasic
+* All variables must be declared
+* Subs and functions are pass by value instead of pass by reference
+* QBJS takes advantage of [weak typing](#flexible-typing)
+* Bitwise operators are unsupported at present
+* Integer division operator is unsupported at present
+* Logical XOR operator is unsupported at present
+* Limited support of [metacommands](#metacommands)
+
+### Functionality new to QBJS
+* Functions can return arrays and custom types
+* Functions do not require type suffix to return non-single values
+* Support for [associative arrays](#associative-arrays) (i.e. hashtable, dictionary)
 
 ## Variable Declaration
 All variables must be declared with a DIM or REDIM statement. Errors will occur if a variable is referenced before it is declared.  
@@ -14,6 +28,7 @@ All data types from QBasic and QB64 (including custom types) are supported with 
 * _BIT type with specific length (_BIT*n)
 * _MEM data type
 
+### Flexible typing
 QBJS takes advantage of the fact that the underlying Javascript runtime is not strongly typed.  This allows for a more flexible variable assignment than would have been allowed in traditional QBasic.  For example, the following is valid in QBJS, but would cause an error in traditional QBasic:
 ```vb
 Dim a As Integer
