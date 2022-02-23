@@ -1,7 +1,7 @@
 Future updates for planned releases will be maintained here as the project progresses.
 
 
-### 0.2.0-beta
+### v0.2.0-beta
 #### Fixes
 * Keywords that perform a system wait or sleep (_Delay, _Limit, Sleep) do not wait correctly when called from a Sub
 * Keywords that perform a system wait (_Delay, _Limit, Sleep, Print, Input, Line Input) error when called from a Function
