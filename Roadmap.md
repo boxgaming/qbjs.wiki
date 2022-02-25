@@ -14,6 +14,7 @@ Future updates for planned releases will be maintained here as the project progr
 
 #### Enhancements
 * Implement color table for the various screen modes so the simple indexed color numbers can be used
+* Show runtime errors traced back to line in basic source in console window
 
 ### v0.3.0-beta
 * Add support for QB64 image handling methods (_NewImage, _LoadImage, _PutImage, _CopyImage, _ScreenImage, _FreeImage)
