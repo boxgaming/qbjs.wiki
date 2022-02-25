@@ -13,8 +13,9 @@ Future updates for planned releases will be maintained here as the project progr
 * Performance enhancements for array operations
 
 #### Enhancements
-* Implement color table for the various screen modes so the simple indexed color numbers can be used
+* ~~Implement color table for the various screen modes so the simple indexed color numbers can be used in addition to colors defined with _RGB(32)~~
 * Show runtime errors traced back to line in basic source in console window
+
 
 ### v0.3.0-beta
 * Add support for QB64 image handling methods (_NewImage, _LoadImage, _PutImage, _CopyImage, _ScreenImage, _FreeImage)
