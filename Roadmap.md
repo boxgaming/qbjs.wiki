@@ -9,7 +9,7 @@ Future updates for planned releases will be maintained here as the project progr
   * (x To y) syntax not supported at present (e.g. Dim myArray(0 To 10))
   * ~~Multi-dimensional arrays are not initialized correctly unless using the "Dim As Type" format (e.g. Dim As Integer myArray(10, 20))~~
 * Single-line If/Then/Else statements are not converted correctly at present
-* If/Then statements with ":" to combine additional lines do not work correctly at present
+* Single-line If/Then statements with ":" to combine additional lines do not work correctly at present
 * Performance enhancements for array operations
 
 #### Enhancements
