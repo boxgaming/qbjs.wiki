@@ -28,7 +28,7 @@ The behavior works as expected when run from the main program code block.
   * (x To y) syntax not supported at present (e.g. Dim myArray(0 To 10))
   * Multi-dimensional arrays are not initialized correctly unless using the "Dim As Type" format (e.g. Dim As Integer myArray(10, 20))
 * Single-line If/Then/Else statements are not converted correctly at present
-* If/Then statements with ":" to combine additional lines do not work correctly at present
+* Single-line If/Then statements with ":" to combine additional lines do not work correctly at present
 * Code editor
   * Syntax highlighting rules are incomplete.
   * Indentation rules do not work correctly for combined line statements.  This would include single-line IF/THEN statements as well as lines combined with ":".
