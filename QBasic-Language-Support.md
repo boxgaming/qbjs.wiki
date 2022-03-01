@@ -34,6 +34,7 @@ The behavior works as expected when run from the main program code block.
   * Indentation rules do not work correctly for combined line statements.  This would include single-line IF/THEN statements as well as lines combined with ":".
 * Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
   Workaround: Wrap function call in extra parenthesis (e.g. -(__WIDTH) )
+* Nested custom types are not currently supported
 
 _**NOTE**: This list enumerates outstanding, known issues with the current live release and will be updated as updates are made to the system.  This is focused on issues with currently implemented features.  Planned new functionality and features will be maintained on the [[Roadmap]] page.  Known issues for specific keywords are indicated on the [[Supported Keywords]] page._
 
