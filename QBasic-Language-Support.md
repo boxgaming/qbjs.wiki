@@ -31,7 +31,7 @@ The behavior works as expected when run from the main program code block.
 * Single-line If/Then statements with ":" to combine additional lines do not work correctly at present
 * Code editor
   * Syntax highlighting rules are incomplete.
-  * Indentation rules do not work correctly for combined line statements.  This would include single-line IF/THEN statements as well as lines combined with ":".
+  * Indentation rules do not work correctly for combined line statements.  This would include single-line IF/THEN statements as well as lines combined with ":"
 * Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
   Workaround: Wrap function call in extra parenthesis (e.g. -(_WIDTH) )
 
