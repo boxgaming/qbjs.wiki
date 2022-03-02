@@ -21,4 +21,5 @@ Future updates for planned releases will be maintained here as the project progr
 ### v0.3.0-beta
 #### Enhancements
 * Show runtime errors traced back to line in basic source in console window
+* Scale canvas to screen size when in fullscreen mode
 
