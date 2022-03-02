@@ -11,6 +11,7 @@ Future updates for planned releases will be maintained here as the project progr
 * Single-line If/Then/Else statements are not converted correctly at present
 * Single-line If/Then statements with ":" to combine additional lines do not work correctly at present
 * Performance enhancements for array operations
+* Improved support for standard key mappings for InKey$, _KeyDown and _KeyHit methods
 
 #### Enhancements
 * ~~Implement color table for the various screen modes so the simple indexed color numbers can be used in addition to colors defined with _RGB(32)~~
