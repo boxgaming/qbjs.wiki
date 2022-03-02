@@ -10,7 +10,6 @@ Future updates for planned releases will be maintained here as the project progr
   * ~~Multi-dimensional arrays are not initialized correctly unless using the "Dim As Type" format (e.g. Dim As Integer myArray(10, 20))~~
 * Single-line If/Then/Else statements are not converted correctly at present
 * Single-line If/Then statements with ":" to combine additional lines do not work correctly at present
-* Performance enhancements for array operations
 * Improved support for standard key mappings for InKey$, _KeyDown and _KeyHit methods
 
 #### Enhancements
@@ -22,4 +21,5 @@ Future updates for planned releases will be maintained here as the project progr
 #### Enhancements
 * Show runtime errors traced back to line in basic source in console window
 * Scale canvas to screen size when in fullscreen mode
+* Performance enhancements for array operations
 
