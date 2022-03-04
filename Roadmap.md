@@ -8,8 +8,6 @@ Future updates for planned releases will be maintained here as the project progr
 * ~~Array declaration (Dim/ReDim)~~
   * ~~(x To y) syntax not supported at present (e.g. Dim myArray(0 To 10))~~
   * ~~Multi-dimensional arrays are not initialized correctly unless using the "Dim As Type" format (e.g. Dim As Integer myArray(10, 20))~~
-* Single-line If/Then/Else statements are not converted correctly at present
-* Single-line If/Then statements with ":" to combine additional lines do not work correctly at present
 * ~~Improved support for standard key mappings for InKey$, _KeyDown and _KeyHit methods~~
 
 #### Enhancements
@@ -18,6 +16,9 @@ Future updates for planned releases will be maintained here as the project progr
 * ~~Improved runtime error reporting~~
 
 ### v0.3.0-beta
+#### Fixes
+* Single-line If/Then/Else statements are not converted correctly at present
+* Single-line If/Then statements with ":" to combine additional lines do not work correctly at present
 #### Enhancements
 * Show runtime errors traced back to line in basic source in console window
 * Scale canvas to screen size when in fullscreen mode
