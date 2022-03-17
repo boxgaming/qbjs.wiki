@@ -1,7 +1,12 @@
 Future updates for planned releases will be maintained here as the project progresses.
 
 ### v0.3.0-beta
+#### Fixes
+* Cls is not resetting the text location to the top left of the screen.
+* _FreeImage is being reported as an unrecognized method 
 #### Enhancements
+* Add support for additional string keywords:
+  * String$, Space$, Mkl$
 * Add support for touch events on mobile
 * Show runtime errors traced back to line in basic source in console window
 * Scale canvas to screen size when in fullscreen mode
