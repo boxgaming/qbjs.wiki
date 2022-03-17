@@ -21,6 +21,7 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * [Inline javascript](#metacommands)
 
 ### Known Issues
+* Cls is not resetting the text location to the top left of the screen.
 * Code editor
   * Syntax highlighting rules are incomplete.
   * Indentation rules do not work correctly for combined line statements.  This would include single-line IF/THEN statements as well as lines combined with ":"
