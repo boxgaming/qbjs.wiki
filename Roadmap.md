@@ -5,6 +5,7 @@ Future updates for planned releases will be maintained here as the project progr
 * Cls is not resetting the text location to the top left of the screen.
 * _FreeImage is being reported as an unrecognized method 
 #### Enhancements
+* Add parameter to launch QBJS in "Play" mode with no IDE
 * Add support for additional string keywords:
   * String$, Space$, Mkl$
 * Add Keywords to interact with HTML DOM
