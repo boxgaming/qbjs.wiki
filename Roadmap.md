@@ -7,6 +7,7 @@ Future updates for planned releases will be maintained here as the project progr
 #### Enhancements
 * Add support for additional string keywords:
   * String$, Space$, Mkl$
+* Add Keywords to interact with HTML DOM
 * Add support for touch events on mobile
 * Show runtime errors traced back to line in basic source in console window
 * Scale canvas to screen size when in fullscreen mode
