@@ -23,4 +23,4 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 #### Enhancements
 * Add support for _MapTriangle
 * Performance enhancements for array operations
-* Update parser to not be reliant on spacing between operators
+* Update parser to not be reliant on spacing that is optional in QBasic/QB64 for proper conversion
