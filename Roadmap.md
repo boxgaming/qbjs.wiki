@@ -6,6 +6,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 #### Fixes
 * ~~Cls is not resetting the text location to the top left of the screen.~~
 * ~~_FreeImage is being reported as an unrecognized method~~
+* Using the "Call" keyword to call a sub with no arguments causes an error  
+  _Workaround: Remove the "Call" keyword_
 * Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
   _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_
 
@@ -17,10 +19,11 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for basic sound keywords:
   * _SndOpen, _SndClose, _SndPlay, _SndLoop, _SndVol, _SndPause, _SndStop
 * Add Keywords to interact with HTML DOM
-* Add support for touch events on mobile
-* Show runtime errors traced back to line in basic source in console window
 * Scale canvas to screen size when in fullscreen mode
   * Add support for _FullScreen keyword
+* Add support for touch events on mobile
+* Show runtime errors traced back to line in basic source in console window
+
 
 ### Future Unscheduled
 #### Enhancements
