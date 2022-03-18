@@ -7,7 +7,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * ~~Cls is not resetting the text location to the top left of the screen.~~
 * ~~_FreeImage is being reported as an unrecognized method~~
 * Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
-  _Workaround: Wrap function call in extra parenthesis (e.g. -(_WIDTH) )_
+  _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_
 
 #### Enhancements
 * ~~Add parameter to launch QBJS in "Play" mode with no IDE (mode=play)~~
