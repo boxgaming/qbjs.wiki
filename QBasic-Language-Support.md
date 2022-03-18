@@ -23,11 +23,13 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 ### Known Issues
 * Cls is not resetting the text location to the top left of the screen.
 * _FreeImage is being reported as an unrecognized method 
+* Using the "Call" keyword to call a sub with no arguments causes an error
+  _Workaround: Remove the "Call" keyword_
 * Code editor
   * Syntax highlighting rules are incomplete.
   * Indentation rules do not work correctly for combined line statements.  This would include single-line IF/THEN statements as well as lines combined with ":"
 * Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
-  Workaround: Wrap function call in extra parenthesis (e.g. -(_WIDTH) )
+  _Workaround: Wrap function call in extra parenthesis (e.g. -(_WIDTH) )_
 
 _**NOTE**: This list enumerates outstanding, known issues with the current live release and will be updated as updates are made to the system.  This is focused on issues with currently implemented features.  Planned new functionality and features will be maintained on the [[Roadmap]] page.  Known issues for specific keywords are indicated on the [[Supported Keywords]] page._
 
