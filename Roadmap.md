@@ -23,7 +23,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * Add support for _FullScreen keyword
 * Add support for touch events on mobile
 * Show runtime errors traced back to line in basic source in console window
-
+* Add support for detecting browser window resize
+  * Determine whether this can be facilitated by implementing _Resize, _ResizeWidth, _ResizeHeight 
 
 ### Future Unscheduled
 #### Enhancements
