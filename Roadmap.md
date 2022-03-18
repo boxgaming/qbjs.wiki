@@ -17,6 +17,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for touch events on mobile
 * Show runtime errors traced back to line in basic source in console window
 * Scale canvas to screen size when in fullscreen mode
+  * Add support for _FullScreen keyword
 * Performance enhancements for array operations
 
 ### Future Unscheduled
