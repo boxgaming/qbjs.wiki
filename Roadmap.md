@@ -1,9 +1,10 @@
-Future updates for planned releases will be maintained here as the project progresses.
+Future updates for planned releases will be maintained here as the project progresses.  
+_Items with strikethrough text indicate that the fix/enhancement has been pushed to the [QBJS-Dev](https://boxgm.itch.io/qbjs-dev) server._
 
 ### v0.3.0-beta
 #### Fixes
 * Cls is not resetting the text location to the top left of the screen.
-* _FreeImage is being reported as an unrecognized method 
+* ~~_FreeImage is being reported as an unrecognized method~~
 #### Enhancements
 * Add parameter to launch QBJS in "Play" mode with no IDE
 * Add support for additional string keywords:
