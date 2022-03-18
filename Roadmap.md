@@ -4,7 +4,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 
 ### v0.3.0-beta
 #### Fixes
-* Cls is not resetting the text location to the top left of the screen.
+* ~~Cls is not resetting the text location to the top left of the screen.~~
 * ~~_FreeImage is being reported as an unrecognized method~~
 #### Enhancements
 * ~~Add parameter to launch QBJS in "Play" mode with no IDE (mode=play)~~
