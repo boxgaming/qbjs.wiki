@@ -8,8 +8,11 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * ~~_FreeImage is being reported as an unrecognized method~~
 #### Enhancements
 * ~~Add parameter to launch QBJS in "Play" mode with no IDE (mode=play)~~
+  * Add checkbox on the share dialog to automatically add this parameter to the generated URL
 * Add support for additional string keywords:
   * String$, Space$, Mkl$
+* Add support for basic sound keywords:
+  * _SndOpen, _SndClose, _SndPlay, _SndLoop, _SndVol, _SndPause, _SndStop
 * Add Keywords to interact with HTML DOM
 * Add support for touch events on mobile
 * Show runtime errors traced back to line in basic source in console window
