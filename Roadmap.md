@@ -16,15 +16,15 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * Add checkbox on the share dialog to automatically add this parameter to the generated URL
 * Add support for additional string keywords:
   * String$, Space$, Mkl$
-* Add support for basic sound keywords:
-  * _SndOpen, _SndClose, _SndPlay, _SndLoop, _SndVol, _SndPause, _SndStop
-* Add Keywords to interact with the HTML Page / Browser
-  * Add DOM (Document Object Model) manipulation and event keywords:  
-    DomCreate, DomAdd, DomRemove, DomGet, DomGetImage, DomContainer, DomEvent
-  * Added access to standard web page message boxes:  
-    Alert, Confirm, Prompt
-* Add support for detecting browser window resize:
-  * Implement keywords: _Resize, _ResizeWidth, _ResizeHeight 
+* ~~Add support for basic sound keywords:~~
+  * ~~_SndOpen, _SndClose, _SndPlay, _SndLoop, _SndVol, _SndPause, _SndStop~~
+* ~~Add Keywords to interact with the HTML Page / Browser~~
+  * ~~Add DOM (Document Object Model) manipulation and event keywords:~~  
+    ~~DomCreate, DomAdd, DomRemove, DomGet, DomGetImage, DomContainer, DomEvent~~
+  * ~~Added support for standard web page message boxes:~~  
+    ~~Alert, Confirm, Prompt~~
+* ~~Add support for detecting browser window resize:~~
+  * ~~Implement keywords: _Resize, _ResizeWidth, _ResizeHeight~~ 
 
 ### Future Unscheduled
 #### Enhancements
