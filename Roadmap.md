@@ -19,15 +19,15 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for basic sound keywords:
   * _SndOpen, _SndClose, _SndPlay, _SndLoop, _SndVol, _SndPause, _SndStop
 * Add Keywords to interact with HTML DOM
-* Scale canvas to screen size when in fullscreen mode
-  * Add support for _FullScreen keyword
-* Add support for touch events on mobile
-* Show runtime errors traced back to line in basic source in console window
 * Add support for detecting browser window resize
   * Determine whether this can be facilitated by implementing _Resize, _ResizeWidth, _ResizeHeight 
 
 ### Future Unscheduled
 #### Enhancements
+* Add support for touch events on mobile
 * Add support for _MapTriangle
 * Performance enhancements for array operations
 * Update parser to not be reliant on spacing that is optional in QBasic/QB64 for proper conversion
+* Show runtime errors traced back to line in basic source in console window
+* Scale canvas to screen size when in fullscreen mode
+  * Add support for _FullScreen keyword
