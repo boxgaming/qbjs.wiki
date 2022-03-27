@@ -23,6 +23,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
     ~~DomCreate, DomAdd, DomRemove, DomGet, DomGetImage, DomContainer, DomEvent~~
   * ~~Added support for standard web page message boxes:~~  
     ~~Alert, Confirm, Prompt~~
+  * ~~Added support for local and session browser storage:~~  
+    ~~StorageClear, StorageGet, StorageKey, StorageLength, StorageSet, StorageRemove~~
 * ~~Add support for detecting browser window resize:~~
   * ~~Implement keywords: _Resize, _ResizeWidth, _ResizeHeight~~ 
 
