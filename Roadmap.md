@@ -13,7 +13,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 
 #### Enhancements
 * ~~Add parameter to launch QBJS in "Play" mode with no IDE (mode=play)~~
-  * Add checkbox on the share dialog to automatically add this parameter to the generated URL
+  * ~~Add mode selection on the share dialog to automatically add this parameter to the generated URL~~
 * Add support for additional string keywords:
   * String$, Space$, Mkl$
 * ~~Add support for basic sound keywords:~~
