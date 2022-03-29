@@ -14,8 +14,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 #### Enhancements
 * ~~Add parameter to launch QBJS in "Play" mode with no IDE (mode=play)~~
   * ~~Add mode selection on the share dialog to automatically add this parameter to the generated URL~~
-* Add support for additional string keywords:
-  * String$, Space$, Mkl$
+* ~~Add support for additional string keywords:~~
+  * ~~String$, Space$, Cvi, Cvl, Mkli, Mkl$~~
 * ~~Add support for basic sound keywords:~~
   * ~~_SndOpen, _SndClose, _SndPlay, _SndLoop, _SndVol, _SndPause, _SndStop~~
 * ~~Add Keywords to interact with the HTML Page / Browser~~
