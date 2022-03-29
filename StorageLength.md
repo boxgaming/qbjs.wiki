@@ -5,7 +5,7 @@ _length%_ = **StorageLength** _[(storageType)]_
 
 ## Parameters
 * The optional _storageType_ parameter indicates the type of storage.  Default is LOCAL if not specified.
-  * LOCAL - Local browser storage. Values stored at this level will be persisted in the browsers local storage between sessions.
+  * LOCAL - Local browser storage. Values stored at this level will be persisted in the browser's local storage between sessions.
   * SESSION - Session browser storage.  Values stored at this level will only be persisted for the duration of the page session.
 
 ## See Also
