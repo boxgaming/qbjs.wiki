@@ -8,8 +8,6 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * ~~_FreeImage is being reported as an unrecognized method~~
 * ~~Using the "Call" keyword to call a sub with no arguments causes an error~~  
   ~~_Workaround: Remove the "Call" keyword_~~
-* Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
-  _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_
 
 #### Enhancements
 * ~~Add parameter to launch QBJS in "Play" mode with no IDE (mode=play)~~
@@ -29,6 +27,10 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~~Implement keywords: _Resize, _ResizeWidth, _ResizeHeight~~ 
 
 ### Future Unscheduled
+#### Fixes
+* Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
+  _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_
+
 #### Enhancements
 * Add support for touch events on mobile
 * Add support for _MapTriangle
