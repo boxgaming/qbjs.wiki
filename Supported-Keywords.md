@@ -104,3 +104,13 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Title](https://wiki.qb64.org/wiki/TITLE)|Full||
 |[_Trim](https://wiki.qb64.org/wiki/TRIM)|Full||
 |[_Width](https://wiki.qb64.org/wiki/WIDTH)|Full||
+
+## QBJS Keywords
+|Keyword|Description|
+|-------|-----------|
+|[[StorageClear]]|Clears all values from the browser storage.|
+|[[StorageGet]]|Returns a value from browser storage identified by the storage key.|
+|[[StorageKey]]|Returns the key from browser storage identified by the key's index.|
+|[[StorageLength]]|Returns the number of values stored in browser storage.|
+|[[StorageRemove]]|Removes a value from browser storage identified by the storage key.|
+|[[StorageSet]]|Sets value in browser storage identified by the storage key.|
