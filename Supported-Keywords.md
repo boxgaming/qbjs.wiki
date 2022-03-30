@@ -13,6 +13,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Color](https://wiki.qb64.org/wiki/COLOR)|Partial|RGB colors only supported when created with one of the supported RGB functions. <br/>Legacy 256 color table supported regardless of screen mode.|
 |[Command$](https://wiki.qb64.org/wiki/COMMAND$)|Limited|Always returns an empty string|
 |[Cos](https://wiki.qb64.org/wiki/COS)|Full||
+|[Cvi](https://wiki.qb64.org/wiki/CVI)|Full||
+|[Cvl](https://wiki.qb64.org/wiki/CVL)|Full||
 |[Dim](https://wiki.qb64.org/wiki/DIM)|Full||
 |[ReDim](https://wiki.qb64.org/wiki/REDIM)|Full||
 |[Do...Loop](https://wiki.qb64.org/wiki/DO...LOOP)|Full||
@@ -37,6 +39,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Log](https://wiki.qb64.org/wiki/LOG)|Full||
 |[LTrim$](https://wiki.qb64.org/wiki/LTRIM$)|Full||
 |[Mid$](https://wiki.qb64.org/wiki/MID$)|Full||
+|[Mki$](https://wiki.qb64.org/wiki/MKI$)|Full||
+|[Mkl$](https://wiki.qb64.org/wiki/MKL$)|Full||
 |[Print](https://wiki.qb64.org/wiki/PRINT)|Partial|No file handle support|
 |[PSet](https://wiki.qb64.org/wiki/PSET)|Full||
 |[Right$](https://wiki.qb64.org/wiki/RIGHT$)|Full||
@@ -44,6 +48,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Rnd](https://wiki.qb64.org/wiki/RND)|Partial|Parameters passed to this method are ignored.  A new random number is generated for each call.|
 |[Screen](https://wiki.qb64.org/wiki/SCREEN)|Partial|Optional active_page and visual_page parameters are not supported.|
 |[Select Case](https://wiki.qb64.org/wiki/SELECT_CASE)|Partial|No support currently for "SELECT EVERYCASE" or "CASE [lowerValue] TO [upperValue]|
+|[Space$](https://wiki.qb64.org/wiki/SPACE)|Full||
+|[String$](https://wiki.qb64.org/wiki/STRING$)|Full||
 |[Sgn](https://wiki.qb64.org/wiki/SGN)|Full||
 |[Sin](https://wiki.qb64.org/wiki/SIN)|Full||
 |[Sleep](https://wiki.qb64.org/wiki/SLEEP)|Full||
