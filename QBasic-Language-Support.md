@@ -19,12 +19,10 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * QBJS takes advantage of [weak typing](#flexible-typing)
 * Support for [associative arrays](#associative-arrays) (i.e. hashtable, dictionary)
 * [Inline javascript](#metacommands)
+* Support for HTML DOM manipulation, event handling and standard web dialogs
+* Support for browser local and session storage
 
 ### Known Issues
-* Cls is not resetting the text location to the top left of the screen.
-* _FreeImage is being reported as an unrecognized method 
-* Using the "Call" keyword to call a sub with no arguments causes an error  
-  _Workaround: Remove the "Call" keyword_
 * Code editor
   * Syntax highlighting rules are incomplete.
   * Indentation rules do not work correctly for combined line statements.  This would include single-line IF/THEN statements as well as lines combined with ":"
