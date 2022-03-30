@@ -6,6 +6,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Abs](https://wiki.qb64.org/wiki/ABS)|Full||
 |[Asc](https://wiki.qb64.org/wiki/ASC)|Full||
 |[Atn](https://wiki.qb64.org/wiki/ATN)|Full||
+|[Call](https://wiki.qb64.org/wiki/CALL)|Full||
 |[Chr$](https://wiki.qb64.org/wiki/CHR$)|Full||
 |[Cls](https://wiki.qb64.org/wiki/CLS)|Partial|No support for optional method parameter. Entire screen will be cleared regardless of selected method.|
 |[Circle](https://wiki.qb64.org/wiki/CIRCLE)|Partial|No support for optional aspect parameter|
@@ -101,6 +102,13 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_RGBA32](https://wiki.qb64.org/wiki/RGBA32)|Full||
 |[_Round](https://wiki.qb64.org/wiki/ROUND)|Full||
 |[_ScreenExists](https://wiki.qb64.org/wiki/SCREENEXISTS)|Limited|Always returns true|
+|[_SndClose](https://wiki.qb64.org/wiki/SNDCLOSE)|Full||
+|[_SndLoop](https://wiki.qb64.org/wiki/SNDLOOP)|Full||
+|[_SndOpen](https://wiki.qb64.org/wiki/SNDOPEN)|Full||
+|[_SndPause](https://wiki.qb64.org/wiki/SNDPAUSE)|Full||
+|[_SndPlay](https://wiki.qb64.org/wiki/SNDPLAY)|Full||
+|[_SndStop](https://wiki.qb64.org/wiki/SNDSTOP)|Full||
+|[_SndVol](https://wiki.qb64.org/wiki/SNDVOL)|Full||
 |[_Title](https://wiki.qb64.org/wiki/TITLE)|Full||
 |[_Trim](https://wiki.qb64.org/wiki/TRIM)|Full||
 |[_Width](https://wiki.qb64.org/wiki/WIDTH)|Full||
