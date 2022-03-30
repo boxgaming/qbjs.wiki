@@ -25,7 +25,6 @@ btn = DomCreate("button", panel, "Push Me")
 ## See Also
 [[DomAdd]]
 [[DomContainer]]
-[[DomCreate]]
 [[DomEvent]]
 [[DomGet]]
 [[DomGetImage]]
