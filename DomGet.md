@@ -13,6 +13,5 @@ _domElement_ = **DomGet** (_elementId$_)
 [[DomContainer]]
 [[DomCreate]]
 [[DomEvent]]
-[[DomGet]]
 [[DomGetImage]]
 [[DomRemove]]
