@@ -108,6 +108,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QBJS Keywords
 |Keyword|Description|
 |-------|-----------|
+|[[Alert]]|Instructs the browser to display a dialog with an optional message, and to wait until the user dismisses the dialog.|
+|[[Confirm]]|Instructs the browser to display a dialog with an optional message, and to wait until the user either confirms or cancels the dialog.|
 |[[DomAdd]]|Adds an existing html element to a new parent element.|
 |[[DomContainer]]|Returns the outermost containing html element for the QBJS application.|
 |[[DomCreate]]|Creates a new html element and adds it to the current page.|
@@ -115,6 +117,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[[DomGet]]|Returns an html element for a specified id.|
 |[[DomGetImage]]|Returns the html canvas element associated with a QB image.|
 |[[DomRemove]]|Removes an html element from the page.|
+|[[Prompt]]|Instructs the browser to display a dialog with an optional message prompting the user to input some text, and to wait until the user either submits the text or cancels the dialog.|
 |[[StorageClear]]|Clears all values from the browser storage.|
 |[[StorageGet]]|Returns a value from browser storage identified by the storage key.|
 |[[StorageKey]]|Returns the key from browser storage identified by the key's index.|
