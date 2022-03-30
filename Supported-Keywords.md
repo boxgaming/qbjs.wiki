@@ -96,6 +96,9 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_PutImage](https://wiki.qb64.org/wiki/PUTIMAGE)|Partial|Images are not reversed when dx2 and dy2 are greater than dx1 and dy1.|
 |[_Red](https://wiki.qb64.org/wiki/RED)|Partial|The optional imageHandle parameter is not supported|
 |[_Red32](https://wiki.qb64.org/wiki/RED32)|Full||
+|[_Resize](https://wiki.qb64.org/wiki/RESIZE)|Full||
+|[_ResizeHeight](https://wiki.qb64.org/wiki/RESIZEHEIGHT)|Full||
+|[_ResizeWidth](https://wiki.qb64.org/wiki/RESIZEWIDTH)|Full||
 |[_RGB](https://wiki.qb64.org/wiki/RGB)|Partial|The optional imageHandle parameter is not supported|
 |[_RGBA](https://wiki.qb64.org/wiki/RGBA)|Partial|The optional imageHandle parameter is not supported|
 |[_RGB32](https://wiki.qb64.org/wiki/RGB32)|Full||
