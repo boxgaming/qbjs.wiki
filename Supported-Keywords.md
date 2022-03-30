@@ -108,6 +108,13 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QBJS Keywords
 |Keyword|Description|
 |-------|-----------|
+|[[DomAdd]]|Adds an existing html element to a new parent element.|
+|[[DomContainer]]|Returns the outermost containing html element for the QBJS application.|
+|[[DomCreate]]|Creates a new html element and adds it to the current page.|
+|[[DomEvent]]|Registers an event handler method that will be triggered when the specified event is fired.|
+|[[DomGet]]|Returns an html element for a specified id.|
+|[[DomGetImage]]|Returns the html canvas element associated with a QB image.|
+|[[DomRemove]]|Removes an html element from the page.|
 |[[StorageClear]]|Clears all values from the browser storage.|
 |[[StorageGet]]|Returns a value from browser storage identified by the storage key.|
 |[[StorageKey]]|Returns the key from browser storage identified by the key's index.|
