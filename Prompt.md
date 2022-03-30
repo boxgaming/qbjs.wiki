@@ -1,4 +1,4 @@
-Instructs the browser to display a dialog with an optional message, and to wait until the user either confirms or cancels the dialog.
+Instructs the browser to display a dialog with an optional message prompting the user to input some text, and to wait until the user either submits the text or cancels the dialog.
 
 ## Syntax
 _result_ = **Prompt** ([_message$_] [, _defaultValue_])
