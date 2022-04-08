@@ -7,6 +7,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for touch events on mobile
 * Scale canvas to screen size when in fullscreen mode
   * Add support for _FullScreen keyword
+* Add support for module imports via new $Include usage
 
 ### Future - Unscheduled
 #### Fixes
