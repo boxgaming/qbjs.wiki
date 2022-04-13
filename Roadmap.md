@@ -8,7 +8,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Scale canvas to screen size when in fullscreen mode
   * Add support for _FullScreen keyword
 * Add support for module imports via new Import/Export keywords
-* Add support to export compiled program and dependencies to a standalone zip file
+* ~Add support to export compiled program and dependencies to a standalone zip file~
 
 ### Future - Unscheduled
 #### Fixes
