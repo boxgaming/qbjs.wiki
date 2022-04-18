@@ -16,7 +16,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_
 
 #### Enhancements
-* Add support for _MapTriangle
+* Add support for Data/Read/Restore
 * Performance enhancements for array operations
 * Update parser to not be reliant on spacing that is optional in QBasic/QB64 for proper conversion
 * Show runtime errors traced back to line in basic source in console window
+* Add support for _MapTriangle
