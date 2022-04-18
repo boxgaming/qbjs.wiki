@@ -9,6 +9,9 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * Add support for _FullScreen keyword
 * ~Add support for module imports via new Import/Export keywords~
 * ~Add support to export compiled program and dependencies to a standalone zip file~
+* Update Screen, _Width, and _Height methods to support character-based screen sizing
+* Add support for additional QBasic/QB64 Keywords
+  * Paint, Csrlin
 
 ### Future - Unscheduled
 #### Fixes
