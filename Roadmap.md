@@ -11,7 +11,10 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * ~Add support to export compiled program and dependencies to a standalone zip file~
 * Update Screen, _Width, and _Height methods to support character-based screen sizing
 * Add support for additional QBasic/QB64 Keywords
-  * Paint, Csrlin
+  * Paint
+  * Csrlin
+  * Point
+  * Preset
 
 ### Future - Unscheduled
 #### Fixes
@@ -24,3 +27,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Update parser to not be reliant on spacing that is optional in QBasic/QB64 for proper conversion
 * Show runtime errors traced back to line in basic source in console window
 * Add support for _MapTriangle
+* Add support for addition QBasic/QB64 Keywords
+  * Draw
+  * Play
+  * Window
+  * View
