@@ -37,9 +37,9 @@ These steps assume that:
 ## Step 2 - Implement the function
 1. Open the qb.js file for edit
 2. Find the appropriate section for the keyword  
-   _This file is also organized into the following three sections: QB64, QB45 and QBJS-only_
-3 Add a new function with the following format:  
-  _typePrefix___functionName_  
+   _This file is also organized into the following three sections: QB64, QB45 and QBJS-only_  
+3. Add a new function with the following format: _typePrefix__functionName_  
+  _The typePrefix will be either "sub" or "func"_
   
 For example, if we were implementing the "Cos" method, the function would be defined as:
 ```javascript
