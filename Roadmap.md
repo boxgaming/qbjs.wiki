@@ -6,6 +6,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 #### Fixes
 * Fix implementation of startAngle and endAngle parameters in Circle keyword 
 * Improve accuracy of _Limit keyword by incorporating time elapsed since last loop iteration
+* Fix implementation of Val keyword to correctly convert strings with hexidecimal (&H), octal (&O), and binary (&B) prefix.
 
 #### Enhancements
 * ~Add support for touch events on mobile~
