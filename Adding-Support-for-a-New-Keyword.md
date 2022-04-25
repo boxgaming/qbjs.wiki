@@ -1,7 +1,7 @@
 ## Prerequisites
 These steps assume that:
 1. You have cloned the QBJS github project and have a local working copy
-2. You have the QB64 (2.0.2 or above) compiler installed
+2. You have the QB64 (2.0.2) compiler installed
 
 ## Step 1 - Register the new Keyword in the QB2JS Converter
 1. Open the tools/qb2js.bas file for edit
