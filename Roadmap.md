@@ -4,9 +4,9 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 
 ### 0.4.0-beta
 #### Fixes
-* Fix implementation of startAngle and endAngle parameters in Circle keyword 
-* Improve accuracy of _Limit keyword by incorporating time elapsed since last loop iteration
-* Fix implementation of Val keyword to correctly convert strings with hexidecimal (&H), octal (&O), and binary (&B) prefix.
+* ~Fix implementation of startAngle and endAngle parameters in Circle keyword~ 
+* ~Improve accuracy of _Limit keyword by incorporating time elapsed since last loop iteration~
+* ~Fix implementation of Val keyword to correctly convert strings with hexidecimal (&H), octal (&O), and binary (&B) prefix.~
 
 #### Enhancements
 * ~Add support for touch events on mobile~
@@ -16,13 +16,15 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * Add support for _FullScreen keyword
 * ~Add support for module imports via new Import/Export keywords~
 * ~Add support to export compiled program and dependencies to a standalone zip file~
-* Update Circle keyword to support optional aspect parameter
+* ~Update Circle keyword to support optional aspect parameter~
 * Update Screen, _Width, and _Height methods to support character-based screen sizing
 * Add support for additional QBasic/QB64 Keywords
   * Paint
   * Csrlin
   * Point
   * Preset
+  * ~Hex$~
+  * ~Oct$~
 
 ### Future - Unscheduled
 #### Fixes
