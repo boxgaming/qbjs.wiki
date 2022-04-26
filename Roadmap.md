@@ -17,9 +17,9 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * ~Add support for module imports via new Import/Export keywords~
 * ~Add support to export compiled program and dependencies to a standalone zip file~
 * ~Update Circle keyword to support optional aspect parameter~
-* Added support for hex, oct and binary number literals
-* Added support for RGB colors defined with number literals
-  (e.g. Line (100, 100)-(200, 200), &HFFFF0099, BF )
+* ~Add support for hex, oct and binary number literals~
+* ~Add support for RGB colors defined with number literals
+  (e.g. Line (100, 100)-(200, 200), &HFFFF0099, BF )~
 * Update Screen, _Width, and _Height methods to support character-based screen sizing
 * Add support for additional QBasic/QB64 Keywords
   * ~Paint~
