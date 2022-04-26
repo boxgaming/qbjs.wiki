@@ -22,10 +22,10 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   (e.g. Line (100, 100)-(200, 200), &HFFFF0099, BF )
 * Update Screen, _Width, and _Height methods to support character-based screen sizing
 * Add support for additional QBasic/QB64 Keywords
-  * Paint
+  * ~Paint~
   * Csrlin
-  * Point
-  * Preset
+  * ~Point~
+  * ~Preset~
   * ~Hex$~
   * ~Oct$~
 
