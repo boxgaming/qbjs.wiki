@@ -28,6 +28,10 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~Preset~
   * ~Hex$~
   * ~Oct$~
+  * ~_Cosh~
+  * ~_Sinh~
+  * ~_D2R~
+  * ~_R2D~
 
 ### Future - Unscheduled
 #### Fixes
