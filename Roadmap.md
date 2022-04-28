@@ -12,8 +12,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * ~Add support for touch events on mobile~
   * ~Basic touch events are now mapped by default to mouse-state methods _MouseX, _MouseY, _MouseButton and _MouseInput~
   * ~More fine-grained touch event logic can be handled with the DomEvent method~
-* ~Scale canvas to screen size when in fullscreen mode
-  * Add support for _FullScreen keyword~
+* ~Scale canvas to screen size when in fullscreen mode~
+  * ~Add support for _FullScreen keyword~
 * ~Add support for module imports via new Import/Export keywords~
 * ~Add support to export compiled program and dependencies to a standalone zip file~
 * ~Update Circle keyword to support optional aspect parameter~
