@@ -85,13 +85,16 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Blue](https://wiki.qb64.dev/qb64wiki/index.php/BLUE)|Partial|Optional imageHandle parameter is not supported|
 |[_Blue32](https://wiki.qb64.dev/qb64wiki/index.php/BLUE32)|Full||
 |[_Continue](https://wiki.qb64.dev/qb64wiki/index.php/CONTINUE)|Full||
+|[_Cosh](https://wiki.qb64.dev/qb64wiki/index.php/COSH)|Full||
 |[_CopyImage](https://wiki.qb64.dev/qb64wiki/index.php/COPYIMAGE)|Full||
+|[_D2R](https://wiki.qb64.dev/qb64wiki/index.php/D2R)|Full||
 |[_Delay](https://wiki.qb64.dev/qb64wiki/index.php/DELAY)|Full||
 |[_Dest](https://wiki.qb64.dev/qb64wiki/index.php/DEST)|Full||
 |[_Display](https://wiki.qb64.dev/qb64wiki/index.php/DISPLAY)|Limited|Sub version of this method has no effect.  Function always returns 0. <br/>QBJS display refresh is handled automatically.  This method is included for compatibility.|
 |[_FontHeight](https://wiki.qb64.dev/qb64wiki/index.php/FONTHEIGHT)|Partial|Only monotype default font 16 supported at present|
 |[_FontWidth](https://wiki.qb64.dev/qb64wiki/index.php/FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
 |[_FreeImage](https://wiki.qb64.dev/qb64wiki/index.php/FREEIMAGE)|Full||
+|[_FullScreen](https://wiki.qb64.dev/qb64wiki/index.php/FULLSCREEN)|Partial|At present _STRETCH and _SQUAREPIXELS and _SMOOTH keywords are ignored.<br/> All calls to _FullScreen are equivalent to the following in QB64:<br/> ``` _FullScreen _SQUAREPIXELS _SMOOTH ```|
 |[_Green](https://wiki.qb64.dev/qb64wiki/index.php/GREEN)|Partial|Optional imageHandle parameter is not supported|
 |[_Green32](https://wiki.qb64.dev/qb64wiki/index.php/GREEN32)|Full||
 |[_Height](https://wiki.qb64.dev/qb64wiki/index.php/HEIGHT)|Full||
@@ -110,6 +113,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_PrintString](https://wiki.qb64.dev/qb64wiki/index.php/PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
 |[_PrintWidth](https://wiki.qb64.dev/qb64wiki/index.php/PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
 |[_PutImage](https://wiki.qb64.dev/qb64wiki/index.php/PUTIMAGE)|Partial|Images are not reversed when dx2 and dy2 are greater than dx1 and dy1.|
+|[_R2D](https://wiki.qb64.dev/qb64wiki/index.php/R2D)|Full||
 |[_Red](https://wiki.qb64.dev/qb64wiki/index.php/RED)|Partial|The optional imageHandle parameter is not supported|
 |[_Red32](https://wiki.qb64.dev/qb64wiki/index.php/RED32)|Full||
 |[_Resize](https://wiki.qb64.dev/qb64wiki/index.php/RESIZE)|Full||
@@ -121,6 +125,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_RGBA32](https://wiki.qb64.dev/qb64wiki/index.php/RGBA32)|Full||
 |[_Round](https://wiki.qb64.dev/qb64wiki/index.php/ROUND)|Full||
 |[_ScreenExists](https://wiki.qb64.dev/qb64wiki/index.php/SCREENEXISTS)|Limited|Always returns true|
+|[_Sinh](https://wiki.qb64.dev/qb64wiki/index.php/SINH)|Full||
 |[_SndClose](https://wiki.qb64.dev/qb64wiki/index.php/SNDCLOSE)|Full||
 |[_SndLoop](https://wiki.qb64.dev/qb64wiki/index.php/SNDLOOP)|Full||
 |[_SndOpen](https://wiki.qb64.dev/qb64wiki/index.php/SNDOPEN)|Full||
