@@ -1,7 +1,7 @@
 Returns a value from browser storage identified by the storage key.
 
 ## Syntax
-_value$_ = **StorageGet** (_key$_ _[, storageType]_)  
+_value$_ = **Storage.Get** (_key$_ _[, storageType]_)  
 
 ## Parameters
 * The _key$_ parameter is a unique string that identifies the stored value.
