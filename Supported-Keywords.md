@@ -6,6 +6,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Abs](https://wiki.qb64.dev/qb64wiki/index.php/ABS)|Full||
 |[Asc](https://wiki.qb64.dev/qb64wiki/index.php/ASC)|Full||
 |[Atn](https://wiki.qb64.dev/qb64wiki/index.php/ATN)|Full||
+|[Beep](https://wiki.qb64.dev/qb64wiki/index.php/BEEP)|Full||
 |[Call](https://wiki.qb64.dev/qb64wiki/index.php/CALL)|Full||
 |[Chr$](https://wiki.qb64.dev/qb64wiki/index.php/CHR$)|Full||
 |[Cls](https://wiki.qb64.dev/qb64wiki/index.php/CLS)|Partial|No support for optional method parameter. Entire screen will be cleared regardless of selected method.|
@@ -13,9 +14,11 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Color](https://wiki.qb64.dev/qb64wiki/index.php/COLOR)|Partial|RGB colors only supported when created with one of the supported RGB functions. <br/>Legacy 256 color table supported regardless of screen mode.|
 |[Command$](https://wiki.qb64.dev/qb64wiki/index.php/COMMAND$)|Limited|Always returns an empty string|
 |[Cos](https://wiki.qb64.dev/qb64wiki/index.php/COS)|Full||
+|[Csrlin](https://wiki.qb64.dev/qb64wiki/index.php/CSRLIN)|Full||
 |[Cvi](https://wiki.qb64.dev/qb64wiki/index.php/CVI)|Full||
 |[Cvl](https://wiki.qb64.dev/qb64wiki/index.php/CVL)|Full||
 |[Dim](https://wiki.qb64.dev/qb64wiki/index.php/DIM)|Full||
+|[Draw](https://wiki.qb64.dev/qb64wiki/index.php/DRAW)|Full||
 |[ReDim](https://wiki.qb64.dev/qb64wiki/index.php/REDIM)|Full||
 |[Do...Loop](https://wiki.qb64.dev/qb64wiki/index.php/DO...LOOP)|Full||
 |[End](https://wiki.qb64.dev/qb64wiki/index.php/END)|Partial|Optional return code parameter is ignored|
@@ -24,6 +27,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Fix](https://wiki.qb64.dev/qb64wiki/index.php/FIX)|Full||
 |[For...Next](https://wiki.qb64.dev/qb64wiki/index.php/FOR...NEXT)|Full||
 |[Function](https://wiki.qb64.dev/qb64wiki/index.php/FUNCTION)|Full||
+|[Hex$](https://wiki.qb64.dev/qb64wiki/index.php/HEX$)|Full||
 |[If...Then](https://wiki.qb64.dev/qb64wiki/index.php/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"
 |[InKey$](https://wiki.qb64.dev/qb64wiki/index.php/INKEY$)|Full||
 |[Input](https://wiki.qb64.dev/qb64wiki/index.php/INPUT)|Full||
@@ -41,6 +45,11 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Mid$](https://wiki.qb64.dev/qb64wiki/index.php/MID$)|Full||
 |[Mki$](https://wiki.qb64.dev/qb64wiki/index.php/MKI$)|Full||
 |[Mkl$](https://wiki.qb64.dev/qb64wiki/index.php/MKL$)|Full||
+|[Oct](https://wiki.qb64.dev/qb64wiki/index.php/OCT$)|Full||
+|[Paint](https://wiki.qb64.dev/qb64wiki/index.php/PAINT)|Partial|Tiling patterns are not currently supported for the fillColor parameter|
+|[Point](https://wiki.qb64.dev/qb64wiki/index.php/POINT)|Full||
+|[Pos](https://wiki.qb64.dev/qb64wiki/index.php/POS)|Full||
+|[PReset](https://wiki.qb64.dev/qb64wiki/index.php/PRESET)|Full||
 |[Print](https://wiki.qb64.dev/qb64wiki/index.php/PRINT)|Partial|No file handle support|
 |[PSet](https://wiki.qb64.dev/qb64wiki/index.php/PSET)|Full||
 |[Right$](https://wiki.qb64.dev/qb64wiki/index.php/RIGHT$)|Full||
@@ -59,6 +68,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Swap](https://wiki.qb64.dev/qb64wiki/index.php/SWAP)|Full||
 |[System](https://wiki.qb64.dev/qb64wiki/index.php/SYSTEM)|Partial|Optional return code parameter is ignored|
 |[Tan](https://wiki.qb64.dev/qb64wiki/index.php/TAN)|Full||
+|[Time$](https://wiki.qb64.dev/qb64wiki/index.php/TIME$)|Full||
 |[Timer](https://wiki.qb64.dev/qb64wiki/index.php/TIMER)|Partial|Not currently supporting the optional accuracy parameter.|
 |[UBound](https://wiki.qb64.dev/qb64wiki/index.php/UBOUND)|Full||
 |[UCase$](https://wiki.qb64.dev/qb64wiki/index.php/UCASE$)|Full||
