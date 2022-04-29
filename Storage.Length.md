@@ -1,7 +1,7 @@
 Returns the number of values stored in browser storage.
 
 ## Syntax
-_length%_ = **StorageLength** _[(storageType)]_  
+_length%_ = **Storage.Length** _[(storageType)]_  
 
 ## Parameters
 * The optional _storageType_ parameter indicates the type of storage.  Default is LOCAL if not specified.
