@@ -1,7 +1,7 @@
 Clears all values from the browser storage.
 
 ## Syntax
-**StorageClear** _[storageType]_  
+**Storage.Clear** _[storageType]_  
 
 ## Parameters
 * The optional _storageType_ parameter indicates the type of storage.  Default is LOCAL if not specified.
