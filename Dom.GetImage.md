@@ -3,7 +3,7 @@ Returns the html canvas element associated with a QB image.
 This would include images created with a QB64 image keyword (i.e. _NewImage, _CopyImage) as well as the main screen image (0).
 
 ## Syntax
-_domElement_ = **DomGetImage** (_imageId&_)  
+_domElement_ = **Dom.GetImage** (_imageId&_)  
 
 ## Parameters
 * The _imageId&_ parameter indicates the id of the QB image.  
@@ -11,9 +11,9 @@ _domElement_ = **DomGetImage** (_imageId&_)
 
 
 ## See Also
-[[DomAdd]]
-[[DomContainer]]
-[[DomCreate]]
-[[DomEvent]]
-[[DomGet]]
-[[DomRemove]]
+[[Dom.Add]]
+[[Dom.Container]]
+[[Dom.Create]]
+[[Dom.Event]]
+[[Dom.Get]]
+[[Dom.Remove]]
