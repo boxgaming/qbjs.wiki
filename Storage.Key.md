@@ -3,7 +3,7 @@ Returns the key from browser storage identified by the key's index.
 The total number of keys stored in browser storage can be retrieved with the [[StorageLength]] function.
 
 ## Syntax
-_key$_ = **StorageKey** (_index%_ _[, storageType]_)  
+_key$_ = **Storage.Key** (_index%_ _[, storageType]_)  
 
 ## Parameters
 * The _index%_ parameter is the 0-based index of the storage key.
