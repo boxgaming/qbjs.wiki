@@ -20,11 +20,12 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * ~Add support for hex, oct and binary number literals~
 * ~Add support for RGB colors defined with number literals
   (e.g. Line (100, 100)-(200, 200), &HFFFF0099, BF )~
-* Update Screen, _Width, and _Height methods to support character-based screen sizing
+* ~Update _NewImage, _Width, and _Height methods to support character-based screen sizing~
 * Add support for additional QBasic/QB64 Keywords
   * ~Beep~
   * ~Paint~
-  * Csrlin
+  * ~Csrlin~
+  * ~Pos~
   * ~Point~
   * ~Preset~
   * ~Hex$~
@@ -33,6 +34,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~_Sinh~
   * ~_D2R~
   * ~_R2D~
+  * Time$
+  * Draw
 
 ### Future - Unscheduled
 #### Fixes
@@ -46,7 +49,6 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Update parser to not be reliant on spacing that is optional in QBasic/QB64 for proper conversion
 * Show runtime errors traced back to line in basic source in console window
 * Add support for addition QBasic/QB64 Keywords
-  * Draw
   * Play
   * Window
   * View
