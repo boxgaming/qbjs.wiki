@@ -1,7 +1,7 @@
 Sets value in browser storage identified by the storage key.
 
 ## Syntax
-**StorageSet** _key$_, _value$_ _[, storageType]_  
+**Storage.Set** _key$_, _value$_ _[, storageType]_  
 
 ## Parameters
 * The _key$_ parameter is a unique string that identifies the stored value.
@@ -13,8 +13,8 @@ Sets value in browser storage identified by the storage key.
 ## See Also
 [Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)  
 [Window.sessionStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage)  
-[[StorageGet]]
-[[StorageClear]]
-[[StorageKey]]
-[[StorageLength]]
-[[StorageRemove]]
+[[Storage.Get]]
+[[Storage.Clear]]
+[[Storage.Key]]
+[[Storage.Length]]
+[[Storage.Remove]]
