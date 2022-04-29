@@ -1,7 +1,7 @@
 Instructs the browser to display a dialog with an optional message, and to wait until the user dismisses the dialog.
 
 ## Syntax
-**Alert** [_message$_]
+**Dom.Alert** [_message$_]
 
 ## Parameters
 * The optional _message$_ parameter specifies the text to display in the dialog.
