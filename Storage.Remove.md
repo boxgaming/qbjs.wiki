@@ -1,7 +1,7 @@
 Removes a value from browser storage identified by the storage key.
 
 ## Syntax
-**StorageRemove** _key$_ _[, storageType]_  
+**Storage.Remove** _key$_ _[, storageType]_  
 
 ## Parameters
 * The _key$_ parameter is a unique string that identifies the stored value.
@@ -12,8 +12,8 @@ Removes a value from browser storage identified by the storage key.
 ## See Also
 [Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)  
 [Window.sessionStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage)  
-[[StorageGet]]
-[[StorageSet]]
-[[StorageClear]]
-[[StorageKey]]
-[[StorageLength]]
+[[Storage.Get]]
+[[Storage.Set]]
+[[Storage.Clear]]
+[[Storage.Key]]
+[[Storage.Length]]
