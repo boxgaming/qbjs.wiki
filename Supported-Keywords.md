@@ -153,7 +153,7 @@ Import Dom From "lib/web/dom.bas"
 |-------|-----------|
 |[[Alert]]|Instructs the browser to display a dialog with an optional message, and to wait until the user dismisses the dialog.|
 |[[Confirm]]|Instructs the browser to display a dialog with an optional message, and to wait until the user either confirms or cancels the dialog.|
-|[Add](DomAdd)|Adds an existing html element to a new parent element.|
+|[[DomAdd]]|Adds an existing html element to a new parent element.|
 |[[DomContainer]]|Returns the outermost containing html element for the QBJS application.|
 |[[DomCreate]]|Creates a new html element and adds it to the current page.|
 |[[DomEvent]]|Registers an event handler method that will be triggered when the specified event is fired.|
