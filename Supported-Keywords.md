@@ -140,10 +140,12 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QBJS Keywords
 |Keyword|Description|
 |-------|-----------|
-|[[Export]]|Specifies a sub or function that will be accessible in an exported module.|
-|[[Import]]|Imports an external module into the current program.|
+|[[Export]]|Specifies a Sub, Function or Const that will be accessible in an exported module.|
+|[[Import]]|Imports an external module for use in the calling program.|
 
 ## QBJS Standard Modules
+In an effort to balance the ability for the language to grow beyond the original QBasic and QB64 built-in keywords, QBJS has introduced the concept of importable modules.  The bulk of features added beyond the original core keywords will be provided as standard, optional libraries which can be imported as needed per program.
+
 ### Dom
 This module provides access to the current web page's document object model.
 ```vb
