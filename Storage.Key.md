@@ -14,8 +14,8 @@ _key$_ = **StorageKey** (_index%_ _[, storageType]_)
 ## See Also
 [Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)  
 [Window.sessionStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage)  
-[[StorageSet]]
-[[StorageClear]]
-[[StorageKey]]
-[[StorageLength]]
-[[StorageRemove]]
+[[Storage.Set]]
+[[Storage.Clear]]
+[[Storage.Key]]
+[[Storage.Length]]
+[[Storage.Remove]]
