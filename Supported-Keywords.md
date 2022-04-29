@@ -94,7 +94,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_FontHeight](https://wiki.qb64.dev/qb64wiki/index.php/FONTHEIGHT)|Partial|Only monotype default font 16 supported at present|
 |[_FontWidth](https://wiki.qb64.dev/qb64wiki/index.php/FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
 |[_FreeImage](https://wiki.qb64.dev/qb64wiki/index.php/FREEIMAGE)|Full||
-|[_FullScreen](https://wiki.qb64.dev/qb64wiki/index.php/FULLSCREEN)|Partial|At present _STRETCH and _SQUAREPIXELS and _SMOOTH keywords are ignored.<br/> All calls to _FullScreen are equivalent to the following in QB64:<br/> ``` _FullScreen _SQUAREPIXELS _SMOOTH ```|
+|[_FullScreen](https://wiki.qb64.dev/qb64wiki/index.php/FULLSCREEN)|Partial|At present _STRETCH and _SQUAREPIXELS and _SMOOTH keywords are ignored.<br/> All calls to _FullScreen except for ``` _FullScreen _OFF ``` are equivalent to the following in QB64:<br/> ``` _FullScreen _SQUAREPIXELS _SMOOTH ```|
 |[_Green](https://wiki.qb64.dev/qb64wiki/index.php/GREEN)|Partial|Optional imageHandle parameter is not supported|
 |[_Green32](https://wiki.qb64.dev/qb64wiki/index.php/GREEN32)|Full||
 |[_Height](https://wiki.qb64.dev/qb64wiki/index.php/HEIGHT)|Full||
@@ -140,9 +140,20 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QBJS Keywords
 |Keyword|Description|
 |-------|-----------|
+|[[Export]]|Specifies a sub or function that will be accessible in an exported module.|
+|[[Import]]|Imports an external module into the current program.|
+
+## QBJS Standard Modules
+### Dom
+This module provides access to the current web page's document object model.
+```vb
+Import Dom From "lib/web/dom.bas"
+```  
+|Keyword|Description|
+|-------|-----------|
 |[[Alert]]|Instructs the browser to display a dialog with an optional message, and to wait until the user dismisses the dialog.|
 |[[Confirm]]|Instructs the browser to display a dialog with an optional message, and to wait until the user either confirms or cancels the dialog.|
-|[[DomAdd]]|Adds an existing html element to a new parent element.|
+|[Add](DomAdd)|Adds an existing html element to a new parent element.|
 |[[DomContainer]]|Returns the outermost containing html element for the QBJS application.|
 |[[DomCreate]]|Creates a new html element and adds it to the current page.|
 |[[DomEvent]]|Registers an event handler method that will be triggered when the specified event is fired.|
@@ -150,6 +161,14 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[[DomGetImage]]|Returns the html canvas element associated with a QB image.|
 |[[DomRemove]]|Removes an html element from the page.|
 |[[Prompt]]|Instructs the browser to display a dialog with an optional message prompting the user to input some text, and to wait until the user either submits the text or cancels the dialog.|
+
+### Storage
+This module provides access to the browser local and session storage.
+```vb
+Import Storage From "lib/web/storage.bas"
+```  
+|Keyword|Description|
+|-------|-----------|
 |[[StorageClear]]|Clears all values from the browser storage.|
 |[[StorageGet]]|Returns a value from browser storage identified by the storage key.|
 |[[StorageKey]]|Returns the key from browser storage identified by the key's index.|
