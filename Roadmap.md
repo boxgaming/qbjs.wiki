@@ -21,7 +21,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * ~Add support for RGB colors defined with number literals
   (e.g. Line (100, 100)-(200, 200), &HFFFF0099, BF )~
 * ~Update _NewImage, _Width, and _Height methods to support character-based screen sizing~
-* Add support for additional QBasic/QB64 Keywords
+* ~Add support for additional QBasic/QB64 Keywords~
   * ~Beep~
   * ~Paint~
   * ~Csrlin~
@@ -34,8 +34,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~_Sinh~
   * ~_D2R~
   * ~_R2D~
-  * Time$
-  * Draw
+  * ~Time$~
+  * ~Draw~
 
 ### Future - Unscheduled
 #### Fixes
