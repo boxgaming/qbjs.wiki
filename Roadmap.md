@@ -41,6 +41,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 #### Fixes
 * Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
   _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_
+* Add support for comma-separated Next statements
+* Add support for comma-separated Const declarations
 
 #### Enhancements
 * Add support for Data/Read/Restore
