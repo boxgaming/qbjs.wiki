@@ -1,7 +1,7 @@
 Provides the ability to include library "modules" from external source files into your program. 
 
 ## Syntax
-**Import** _alias_ From _sourcePath_
+**Import** _alias_ From _sourcePath$_
 
 ## Parameters
 * The _alias_ specifies the prefix that will be used when referencing Functions, Subs or Consts that have been exported for use by the library.
