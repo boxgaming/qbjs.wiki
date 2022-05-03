@@ -1,4 +1,4 @@
-Provides the ability to include library "modules" from external source files into your program.  
+Provides the ability to include library "modules" from external source files into your program. 
 
 ## Syntax
 **Import** _alias_ From _sourcePath_
@@ -8,11 +8,25 @@ Provides the ability to include library "modules" from external source files int
 * The _sourcePath_ specifies the relative or absolute URL of the library module to import.
 
 ## Example
+_Example 1: Dynamically create html elements and add them to the current page using the standard Dom library._
+```vb
+Import Dom From "lib/web/dom.bas"
+
+Dim div
+div = Dom.Create("div")
+Dom.Create "button", div, "Push Me"
+```
+_Example 2: Import user-defined libraries._
+```vb
+Import MyLib From "https://raw.githubusercontent.com/boxgaming/qbjs/main/samples/include/test.bas"
+Import Maths From "https://raw.githubusercontent.com/boxgaming/qbjs/main/samples/include/maths.bas"
+ 
+MyLib.DoStuff          ' Call exported sub
+Print MyLib.GetThings  ' Call exported function
+ 
+Print Maths.Factorial(10)
+Print Maths.Plus1(11)
+```
 
 ## See Also
-[[Dom.Container]]
-[[Dom.Create]]
-[[Dom.Event]]
-[[Dom.Get]]
-[[Dom.GetImage]]
-[[Dom.Remove]]
+[[Export]]
