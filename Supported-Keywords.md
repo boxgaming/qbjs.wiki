@@ -142,6 +142,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |-------|-----------|
 |[[Export]]|Specifies a Sub, Function or Const that will be accessible in an exported module.|
 |[[Import]]|Imports an external module for use in the calling program.|
+|[[IncludeJS]]|Includes a javascript library for use by the current program.|
 
 ## QBJS Standard Modules
 In an effort to provide the ability for the language to grow in a scalable, modular manner beyond the original QBasic and QB64 built-in keywords, QBJS has introduced the concept of importable modules.  The bulk of features added beyond the original core keywords will be provided as standard, optional library modules which can be imported as needed.
