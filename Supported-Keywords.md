@@ -74,6 +74,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[UCase$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/UCASE$)|Full||
 |[Val](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/VAL)|Full||
 |[While...WEnd](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/WHILE...WEND)|Full||
+|[Window](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/WINDOW)|Full||
 
 ## QB64 Keywords
 |Keyword|Support|Notes|
