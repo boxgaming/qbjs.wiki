@@ -36,6 +36,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~_R2D~
   * ~Time$~
   * ~Draw~
+  * Window
 
 ### Future - Unscheduled
 #### Fixes
@@ -52,6 +53,5 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Show runtime errors traced back to line in basic source in console window
 * Add support for addition QBasic/QB64 Keywords
   * Play
-  * Window
   * View
 * Add support for _MapTriangle
