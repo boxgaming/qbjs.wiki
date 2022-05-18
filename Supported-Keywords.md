@@ -42,7 +42,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Locate](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LOCATE)|Partial|Only monotype font 16 supported at present|
 |[Log](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LOG)|Full||
 |[LTrim$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LTRIM$)|Full||
-|[Mid$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MID$)|Full||
+|[Mid$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MID$)|Partial|Only the Mid$ function is supported at present|
 |[Mki$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MKI$)|Full||
 |[Mkl$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MKL$)|Full||
 |[Oct](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/OCT$)|Full||
