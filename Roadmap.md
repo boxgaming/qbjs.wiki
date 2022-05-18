@@ -2,12 +2,13 @@ Future updates for planned releases will be maintained here as the project progr
 
 _Note: Items with strikethrough text indicate that the fix/enhancement has been pushed to the [QBJS-Dev](https://boxgm.itch.io/qbjs-dev) server._
 
-### 0.4.0-beta
+### 0.5.0-beta
 #### Fixes
 * Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
   _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_
 * Add support for comma-separated Next statements
 * Add support for comma-separated Const declarations
+* Keyboard input does not enable virtual keyboard on mobile
 
 #### Enhancements
 * Add support for Data/Read/Restore
