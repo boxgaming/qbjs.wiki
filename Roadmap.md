@@ -8,7 +8,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_
 * Add support for comma-separated Next statements
 * Add support for comma-separated Const declarations
-* Keyboard input does not enable virtual keyboard on mobile
+* Syntax error when optional color parameter is not specified on Line command but B or BF option is
 
 #### Enhancements
 * Add support for Data/Read/Restore
@@ -18,6 +18,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for addition QBasic/QB64 Keywords
   * Play
   * View
+* Enable virtual keyboard for keyboard input on mobile (InKey$)
 
 ### Future - Unscheduled
 #### Enhancements
