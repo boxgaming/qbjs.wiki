@@ -9,15 +9,18 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for comma-separated Next statements
 * Add support for comma-separated Const declarations
 * Syntax error when optional color parameter is not specified on Line command but B or BF option is
+* Add support for textured lines
 
 #### Enhancements
 * Add support for Data/Read/Restore
+* Rnd algorithm updated to be compatible with QB/QB64, including support for Randomize
 * Allow QB64 keywords to be referenced with or without leading underscore
 * Update parser to not be reliant on spacing that is optional in QBasic/QB64 for proper conversion
 * Show runtime errors traced back to line in basic source in console window
 * Add support for addition QBasic/QB64 Keywords
   * Play
   * View
+  * Randomize
 * Enable virtual keyboard for keyboard input on mobile (InKey$)
 
 ### Future - Unscheduled
