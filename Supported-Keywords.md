@@ -4,139 +4,139 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |Keyword|Support|Notes|
 |-------|--------|--------|
 |[Abs](https://github.com/QB64Official/qb64/wiki/ABS)|Full||
-|[Asc](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/ASC)|Full||
-|[Atn](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/ATN)|Full||
-|[Beep](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/BEEP)|Full||
-|[Call](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/CALL)|Full||
-|[Chr$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/CHR$)|Full||
-|[Cls](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/CLS)|Partial|No support for optional method parameter. Entire screen will be cleared regardless of selected method.|
-|[Circle](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/CIRCLE)|Partial|No support for optional aspect parameter|
-|[Color](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/COLOR)|Partial|RGB colors only supported when created with one of the supported RGB functions. <br/>Legacy 256 color table supported regardless of screen mode.|
-|[Command$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/COMMAND$)|Limited|Always returns an empty string|
-|[Cos](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/COS)|Full||
-|[Csrlin](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/CSRLIN)|Full||
-|[Cvi](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/CVI)|Full||
-|[Cvl](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/CVL)|Full||
-|[Dim](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/DIM)|Full||
-|[Draw](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/DRAW)|Full||
-|[ReDim](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/REDIM)|Full||
-|[Do...Loop](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/DO...LOOP)|Full||
-|[End](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/END)|Partial|Optional return code parameter is ignored|
-|[Exit](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/EXIT)|Full||
-|[Exp](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/EXP)|Full||
-|[Fix](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/FIX)|Full||
-|[For...Next](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/FOR...NEXT)|Full||
-|[Function](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/FUNCTION)|Full||
-|[Hex$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/HEX$)|Full||
-|[If...Then](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"
-|[InKey$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/INKEY$)|Full||
-|[Input](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/INPUT)|Full||
-|[InStr](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/INSTR)|Full||
-|[Int](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/INT)|Full||
-|[LBound](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LBOUND)|Full||
-|[LCase$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LCASE$)|Full||
-|[Left$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LEFT$)|Full||
-|[Len](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LEN)|Full||
-|[Line](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LINE)|Partial|No support for dashed/dotted line patterns|
-|[Line Input](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LINE_INPUT)|Full||
-|[Locate](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LOCATE)|Partial|Only monotype font 16 supported at present|
-|[Log](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LOG)|Full||
-|[LTrim$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LTRIM$)|Full||
-|[Mid$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MID$)|Partial|Only the Mid$ function is supported at present|
-|[Mki$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MKI$)|Full||
-|[Mkl$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MKL$)|Full||
-|[Oct](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/OCT$)|Full||
-|[Paint](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/PAINT)|Partial|Tiling patterns are not currently supported for the fillColor parameter|
-|[Point](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/POINT)|Full||
-|[Pos](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/POS)|Full||
-|[PReset](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/PRESET)|Full||
-|[Print](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/PRINT)|Partial|No file handle support|
-|[PSet](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/PSET)|Full||
-|[Right$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RIGHT$)|Full||
-|[RTrim$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RTRIM$)|Full||
-|[Rnd](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RND)|Partial|Parameters passed to this method are ignored.  A new random number is generated for each call.|
-|[Screen](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SCREEN)|Partial|Optional active_page and visual_page parameters are not supported.|
-|[Select Case](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SELECT_CASE)|Partial|No support currently for "SELECT EVERYCASE" or "CASE [lowerValue] TO [upperValue]|
-|[Space$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SPACE)|Full||
-|[String$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/STRING$)|Full||
-|[Sgn](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SGN)|Full||
-|[Sin](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SIN)|Full||
-|[Sleep](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SLEEP)|Full||
-|[Sqr](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SQR)|Full||
-|[Str$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/STR$)|Full||
-|[Sub](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SUB)|Full||
-|[Swap](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SWAP)|Full||
-|[System](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SYSTEM)|Partial|Optional return code parameter is ignored|
-|[Tan](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/TAN)|Full||
-|[Time$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/TIME$)|Full||
-|[Timer](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/TIMER)|Partial|Not currently supporting the optional accuracy parameter.|
-|[UBound](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/UBOUND)|Full||
-|[UCase$](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/UCASE$)|Full||
-|[Val](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/VAL)|Full||
-|[While...WEnd](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/WHILE...WEND)|Full||
-|[Window](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/WINDOW)|Full||
+|[Asc](https://github.com/QB64Official/qb64/wiki/ASC)|Full||
+|[Atn](https://github.com/QB64Official/qb64/wiki/ATN)|Full||
+|[Beep](https://github.com/QB64Official/qb64/wiki/BEEP)|Full||
+|[Call](https://github.com/QB64Official/qb64/wiki/CALL)|Full||
+|[Chr$](https://github.com/QB64Official/qb64/wiki/CHR$)|Full||
+|[Cls](https://github.com/QB64Official/qb64/wiki/CLS)|Partial|No support for optional method parameter. Entire screen will be cleared regardless of selected method.|
+|[Circle](https://github.com/QB64Official/qb64/wiki/CIRCLE)|Partial|No support for optional aspect parameter|
+|[Color](https://github.com/QB64Official/qb64/wiki/COLOR)|Partial|RGB colors only supported when created with one of the supported RGB functions. <br/>Legacy 256 color table supported regardless of screen mode.|
+|[Command$](https://github.com/QB64Official/qb64/wiki/COMMAND$)|Limited|Always returns an empty string|
+|[Cos](https://github.com/QB64Official/qb64/wiki/COS)|Full||
+|[Csrlin](https://github.com/QB64Official/qb64/wiki/CSRLIN)|Full||
+|[Cvi](https://github.com/QB64Official/qb64/wiki/CVI)|Full||
+|[Cvl](https://github.com/QB64Official/qb64/wiki/CVL)|Full||
+|[Dim](https://github.com/QB64Official/qb64/wiki/DIM)|Full||
+|[Draw](https://github.com/QB64Official/qb64/wiki/DRAW)|Full||
+|[ReDim](https://github.com/QB64Official/qb64/wiki/REDIM)|Full||
+|[Do...Loop](https://github.com/QB64Official/qb64/wiki/DO...LOOP)|Full||
+|[End](https://github.com/QB64Official/qb64/wiki/END)|Partial|Optional return code parameter is ignored|
+|[Exit](https://github.com/QB64Official/qb64/wiki/EXIT)|Full||
+|[Exp](https://github.com/QB64Official/qb64/wiki/EXP)|Full||
+|[Fix](https://github.com/QB64Official/qb64/wiki/FIX)|Full||
+|[For...Next](https://github.com/QB64Official/qb64/wiki/FOR...NEXT)|Full||
+|[Function](https://github.com/QB64Official/qb64/wiki/FUNCTION)|Full||
+|[Hex$](https://github.com/QB64Official/qb64/wiki/HEX$)|Full||
+|[If...Then](https://github.com/QB64Official/qb64/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"
+|[InKey$](https://github.com/QB64Official/qb64/wiki/INKEY$)|Full||
+|[Input](https://github.com/QB64Official/qb64/wiki/INPUT)|Full||
+|[InStr](https://github.com/QB64Official/qb64/wiki/INSTR)|Full||
+|[Int](https://github.com/QB64Official/qb64/wiki/INT)|Full||
+|[LBound](https://github.com/QB64Official/qb64/wiki/LBOUND)|Full||
+|[LCase$](https://github.com/QB64Official/qb64/wiki/LCASE$)|Full||
+|[Left$](https://github.com/QB64Official/qb64/wiki/LEFT$)|Full||
+|[Len](https://github.com/QB64Official/qb64/wiki/LEN)|Full||
+|[Line](https://github.com/QB64Official/qb64/wiki/LINE)|Partial|No support for dashed/dotted line patterns|
+|[Line Input](https://github.com/QB64Official/qb64/wiki/LINE_INPUT)|Full||
+|[Locate](https://github.com/QB64Official/qb64/wiki/LOCATE)|Partial|Only monotype font 16 supported at present|
+|[Log](https://github.com/QB64Official/qb64/wiki/LOG)|Full||
+|[LTrim$](https://github.com/QB64Official/qb64/wiki/LTRIM$)|Full||
+|[Mid$](https://github.com/QB64Official/qb64/wiki/MID$)|Partial|Only the Mid$ function is supported at present|
+|[Mki$](https://github.com/QB64Official/qb64/wiki/MKI$)|Full||
+|[Mkl$](https://github.com/QB64Official/qb64/wiki/MKL$)|Full||
+|[Oct](https://github.com/QB64Official/qb64/wiki/OCT$)|Full||
+|[Paint](https://github.com/QB64Official/qb64/wiki/PAINT)|Partial|Tiling patterns are not currently supported for the fillColor parameter|
+|[Point](https://github.com/QB64Official/qb64/wiki/POINT)|Full||
+|[Pos](https://github.com/QB64Official/qb64/wiki/POS)|Full||
+|[PReset](https://github.com/QB64Official/qb64/wiki/PRESET)|Full||
+|[Print](https://github.com/QB64Official/qb64/wiki/PRINT)|Partial|No file handle support|
+|[PSet](https://github.com/QB64Official/qb64/wiki/PSET)|Full||
+|[Right$](https://github.com/QB64Official/qb64/wiki/RIGHT$)|Full||
+|[RTrim$](https://github.com/QB64Official/qb64/wiki/RTRIM$)|Full||
+|[Rnd](https://github.com/QB64Official/qb64/wiki/RND)|Partial|Parameters passed to this method are ignored.  A new random number is generated for each call.|
+|[Screen](https://github.com/QB64Official/qb64/wiki/SCREEN)|Partial|Optional active_page and visual_page parameters are not supported.|
+|[Select Case](https://github.com/QB64Official/qb64/wiki/SELECT_CASE)|Partial|No support currently for "SELECT EVERYCASE" or "CASE [lowerValue] TO [upperValue]|
+|[Space$](https://github.com/QB64Official/qb64/wiki/SPACE)|Full||
+|[String$](https://github.com/QB64Official/qb64/wiki/STRING$)|Full||
+|[Sgn](https://github.com/QB64Official/qb64/wiki/SGN)|Full||
+|[Sin](https://github.com/QB64Official/qb64/wiki/SIN)|Full||
+|[Sleep](https://github.com/QB64Official/qb64/wiki/SLEEP)|Full||
+|[Sqr](https://github.com/QB64Official/qb64/wiki/SQR)|Full||
+|[Str$](https://github.com/QB64Official/qb64/wiki/STR$)|Full||
+|[Sub](https://github.com/QB64Official/qb64/wiki/SUB)|Full||
+|[Swap](https://github.com/QB64Official/qb64/wiki/SWAP)|Full||
+|[System](https://github.com/QB64Official/qb64/wiki/SYSTEM)|Partial|Optional return code parameter is ignored|
+|[Tan](https://github.com/QB64Official/qb64/wiki/TAN)|Full||
+|[Time$](https://github.com/QB64Official/qb64/wiki/TIME$)|Full||
+|[Timer](https://github.com/QB64Official/qb64/wiki/TIMER)|Partial|Not currently supporting the optional accuracy parameter.|
+|[UBound](https://github.com/QB64Official/qb64/wiki/UBOUND)|Full||
+|[UCase$](https://github.com/QB64Official/qb64/wiki/UCASE$)|Full||
+|[Val](https://github.com/QB64Official/qb64/wiki/VAL)|Full||
+|[While...WEnd](https://github.com/QB64Official/qb64/wiki/WHILE...WEND)|Full||
+|[Window](https://github.com/QB64Official/qb64/wiki/WINDOW)|Full||
 
 ## QB64 Keywords
 |Keyword|Support|Notes|
 |-------|--------|--------|
-|[_Alpha](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/ALPHA)|Partial|Optional imageHandle parameter is not supported|
-|[_Alpha32](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/ALPHA32)|Full||
-|[_Atan2](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/ATAN2)|Full||
-|[_AutoDisplay](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/AUTODISPLAY)|Limited|Always returns true (-1). <br/>QBJS display refresh is always handled automatically. This method is included for compatibility.|
-|[_Blue](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/BLUE)|Partial|Optional imageHandle parameter is not supported|
-|[_Blue32](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/BLUE32)|Full||
-|[_Continue](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/CONTINUE)|Full||
-|[_Cosh](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/COSH)|Full||
-|[_CopyImage](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/COPYIMAGE)|Full||
-|[_D2R](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/D2R)|Full||
-|[_Delay](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/DELAY)|Full||
-|[_Dest](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/DEST)|Full||
-|[_Display](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/DISPLAY)|Limited|Sub version of this method has no effect.  Function always returns 0. <br/>QBJS display refresh is handled automatically.  This method is included for compatibility.|
-|[_FontHeight](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/FONTHEIGHT)|Partial|Only monotype default font 16 supported at present|
-|[_FontWidth](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
-|[_FreeImage](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/FREEIMAGE)|Full||
-|[_FullScreen](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/FULLSCREEN)|Partial|At present _STRETCH and _SQUAREPIXELS and _SMOOTH keywords are ignored.<br/> All calls to _FullScreen except for ``` _FullScreen _OFF ``` are equivalent to the following in QB64:<br/> ``` _FullScreen _SQUAREPIXELS _SMOOTH ```|
-|[_Green](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/GREEN)|Partial|Optional imageHandle parameter is not supported|
-|[_Green32](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/GREEN32)|Full||
-|[_Height](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/HEIGHT)|Full||
-|[_InStrRev](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/INSTRREV)|Full||
-|[_KeyClear](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/KEYCLEAR)|Partial|Option 3 has no effect for buffer parameter as there is no support for INP(&H60) buffer.|
-|[_KeyDown](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/KEYDOWN)|Full||
-|[_KeyHit](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/KEYHIT)|Full||
-|[_Limit](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LIMIT)|Full||
-|[_LoadImage](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/LOADIMAGE)|Full||
-|[_MouseButton](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MOUSEINPUT)|Full||
-|[_MouseInput](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MOUSEINPUT)|Partial|Not currently detecting scroll wheel events.|
-|[_MouseX](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MOUSEX)|Full||
-|[_MouseY](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/MOUSEY)|Full||
-|[_NewImage](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/NEWIMAGE)|Full||
-|[_Pi](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/PI)|Full||
-|[_PrintString](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
-|[_PrintWidth](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
-|[_PutImage](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/PUTIMAGE)|Partial|Images are not reversed when dx2 and dy2 are greater than dx1 and dy1.|
-|[_R2D](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/R2D)|Full||
-|[_Red](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RED)|Partial|The optional imageHandle parameter is not supported|
-|[_Red32](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RED32)|Full||
-|[_Resize](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RESIZE)|Full||
-|[_ResizeHeight](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RESIZEHEIGHT)|Full||
-|[_ResizeWidth](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RESIZEWIDTH)|Full||
-|[_RGB](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RGB)|Partial|The optional imageHandle parameter is not supported|
-|[_RGBA](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RGBA)|Partial|The optional imageHandle parameter is not supported|
-|[_RGB32](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RGB32)|Full||
-|[_RGBA32](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/RGBA32)|Full||
-|[_Round](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/ROUND)|Full||
-|[_ScreenExists](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SCREENEXISTS)|Limited|Always returns true|
-|[_Sinh](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SINH)|Full||
-|[_SndClose](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SNDCLOSE)|Full||
-|[_SndLoop](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SNDLOOP)|Full||
-|[_SndOpen](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SNDOPEN)|Full||
-|[_SndPause](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SNDPAUSE)|Full||
-|[_SndPlay](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SNDPLAY)|Full||
-|[_SndStop](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SNDSTOP)|Full||
-|[_SndVol](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/SNDVOL)|Full||
-|[_Title](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/TITLE)|Full||
-|[_Trim](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/TRIM)|Full||
-|[_Width](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/WIDTH)|Full||
+|[_Alpha](https://github.com/QB64Official/qb64/wiki/_ALPHA)|Partial|Optional imageHandle parameter is not supported|
+|[_Alpha32](https://github.com/QB64Official/qb64/wiki/_ALPHA32)|Full||
+|[_Atan2](https://github.com/QB64Official/qb64/wiki/_ATAN2)|Full||
+|[_AutoDisplay](https://github.com/QB64Official/qb64/wiki/_AUTODISPLAY)|Limited|Always returns true (-1). <br/>QBJS display refresh is always handled automatically. This method is included for compatibility.|
+|[_Blue](https://github.com/QB64Official/qb64/wiki/_BLUE)|Partial|Optional imageHandle parameter is not supported|
+|[_Blue32](https://github.com/QB64Official/qb64/wiki/_BLUE32)|Full||
+|[_Continue](https://github.com/QB64Official/qb64/wiki/_CONTINUE)|Full||
+|[_Cosh](https://github.com/QB64Official/qb64/wiki/_COSH)|Full||
+|[_CopyImage](https://github.com/QB64Official/qb64/wiki/_COPYIMAGE)|Full||
+|[_D2R](https://github.com/QB64Official/qb64/wiki/_D2R)|Full||
+|[_Delay](https://github.com/QB64Official/qb64/wiki/_DELAY)|Full||
+|[_Dest](https://github.com/QB64Official/qb64/wiki/_DEST)|Full||
+|[_Display](https://github.com/QB64Official/qb64/wiki/_DISPLAY)|Limited|Sub version of this method has no effect.  Function always returns 0. <br/>QBJS display refresh is handled automatically.  This method is included for compatibility.|
+|[_FontHeight](https://github.com/QB64Official/qb64/wiki/_FONTHEIGHT)|Partial|Only monotype default font 16 supported at present|
+|[_FontWidth](https://github.com/QB64Official/qb64/wiki/_FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
+|[_FreeImage](https://github.com/QB64Official/qb64/wiki/_FREEIMAGE)|Full||
+|[_FullScreen](https://github.com/QB64Official/qb64/wiki/_FULLSCREEN)|Partial|At present _STRETCH and _SQUAREPIXELS and _SMOOTH keywords are ignored.<br/> All calls to _FullScreen except for ``` _FullScreen _OFF ``` are equivalent to the following in QB64:<br/> ``` _FullScreen _SQUAREPIXELS _SMOOTH ```|
+|[_Green](https://github.com/QB64Official/qb64/wiki/_GREEN)|Partial|Optional imageHandle parameter is not supported|
+|[_Green32](https://github.com/QB64Official/qb64/wiki/_GREEN32)|Full||
+|[_Height](https://github.com/QB64Official/qb64/wiki/_HEIGHT)|Full||
+|[_InStrRev](https://github.com/QB64Official/qb64/wiki/_INSTRREV)|Full||
+|[_KeyClear](https://github.com/QB64Official/qb64/wiki/_KEYCLEAR)|Partial|Option 3 has no effect for buffer parameter as there is no support for INP(&H60) buffer.|
+|[_KeyDown](https://github.com/QB64Official/qb64/wiki/_KEYDOWN)|Full||
+|[_KeyHit](https://github.com/QB64Official/qb64/wiki/_KEYHIT)|Full||
+|[_Limit](https://github.com/QB64Official/qb64/wiki/_LIMIT)|Full||
+|[_LoadImage](https://github.com/QB64Official/qb64/wiki/_LOADIMAGE)|Full||
+|[_MouseButton](https://github.com/QB64Official/qb64/wiki/_MOUSEINPUT)|Full||
+|[_MouseInput](https://github.com/QB64Official/qb64/wiki/_MOUSEINPUT)|Partial|Not currently detecting scroll wheel events.|
+|[_MouseX](https://github.com/QB64Official/qb64/wiki/_MOUSEX)|Full||
+|[_MouseY](https://github.com/QB64Official/qb64/wiki/_MOUSEY)|Full||
+|[_NewImage](https://github.com/QB64Official/qb64/wiki/_NEWIMAGE)|Full||
+|[_Pi](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
+|[_PrintString](https://github.com/QB64Official/qb64/wiki/_PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
+|[_PrintWidth](https://github.com/QB64Official/qb64/wiki/_PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
+|[_PutImage](https://github.com/QB64Official/qb64/wiki/_PUTIMAGE)|Partial|Images are not reversed when dx2 and dy2 are greater than dx1 and dy1.|
+|[_R2D](https://github.com/QB64Official/qb64/wiki/_R2D)|Full||
+|[_Red](https://github.com/QB64Official/qb64/wiki/_RED)|Partial|The optional imageHandle parameter is not supported|
+|[_Red32](https://github.com/QB64Official/qb64/wiki/_RED32)|Full||
+|[_Resize](https://github.com/QB64Official/qb64/wiki/_RESIZE)|Full||
+|[_ResizeHeight](https://github.com/QB64Official/qb64/wiki/_RESIZEHEIGHT)|Full||
+|[_ResizeWidth](https://github.com/QB64Official/qb64/wiki/_RESIZEWIDTH)|Full||
+|[_RGB](https://github.com/QB64Official/qb64/wiki/_RGB)|Partial|The optional imageHandle parameter is not supported|
+|[_RGBA](https://github.com/QB64Official/qb64/wiki/_RGBA)|Partial|The optional imageHandle parameter is not supported|
+|[_RGB32](https://github.com/QB64Official/qb64/wiki/_RGB32)|Full||
+|[_RGBA32](https://github.com/QB64Official/qb64/wiki/_RGBA32)|Full||
+|[_Round](https://github.com/QB64Official/qb64/wiki/_ROUND)|Full||
+|[_ScreenExists](https://github.com/QB64Official/qb64/wiki/S_CREENEXISTS)|Limited|Always returns true|
+|[_Sinh](https://github.com/QB64Official/qb64/wiki/_SINH)|Full||
+|[_SndClose](https://github.com/QB64Official/qb64/wiki/_SNDCLOSE)|Full||
+|[_SndLoop](https://github.com/QB64Official/qb64/wiki/_SNDLOOP)|Full||
+|[_SndOpen](https://github.com/QB64Official/qb64/wiki/_SNDOPEN)|Full||
+|[_SndPause](https://github.com/QB64Official/qb64/wiki/_SNDPAUSE)|Full||
+|[_SndPlay](https://github.com/QB64Official/qb64/wiki/_SNDPLAY)|Full||
+|[_SndStop](https://github.com/QB64Official/qb64/wiki/_SNDSTOP)|Full||
+|[_SndVol](https://github.com/QB64Official/qb64/wiki/_SNDVOL)|Full||
+|[_Title](https://github.com/QB64Official/qb64/wiki/_TITLE)|Full||
+|[_Trim](https://github.com/QB64Official/qb64/wiki/_TRIM)|Full||
+|[_Width](https://github.com/QB64Official/qb64/wiki/_WIDTH)|Full||
 
 ## QBJS Keywords
 |Keyword|Description|
