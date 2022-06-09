@@ -3,7 +3,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QBasic 4.5 Keywords
 |Keyword|Support|Notes|
 |-------|--------|--------|
-|[Abs](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/ABS)|Full||
+|[Abs](https://github.com/QB64Official/qb64/wiki/ABS)|Full||
 |[Asc](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/ASC)|Full||
 |[Atn](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/ATN)|Full||
 |[Beep](https://www.studiopond.uk/qb64wiki/www.qb64.org/wiki/BEEP)|Full||
