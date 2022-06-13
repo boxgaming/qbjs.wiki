@@ -134,6 +134,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_SndPlay](https://github.com/QB64Official/qb64/wiki/_SNDPLAY)|Full||
 |[_SndStop](https://github.com/QB64Official/qb64/wiki/_SNDSTOP)|Full||
 |[_SndVol](https://github.com/QB64Official/qb64/wiki/_SNDVOL)|Full||
+|[_Source](https://github.com/QB64Official/qb64/wiki/_SOURCE)|Full||
 |[_Title](https://github.com/QB64Official/qb64/wiki/_TITLE)|Full||
 |[_Trim](https://github.com/QB64Official/qb64/wiki/_TRIM)|Full||
 |[_Width](https://github.com/QB64Official/qb64/wiki/_WIDTH)|Full||
