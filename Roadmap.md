@@ -24,6 +24,15 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * Read
   * Restore
   * View
+  * _Acos
+  * _Acosh
+  * _Asin
+  * _Asinh
+  * _Atanh
+  * _Coth
+  * _Csch
+  * _Sech
+  * _Tanh
 * Enable virtual keyboard for keyboard input on mobile (InKey$)
 
 ### Future - Unscheduled
