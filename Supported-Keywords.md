@@ -45,7 +45,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Mid$](https://github.com/QB64Official/qb64/wiki/MID$)|Partial|Only the Mid$ function is supported at present|
 |[Mki$](https://github.com/QB64Official/qb64/wiki/MKI$)|Full||
 |[Mkl$](https://github.com/QB64Official/qb64/wiki/MKL$)|Full||
-|[Oct](https://github.com/QB64Official/qb64/wiki/OCT$)|Full||
+|[Oct$](https://github.com/QB64Official/qb64/wiki/OCT$)|Full||
 |[Paint](https://github.com/QB64Official/qb64/wiki/PAINT)|Partial|Tiling patterns are not currently supported for the fillColor parameter|
 |[Point](https://github.com/QB64Official/qb64/wiki/POINT)|Full||
 |[Pos](https://github.com/QB64Official/qb64/wiki/POS)|Full||
