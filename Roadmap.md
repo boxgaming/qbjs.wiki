@@ -17,10 +17,13 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Allow QB64 keywords to be referenced with or without leading underscore
 * Update parser to not be reliant on spacing that is optional in QBasic/QB64 for proper conversion
 * Show runtime errors traced back to line in basic source in console window
-* Add support for addition QBasic/QB64 Keywords
+* Add support for additional QBasic/QB64 Keywords
+  * Data
   * Play
-  * View
   * Randomize
+  * Read
+  * Restore
+  * View
 * Enable virtual keyboard for keyboard input on mobile (InKey$)
 
 ### Future - Unscheduled
