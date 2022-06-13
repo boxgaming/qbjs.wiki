@@ -9,8 +9,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Beep](https://github.com/QB64Official/qb64/wiki/BEEP)|Full||
 |[Call](https://github.com/QB64Official/qb64/wiki/CALL)|Full||
 |[Chr$](https://github.com/QB64Official/qb64/wiki/CHR$)|Full||
+|[Circle](https://github.com/QB64Official/qb64/wiki/CIRCLE)|Full||
 |[Cls](https://github.com/QB64Official/qb64/wiki/CLS)|Partial|No support for optional method parameter. Entire screen will be cleared regardless of selected method.|
-|[Circle](https://github.com/QB64Official/qb64/wiki/CIRCLE)|Partial|No support for optional aspect parameter|
 |[Color](https://github.com/QB64Official/qb64/wiki/COLOR)|Partial|RGB colors only supported when created with one of the supported RGB functions. <br/>Legacy 256 color table supported regardless of screen mode.|
 |[Command$](https://github.com/QB64Official/qb64/wiki/COMMAND$)|Limited|Always returns an empty string|
 |[Cos](https://github.com/QB64Official/qb64/wiki/COS)|Full||
