@@ -29,10 +29,24 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * _Asin
   * _Asinh
   * _Atanh
+  * _Ceil
   * _Coth
   * _Csch
+  * _D2G
+  * _G2D
+  * _G2R
+  * _Hypot
+  * _ReadBit
   * _Sech
+  * _SetBit
+  * _Strcmp
+  * _Stricmp
+  * _R2G
+  * _ResetBit
+  * _Shl
+  * _Shr
   * _Tanh
+  * _ToggleBit
 * Enable virtual keyboard for keyboard input on mobile (InKey$)
 
 ### Future - Unscheduled
