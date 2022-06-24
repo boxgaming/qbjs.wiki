@@ -22,8 +22,10 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for additional QBasic/QB64 Keywords
   * ~Date$~
   * ~Data~
+  * Let
   * ~Randomize~
   * ~Read~
+  * Rem
   * ~Restore~
   * ~_Acos~
   * ~_Acosh~
