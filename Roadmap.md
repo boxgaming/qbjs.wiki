@@ -20,6 +20,10 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * ~Update parser to not be reliant on spacing that is optional in QBasic/QB64 for proper conversion~
 * ~Show runtime errors traced back to line in basic source in console window~
 * Add support for additional QBasic/QB64 Keywords
+  * ~Cdbl~
+  * ~Cint~
+  * ~Clng~
+  * ~Csng~
   * ~Date$~
   * ~Data~
   * ~Let~
@@ -32,27 +36,23 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~_Asin~
   * ~_Asinh~
   * ~_Atanh~
-  * ~_Cdbl~
   * ~_Ceil~
-  * ~_Cint~
-  * ~_Clng~
   * ~_Coth~
   * ~_Csch~
-  * ~_Csng~
   * ~_D2G~
   * ~_G2D~
   * ~_G2R~
   * ~_Hypot~
   * ~_PalletteColor~
+  * ~_R2G~
   * ~_ReadBit~
+  * ~_ResetBit~
   * ~_Sech~
   * ~_SetBit~
-  * ~_Strcmp~
-  * ~_Stricmp~
-  * ~_R2G~
-  * ~_ResetBit~
   * ~_Shl~
   * ~_Shr~
+  * ~_Strcmp~
+  * ~_Stricmp~
   * ~_Tanh~
   * ~_ToggleBit~
 
