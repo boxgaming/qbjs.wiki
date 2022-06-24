@@ -6,7 +6,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 #### Fixes
 * ~Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
   _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_~
-* Add support for comma-separated Next statements
+* ~Add support for comma-separated Next statements~
 * ~Add support for comma-separated Const declarations~
 * ~Syntax error when optional color parameter is not specified on Line command but B or BF option is~
 * ~Add support for textured lines~
@@ -22,10 +22,10 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for additional QBasic/QB64 Keywords
   * ~Date$~
   * ~Data~
-  * Let
+  * ~Let~
   * ~Randomize~
   * ~Read~
-  * Rem
+  * ~Rem~
   * ~Restore~
   * ~_Acos~
   * ~_Acosh~
