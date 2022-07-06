@@ -8,15 +8,21 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Atn](https://github.com/QB64Official/qb64/wiki/ATN)|Full||
 |[Beep](https://github.com/QB64Official/qb64/wiki/BEEP)|Full||
 |[Call](https://github.com/QB64Official/qb64/wiki/CALL)|Full||
+|[CDbl](https://github.com/QB64Official/qb64/wiki/CDBL)|Full||
 |[Chr$](https://github.com/QB64Official/qb64/wiki/CHR$)|Full||
+|[CInt](https://github.com/QB64Official/qb64/wiki/CINT)|Full||
 |[Circle](https://github.com/QB64Official/qb64/wiki/CIRCLE)|Full||
+|[CLng](https://github.com/QB64Official/qb64/wiki/CLNG)|Full||
 |[Cls](https://github.com/QB64Official/qb64/wiki/CLS)|Partial|No support for optional method parameter. Entire screen will be cleared regardless of selected method.|
+|[CSng](https://github.com/QB64Official/qb64/wiki/CSNG)|Full||
 |[Color](https://github.com/QB64Official/qb64/wiki/COLOR)|Partial|RGB colors only supported when created with one of the supported RGB functions. <br/>Legacy 256 color table supported regardless of screen mode.|
 |[Command$](https://github.com/QB64Official/qb64/wiki/COMMAND$)|Limited|Always returns an empty string|
 |[Cos](https://github.com/QB64Official/qb64/wiki/COS)|Full||
 |[Csrlin](https://github.com/QB64Official/qb64/wiki/CSRLIN)|Full||
 |[Cvi](https://github.com/QB64Official/qb64/wiki/CVI)|Full||
 |[Cvl](https://github.com/QB64Official/qb64/wiki/CVL)|Full||
+|[Data](https://github.com/QB64Official/qb64/wiki/DATA)|Full||
+|[Date$](https://github.com/QB64Official/qb64/wiki/DATE$)|Full||
 |[Dim](https://github.com/QB64Official/qb64/wiki/DIM)|Full||
 |[Draw](https://github.com/QB64Official/qb64/wiki/DRAW)|Full||
 |[ReDim](https://github.com/QB64Official/qb64/wiki/REDIM)|Full||
@@ -37,6 +43,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[LCase$](https://github.com/QB64Official/qb64/wiki/LCASE$)|Full||
 |[Left$](https://github.com/QB64Official/qb64/wiki/LEFT$)|Full||
 |[Len](https://github.com/QB64Official/qb64/wiki/LEN)|Full||
+|[Let](https://github.com/QB64Official/qb64/wiki/LET)|Full||
 |[Line](https://github.com/QB64Official/qb64/wiki/LINE)|Partial|No support for dashed/dotted line patterns|
 |[Line Input](https://github.com/QB64Official/qb64/wiki/LINE_INPUT)|Full||
 |[Locate](https://github.com/QB64Official/qb64/wiki/LOCATE)|Partial|Only monotype font 16 supported at present|
@@ -52,6 +59,10 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[PReset](https://github.com/QB64Official/qb64/wiki/PRESET)|Full||
 |[Print](https://github.com/QB64Official/qb64/wiki/PRINT)|Partial|No file handle support|
 |[PSet](https://github.com/QB64Official/qb64/wiki/PSET)|Full||
+|[Randomize](https://github.com/QB64Official/qb64/wiki/RANDOMIZE)|Full||
+|[Read](https://github.com/QB64Official/qb64/wiki/READ)|Full||
+|[Restore](https://github.com/QB64Official/qb64/wiki/RESTORE)|Full||
+|[Rem](https://github.com/QB64Official/qb64/wiki/REM)|Full||
 |[Right$](https://github.com/QB64Official/qb64/wiki/RIGHT$)|Full||
 |[RTrim$](https://github.com/QB64Official/qb64/wiki/RTRIM$)|Full||
 |[Rnd](https://github.com/QB64Official/qb64/wiki/RND)|Partial|Parameters passed to this method are ignored.  A new random number is generated for each call.|
@@ -79,15 +90,24 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QB64 Keywords
 |Keyword|Support|Notes|
 |-------|--------|--------|
+|[_Acos](https://github.com/QB64Official/qb64/wiki/_ACOS)|Full||
+|[_Acosh](https://github.com/QB64Official/qb64/wiki/_ACOSH)|Full||
 |[_Alpha](https://github.com/QB64Official/qb64/wiki/_ALPHA)|Partial|Optional imageHandle parameter is not supported|
 |[_Alpha32](https://github.com/QB64Official/qb64/wiki/_ALPHA32)|Full||
+|[_Asin](https://github.com/QB64Official/qb64/wiki/_ASIN)|Full||
+|[_Asinh](https://github.com/QB64Official/qb64/wiki/_ASINH)|Full||
 |[_Atan2](https://github.com/QB64Official/qb64/wiki/_ATAN2)|Full||
+|[_Atanh](https://github.com/QB64Official/qb64/wiki/_ATANH)|Full||
 |[_AutoDisplay](https://github.com/QB64Official/qb64/wiki/_AUTODISPLAY)|Limited|Always returns true (-1). <br/>QBJS display refresh is always handled automatically. This method is included for compatibility.|
 |[_Blue](https://github.com/QB64Official/qb64/wiki/_BLUE)|Partial|Optional imageHandle parameter is not supported|
 |[_Blue32](https://github.com/QB64Official/qb64/wiki/_BLUE32)|Full||
+|[_Ceil](https://github.com/QB64Official/qb64/wiki/_CEIL)|Full||
 |[_Continue](https://github.com/QB64Official/qb64/wiki/_CONTINUE)|Full||
 |[_Cosh](https://github.com/QB64Official/qb64/wiki/_COSH)|Full||
+|[_Coth](https://github.com/QB64Official/qb64/wiki/_COTH)|Full||
 |[_CopyImage](https://github.com/QB64Official/qb64/wiki/_COPYIMAGE)|Full||
+|[_Csch](https://github.com/QB64Official/qb64/wiki/_CSCH)|Full||
+|[_D2G](https://github.com/QB64Official/qb64/wiki/_D2G)|Full||
 |[_D2R](https://github.com/QB64Official/qb64/wiki/_D2R)|Full||
 |[_Delay](https://github.com/QB64Official/qb64/wiki/_DELAY)|Full||
 |[_Dest](https://github.com/QB64Official/qb64/wiki/_DEST)|Full||
@@ -96,9 +116,12 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_FontWidth](https://github.com/QB64Official/qb64/wiki/_FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
 |[_FreeImage](https://github.com/QB64Official/qb64/wiki/_FREEIMAGE)|Full||
 |[_FullScreen](https://github.com/QB64Official/qb64/wiki/_FULLSCREEN)|Partial|At present _STRETCH and _SQUAREPIXELS and _SMOOTH keywords are ignored.<br/> All calls to _FullScreen except for ``` _FullScreen _OFF ``` are equivalent to the following in QB64:<br/> ``` _FullScreen _SQUAREPIXELS _SMOOTH ```|
+|[_G2D](https://github.com/QB64Official/qb64/wiki/_G2D)|Full||
+|[_G2R](https://github.com/QB64Official/qb64/wiki/_G2R)|Full||
 |[_Green](https://github.com/QB64Official/qb64/wiki/_GREEN)|Partial|Optional imageHandle parameter is not supported|
 |[_Green32](https://github.com/QB64Official/qb64/wiki/_GREEN32)|Full||
 |[_Height](https://github.com/QB64Official/qb64/wiki/_HEIGHT)|Full||
+|[_Hypot](https://github.com/QB64Official/qb64/wiki/_HYPOT)|Full||
 |[_InStrRev](https://github.com/QB64Official/qb64/wiki/_INSTRREV)|Full||
 |[_KeyClear](https://github.com/QB64Official/qb64/wiki/_KEYCLEAR)|Partial|Option 3 has no effect for buffer parameter as there is no support for INP(&H60) buffer.|
 |[_KeyDown](https://github.com/QB64Official/qb64/wiki/_KEYDOWN)|Full||
@@ -110,6 +133,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_MouseX](https://github.com/QB64Official/qb64/wiki/_MOUSEX)|Full||
 |[_MouseY](https://github.com/QB64Official/qb64/wiki/_MOUSEY)|Full||
 |[_NewImage](https://github.com/QB64Official/qb64/wiki/_NEWIMAGE)|Full||
+|[_PaletteColor](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
 |[_Pi](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
 |[_PrintString](https://github.com/QB64Official/qb64/wiki/_PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
 |[_PrintWidth](https://github.com/QB64Official/qb64/wiki/_PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
@@ -120,12 +144,17 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Resize](https://github.com/QB64Official/qb64/wiki/_RESIZE)|Full||
 |[_ResizeHeight](https://github.com/QB64Official/qb64/wiki/_RESIZEHEIGHT)|Full||
 |[_ResizeWidth](https://github.com/QB64Official/qb64/wiki/_RESIZEWIDTH)|Full||
+|[_R2G](https://github.com/QB64Official/qb64/wiki/_R2G)|Full||
+|[_ReadBit](https://github.com/QB64Official/qb64/wiki/_READBIT)|Full||
 |[_RGB](https://github.com/QB64Official/qb64/wiki/_RGB)|Partial|The optional imageHandle parameter is not supported|
 |[_RGBA](https://github.com/QB64Official/qb64/wiki/_RGBA)|Partial|The optional imageHandle parameter is not supported|
 |[_RGB32](https://github.com/QB64Official/qb64/wiki/_RGB32)|Full||
 |[_RGBA32](https://github.com/QB64Official/qb64/wiki/_RGBA32)|Full||
 |[_Round](https://github.com/QB64Official/qb64/wiki/_ROUND)|Full||
 |[_ScreenExists](https://github.com/QB64Official/qb64/wiki/S_CREENEXISTS)|Limited|Always returns true|
+|[_SetBit](https://github.com/QB64Official/qb64/wiki/_SETBIT)|Full||
+|[_Shl](https://github.com/QB64Official/qb64/wiki/_SHL)|Full||
+|[_Shr](https://github.com/QB64Official/qb64/wiki/_SHR)|Full||
 |[_Sinh](https://github.com/QB64Official/qb64/wiki/_SINH)|Full||
 |[_SndClose](https://github.com/QB64Official/qb64/wiki/_SNDCLOSE)|Full||
 |[_SndLoop](https://github.com/QB64Official/qb64/wiki/_SNDLOOP)|Full||
@@ -135,7 +164,11 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_SndStop](https://github.com/QB64Official/qb64/wiki/_SNDSTOP)|Full||
 |[_SndVol](https://github.com/QB64Official/qb64/wiki/_SNDVOL)|Full||
 |[_Source](https://github.com/QB64Official/qb64/wiki/_SOURCE)|Full||
+|[_StrCmp](https://github.com/QB64Official/qb64/wiki/_STRCMP)|Full||
+|[_StriCmp](https://github.com/QB64Official/qb64/wiki/_STRICMP)|Full||
+|[_Tanh](https://github.com/QB64Official/qb64/wiki/_TANH)|Full||
 |[_Title](https://github.com/QB64Official/qb64/wiki/_TITLE)|Full||
+|[_ToggleBit](https://github.com/QB64Official/qb64/wiki/_TOGGLEBIT)|Full||
 |[_Trim](https://github.com/QB64Official/qb64/wiki/_TRIM)|Full||
 |[_Width](https://github.com/QB64Official/qb64/wiki/_WIDTH)|Full||
 
