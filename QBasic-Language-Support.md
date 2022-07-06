@@ -9,7 +9,6 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * Subs and function parameters are [pass by value](#pass-by-value) instead of pass by reference
 * Goto, GoSub and labels are not supported
 * Bitwise operators are unsupported at present
-* Integer division operator is unsupported at present
 * Logical XOR operator is unsupported at present
 * Limited support of [metacommands](#metacommands)
 
@@ -23,11 +22,6 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * Support for browser local and session storage
 
 ### Known Issues
-* Code editor
-  * Syntax highlighting rules are incomplete.
-  * Indentation rules do not work correctly for combined line statements.  This would include single-line IF/THEN statements as well as lines combined with ":"
-* Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
-  _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_
 
 _**NOTE**: This list enumerates outstanding, known issues with the current live release and will be updated as updates are made to the system.  This is focused on issues with currently implemented features.  Planned new functionality and features will be maintained on the [[Roadmap]] page.  Known issues for specific keywords are indicated on the [[Supported Keywords]] page._
 
