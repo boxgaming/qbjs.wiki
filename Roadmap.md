@@ -24,8 +24,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~Cint~
   * ~Clng~
   * ~Csng~
-  * ~Date$~
   * ~Data~
+  * ~Date$~
   * ~Let~
   * ~Randomize~
   * ~Read~
@@ -43,7 +43,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~_G2D~
   * ~_G2R~
   * ~_Hypot~
-  * ~_PalletteColor~
+  * ~_PaletteColor~
   * ~_R2G~
   * ~_ReadBit~
   * ~_ResetBit~
