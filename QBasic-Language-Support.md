@@ -148,7 +148,7 @@ QBasic and QB64 support a number of metacommands prefixed with '$' (e.g. $Includ
 Dim n as Integer
 Input "Enter a number: ", n
 If n > 8 Then
-    $IF Javascript Then
+    $If Javascript Then
         alert("That number is too large");
     $End If
 End If
