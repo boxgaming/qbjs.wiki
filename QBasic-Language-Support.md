@@ -7,7 +7,7 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 ### Differences from QBasic
 * All variables must be declared
 * Subs and function parameters are [pass by value](#pass-by-value) instead of pass by reference
-* Goto, GoSub and labels are not supported
+* Goto and GoSub are not supported.  Labels are supported only in the context of Data/Read/Restore.
 * Bitwise operators are unsupported at present
 * Logical XOR operator is unsupported at present
 * Limited support of [metacommands](#metacommands)
