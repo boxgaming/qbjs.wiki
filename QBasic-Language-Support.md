@@ -20,6 +20,7 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * [Inline javascript](#metacommands)
 * Support for HTML DOM manipulation, event handling and standard web dialogs
 * Support for browser local and session storage
+* Support for Import of external modules.  See [Import](https://github.com/boxgaming/qbjs/wiki/Import) / [Export](https://github.com/boxgaming/qbjs/wiki/Export).
 
 ### Known Issues
 
