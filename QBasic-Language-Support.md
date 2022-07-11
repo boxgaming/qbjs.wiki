@@ -143,7 +143,7 @@ Print "Name: "; stnames("KY")
 ```
 
 ## Metacommands
-QBasic and QB64 support a number of metacommands prefixed with '$' (e.g. $Include, $Dynamic). All metacommands are currently ignored by QBJS with one exception.  Any content included between the $If Javascript...$End If will be evaluated as native javascript.
+QBasic and QB64 support a number of metacommands prefixed with '$' (e.g. $Include, $Dynamic). All metacommands are currently ignored by QBJS with one exception.  Any content included between the $If Javascript Then ... $End If will be evaluated as native javascript.
 ```vb
 Dim n as Integer
 Input "Enter a number: ", n
