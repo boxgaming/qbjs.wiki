@@ -2,59 +2,12 @@ Future updates for planned releases will be maintained here as the project progr
 
 _Note: Items with strikethrough text indicate that the fix/enhancement has been pushed to the [QBJS-Dev](https://boxgm.itch.io/qbjs-dev) server._
 
-### 0.5.0-beta
+### 0.6.0-beta
 #### Fixes
-* ~Function calls prefixed with the negative operator (e.g. -_WIDTH) are not converting properly.  
-  _Workaround: Wrap function call in extra parenthesis (e.g. -(\_WIDTH) )_~
-* ~Add support for comma-separated Next statements~
-* ~Add support for comma-separated Const declarations~
-* ~Syntax error when optional color parameter is not specified on Line command but B or BF option is~
-* ~Add support for textured lines~
-* ~Add support for screen mode 1~
-* ~QB64 compatibility fix for _Round function~
-* ~QB compatibility fix for Rnd function~
+* Update InKey$ to fill key press buffer when key is held down
 
 #### Enhancements
-* ~Add support for Data/Read/Restore~
-* ~Rnd algorithm updated to be compatible with QB/QB64, including support for Randomize~
-* ~Update parser to not be reliant on spacing that is optional in QBasic/QB64 for proper conversion~
-* ~Show runtime errors traced back to line in basic source in console window~
 * Add support for additional QBasic/QB64 Keywords
-  * ~CDbl~
-  * ~CInt~
-  * ~CLng~
-  * ~CSng~
-  * ~Data~
-  * ~Date$~
-  * ~Let~
-  * ~Randomize~
-  * ~Read~
-  * ~Rem~
-  * ~Restore~
-  * ~_Acos~
-  * ~_Acosh~
-  * ~_Asin~
-  * ~_Asinh~
-  * ~_Atanh~
-  * ~_Ceil~
-  * ~_Coth~
-  * ~_Csch~
-  * ~_D2G~
-  * ~_G2D~
-  * ~_G2R~
-  * ~_Hypot~
-  * ~_PaletteColor~
-  * ~_R2G~
-  * ~_ReadBit~
-  * ~_ResetBit~
-  * ~_Sech~
-  * ~_SetBit~
-  * ~_Shl~
-  * ~_Shr~
-  * ~_StrCmp~
-  * ~_StriCmp~
-  * ~_Tanh~
-  * ~_ToggleBit~
 
 ### Future - Unscheduled
 #### Enhancements
