@@ -15,7 +15,7 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 ### Functionality New to QBJS
 * Functions can return arrays and custom types
 * Functions do not require type suffix to return non-single values
-* QBJS takes advantage of [weak typing](#flexible-typing)
+* QBJS takes advantage of [flexible typing](#flexible-typing)
 * Support for [associative arrays](#associative-arrays) (i.e. hashtable, dictionary)
 * [Inline javascript](#metacommands)
 * Support for HTML DOM manipulation, event handling and standard web dialogs
