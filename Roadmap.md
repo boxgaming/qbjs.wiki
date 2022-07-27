@@ -18,12 +18,20 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * Close
   * EOF
   * Files
-  * Kill 
+  * Get
+  * Input (file statement)
+  * Kill
+  * Line Input (file statement) 
   * LOF
   * MkDir 
   * Open
+  * Print (file statement)
+  * Put
   * Name
   * RmDir
+  * Seek
+  * Write
+  * Write (file statement)
 
 ### Future - Unscheduled
 #### Enhancements
