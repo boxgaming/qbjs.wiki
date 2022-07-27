@@ -41,5 +41,5 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for View
 * Enable virtual keyboard for keyboard input on mobile (InKey$)
 * Performance enhancements for array operations
-* Allow QB64 keywords to be referenced with or without leading underscore
+* Allow QB64 keywords to be referenced with or without leading underscore ($NoPrefix)
 
