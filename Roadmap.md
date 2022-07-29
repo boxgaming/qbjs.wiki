@@ -18,6 +18,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * Close
   * EOF
   * Files
+  * FreeFile
   * Get
   * Input (file statement)
   * Kill
