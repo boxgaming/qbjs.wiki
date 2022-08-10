@@ -5,9 +5,11 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 ### 0.6.0-beta
 #### Fixes
 * Update InKey$ to fill key press buffer when key is held down
-* Add support for virtual filesystem to support File I/O methods
+* Update Input and Line Input to convert returned values to appropriate type
+* Fix Line Input error
 
 #### Enhancements
+* Add support for virtual filesystem to support File I/O methods
 * Add support for additional QBasic/QB64 Keywords
   * _CWD$
   * _DirExists
