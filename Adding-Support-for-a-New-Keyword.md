@@ -25,7 +25,7 @@ These steps assume that:
 > _**name**_  
 > This is the name of the function in Upper Camel Case  
 >   
-> _**synchronusFlag**_  
+> _**synchronousFlag**_  
 > Indicates whether this method should be called synchronously.  
 > _In most cases this should be set to false unless within the implementing javascript function the await keyword is used to wait for the response of an asynchronous function call._
 > 
