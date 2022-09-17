@@ -6,32 +6,32 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 #### Fixes
 * Update InKey$ to fill key press buffer when key is held down
 * Update Input and Line Input to convert returned values to appropriate type
-* Fix Line Input error
+* ~Fix Line Input error~
 
 #### Enhancements
-* Add support for virtual filesystem to support File I/O methods
+* ~Add support for virtual filesystem to support File I/O methods~
 * Add support for additional QBasic/QB64 Keywords
-  * _CWD$
-  * _DirExists
-  * _FileExists
-  * _OS$
-  * _StartDir
-  * ChDir 
-  * Close
-  * EOF
-  * Files
-  * FreeFile
-  * Get
+  * ~_CWD$~
+  * ~_DirExists~
+  * ~_FileExists~
+  * ~_OS$~
+  * ~_StartDir~
+  * ~ChDir~ 
+  * ~Close~
+  * ~EOF~
+  * ~Files~
+  * ~FreeFile~
+  * ~Get~
   * Input (file statement)
-  * Kill
-  * Line Input (file statement) 
-  * LOF
-  * MkDir 
-  * Open
-  * Print (file statement)
-  * Put
-  * Name
-  * RmDir
+  * ~Kill~
+  * ~Line Input (file statement)~ 
+  * ~LOF~
+  * ~MkDir~ 
+  * ~Open~
+  * ~Print (file statement)~
+  * ~Put~
+  * ~Name~
+  * ~RmDir~
   * Seek
   * Write
   * Write (file statement)
