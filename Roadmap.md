@@ -6,6 +6,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 #### Fixes
 * Update InKey$ to fill key press buffer when key is held down
 * Update Input and Line Input to convert returned values to appropriate type
+* Update Len function to return data type length for non-string variables
 * ~Fix Line Input error~
 
 #### Enhancements
