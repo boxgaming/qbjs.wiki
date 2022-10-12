@@ -46,4 +46,5 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Enable virtual keyboard for keyboard input on mobile (InKey$)
 * Performance enhancements for array operations
 * Allow QB64 keywords to be referenced with or without leading underscore ($NoPrefix)
+* Add support for implicit variable declaration
 
