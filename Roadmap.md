@@ -36,6 +36,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * Seek
   * Write
   * Write (file statement)
+  * XOR (bitwise)
 
 ### Future - Unscheduled
 #### Enhancements
