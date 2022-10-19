@@ -7,7 +7,11 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Update InKey$ to fill key press buffer when key is held down
 * Update Input and Line Input to convert returned values to appropriate type
 * Update Len function to return data type length for non-string variables
+* Line statement errors when no color parameter is specified but the subsequent B/BF parameter is
+* Fully support variable type suffixes in function/sub parameters.
 * ~Fix Line Input error~
+* Add support for loading and saving a project from a zip file containing the main source and dependencies stored in the virtual file system
+* Add support for bitwise XOR operator
 
 #### Enhancements
 * ~Add support for virtual filesystem to support File I/O methods~
@@ -44,6 +48,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for custom fonts
 * Add support for Sound and Play
 * Add support for View
+* Add support for $Include
 * Enable virtual keyboard for keyboard input on mobile (InKey$)
 * Performance enhancements for array operations
 * Allow QB64 keywords to be referenced with or without leading underscore ($NoPrefix)
