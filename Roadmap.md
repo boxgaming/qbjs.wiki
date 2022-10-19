@@ -10,11 +10,10 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Line statement errors when no color parameter is specified but the subsequent B/BF parameter is
 * Fully support variable type suffixes in function/sub parameters.
 * ~Fix Line Input error~
-* Add support for loading and saving a project from a zip file containing the main source and dependencies stored in the virtual file system
-* Add support for bitwise XOR operator
 
 #### Enhancements
 * ~Add support for virtual filesystem to support File I/O methods~
+* Add support for loading and saving a project from a zip file containing the main source and dependencies stored in the virtual file system
 * Add support for additional QBasic/QB64 Keywords
   * ~_CWD$~
   * ~_DirExists~
@@ -41,6 +40,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * Write
   * Write (file statement)
   * XOR (bitwise)
+* Add support for bitwise XOR operator
 
 ### Future - Unscheduled
 #### Enhancements
