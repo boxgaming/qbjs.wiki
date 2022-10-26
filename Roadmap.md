@@ -5,7 +5,6 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 ### 0.6.0-beta
 #### Fixes
 * Update Input and Line Input to convert returned values to appropriate type
-* Update Len function to return data type length for non-string variables
 * Line statement errors when no color parameter is specified but the subsequent B/BF parameter is
 * Fully support variable type suffixes in function/sub parameters.
 * ~Fix Line Input error~
@@ -42,6 +41,8 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 
 ### Future - Unscheduled
 #### Enhancements
+* Add support for RANDOM file mode
+* Update Len function to return data type length for non-string variables
 * Add support for _MapTriangle
 * Add support for custom fonts
 * Add support for Sound and Play
