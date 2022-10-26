@@ -11,7 +11,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * ~Fix Line Input error~
 
 #### Enhancements
-* ~Add support for virtual filesystem to support File I/O methods~
+* ~Add support for virtual filesystem to support File I/O methods (APPEND, BINARY, INPUT, OUTPUT)~
 * ~Add support for loading and saving a project from a zip file containing the main source and dependencies stored in the virtual file system~
 * Add support for additional QBasic/QB64 Keywords
   * ~_CWD$~
