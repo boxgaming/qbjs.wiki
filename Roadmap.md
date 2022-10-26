@@ -4,7 +4,6 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 
 ### 0.6.0-beta
 #### Fixes
-* Update InKey$ to fill key press buffer when key is held down
 * Update Input and Line Input to convert returned values to appropriate type
 * Update Len function to return data type length for non-string variables
 * Line statement errors when no color parameter is specified but the subsequent B/BF parameter is
@@ -40,7 +39,6 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * Write
   * Write (file statement)
   * XOR (bitwise)
-* Add support for bitwise XOR operator
 
 ### Future - Unscheduled
 #### Enhancements
@@ -49,6 +47,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for Sound and Play
 * Add support for View
 * Add support for $Include
+* Update InKey$ to fill key press buffer when key is held down
 * Enable virtual keyboard for keyboard input on mobile (InKey$)
 * Performance enhancements for array operations
 * Allow QB64 keywords to be referenced with or without leading underscore ($NoPrefix)
