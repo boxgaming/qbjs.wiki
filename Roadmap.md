@@ -4,9 +4,9 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 
 ### 0.6.0-beta
 #### Fixes
-* Update Input and Line Input to convert returned values to appropriate type
-* Line statement errors when no color parameter is specified but the subsequent B/BF parameter is
-* Fully support variable type suffixes in function/sub parameters.
+* ~Update Input and Line Input to convert returned values to appropriate type~
+* ~Line statement errors when no color parameter is specified but the subsequent B/BF parameter is~
+* ~Fully support variable type suffixes in function/sub parameters.~
 * ~Fix Line Input error~
 
 #### Enhancements
@@ -24,7 +24,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~Files~
   * ~FreeFile~
   * ~Get~
-  * Input (file statement)
+  * ~Input (file statement)~
   * ~Kill~
   * ~Line Input (file statement)~ 
   * ~LOF~
@@ -34,10 +34,10 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~Put~
   * ~Name~
   * ~RmDir~
-  * Seek
-  * Write
-  * Write (file statement)
-  * XOR (bitwise)
+  * ~Seek~
+  * ~Write~
+  * ~Write (file statement)~
+  * ~XOR (bitwise)~
 
 ### Future - Unscheduled
 #### Enhancements
