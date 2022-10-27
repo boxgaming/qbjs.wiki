@@ -8,7 +8,7 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * All variables must be declared
 * Subs and function parameters are [pass by value](#pass-by-value) instead of pass by reference
 * Goto and GoSub are not supported.  Labels are supported only in the context of Data/Read/Restore.
-* Bitwise operators are unsupported at present
+* Bitwise operators are unsupported at present (with the exception of XOR)
 * Logical XOR operator is unsupported at present
 * Limited support of [metacommands](#metacommands)
 
