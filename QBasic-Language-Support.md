@@ -27,7 +27,7 @@ _**NOTE**: This list enumerates outstanding, known issues with the current live 
 
 
 ## Variable Declaration
-All variables must be declared with a DIM or REDIM statement. Errors will occur if a variable is referenced before it is declared.  
+All variables must be declared with a DIM or REDIM statement. Errors may occur if a variable is referenced before it is declared.  
 Static variables are not currently supported but this is planned.
 
 ## Data Types
