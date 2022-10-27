@@ -129,7 +129,7 @@ y: 45
 ## Operators
 * All mathematical operators are supported with the exception of the integer division operator ( \\ ).  At present integer division operators are just evaluated as a normal division ( / ) operation.
 * All logical operations are supported with the exception of XOR
-* Bitwise operations are not supported at present
+* Bitwise operations are not supported at present with the exception of XOR
 
 ## Associative Arrays
 In addition to support for standard QBasic arrays, QBJS also provides the ability to create associative arrays, also called hashtable, map, or dictionary.
