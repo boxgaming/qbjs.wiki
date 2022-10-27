@@ -43,6 +43,7 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 #### Enhancements
 * Add support for RANDOM file mode
 * Update Len function to return data type length for non-string variables
+* Add support for fixed length String variables
 * Add support for _MapTriangle
 * Add support for custom fonts
 * Add support for Sound and Play
@@ -53,4 +54,5 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Performance enhancements for array operations
 * Allow QB64 keywords to be referenced with or without leading underscore ($NoPrefix)
 * Add support for implicit variable declaration
+* Add support for static variables
 
