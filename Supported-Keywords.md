@@ -8,11 +8,13 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Atn](https://github.com/QB64Official/qb64/wiki/ATN)|Full||
 |[Beep](https://github.com/QB64Official/qb64/wiki/BEEP)|Full||
 |[Call](https://github.com/QB64Official/qb64/wiki/CALL)|Full||
+|[ChDir](https://github.com/QB64Official/qb64/wiki/CHDIR)|Full||
 |[CDbl](https://github.com/QB64Official/qb64/wiki/CDBL)|Full||
 |[Chr$](https://github.com/QB64Official/qb64/wiki/CHR$)|Full||
 |[CInt](https://github.com/QB64Official/qb64/wiki/CINT)|Full||
 |[Circle](https://github.com/QB64Official/qb64/wiki/CIRCLE)|Full||
 |[CLng](https://github.com/QB64Official/qb64/wiki/CLNG)|Full||
+|[Close](https://github.com/QB64Official/qb64/wiki/CLOSE)|Full||
 |[Cls](https://github.com/QB64Official/qb64/wiki/CLS)|Partial|No support for optional method parameter. Entire screen will be cleared regardless of selected method.|
 |[CSng](https://github.com/QB64Official/qb64/wiki/CSNG)|Full||
 |[Color](https://github.com/QB64Official/qb64/wiki/COLOR)|Partial|RGB colors only supported when created with one of the supported RGB functions. <br/>Legacy 256 color table supported regardless of screen mode.|
@@ -28,45 +30,60 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[ReDim](https://github.com/QB64Official/qb64/wiki/REDIM)|Full||
 |[Do...Loop](https://github.com/QB64Official/qb64/wiki/DO...LOOP)|Full||
 |[End](https://github.com/QB64Official/qb64/wiki/END)|Partial|Optional return code parameter is ignored|
+|[EOF](https://github.com/QB64Official/qb64/wiki/EOF)|Full||
 |[Exit](https://github.com/QB64Official/qb64/wiki/EXIT)|Full||
 |[Exp](https://github.com/QB64Official/qb64/wiki/EXP)|Full||
+|[Files](https://github.com/QB64Official/qb64/wiki/FILES)|Full||
 |[Fix](https://github.com/QB64Official/qb64/wiki/FIX)|Full||
 |[For...Next](https://github.com/QB64Official/qb64/wiki/FOR...NEXT)|Full||
+|[FreeFile](https://github.com/QB64Official/qb64/wiki/FREEFILE)|Full||
 |[Function](https://github.com/QB64Official/qb64/wiki/FUNCTION)|Full||
+|[Get](https://github.com/QB64Official/qb64/wiki/GET)|Full||
 |[Hex$](https://github.com/QB64Official/qb64/wiki/HEX$)|Full||
 |[If...Then](https://github.com/QB64Official/qb64/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"
 |[InKey$](https://github.com/QB64Official/qb64/wiki/INKEY$)|Full||
 |[Input](https://github.com/QB64Official/qb64/wiki/INPUT)|Full||
+|[Input (file statement)](https://github.com/QB64Official/qb64/wiki/INPUT-(file-statement))|Full||
 |[InStr](https://github.com/QB64Official/qb64/wiki/INSTR)|Full||
 |[Int](https://github.com/QB64Official/qb64/wiki/INT)|Full||
+|[Kill](https://github.com/QB64Official/qb64/wiki/KILL)|Full||
 |[LBound](https://github.com/QB64Official/qb64/wiki/LBOUND)|Full||
 |[LCase$](https://github.com/QB64Official/qb64/wiki/LCASE$)|Full||
 |[Left$](https://github.com/QB64Official/qb64/wiki/LEFT$)|Full||
 |[Len](https://github.com/QB64Official/qb64/wiki/LEN)|Full||
 |[Let](https://github.com/QB64Official/qb64/wiki/LET)|Full||
-|[Line](https://github.com/QB64Official/qb64/wiki/LINE)|Partial|No support for dashed/dotted line patterns|
-|[Line Input](https://github.com/QB64Official/qb64/wiki/LINE_INPUT)|Full||
+|[Line](https://github.com/QB64Official/qb64/wiki/LINE)|Full||
+|[Line Input](https://github.com/QB64Official/qb64/wiki/LINE-INPUT)|Full||
+|[Line Input (file statement)](https://github.com/QB64Official/qb64/wiki/LINE-INPUT-(file-statement))|Full||
 |[Locate](https://github.com/QB64Official/qb64/wiki/LOCATE)|Partial|Only monotype font 16 supported at present|
+|[LOF](https://github.com/QB64Official/qb64/wiki/LOF)|Full||
 |[Log](https://github.com/QB64Official/qb64/wiki/LOG)|Full||
 |[LTrim$](https://github.com/QB64Official/qb64/wiki/LTRIM$)|Full||
 |[Mid$](https://github.com/QB64Official/qb64/wiki/MID$)|Partial|Only the Mid$ function is supported at present|
+|[MkDir](https://github.com/QB64Official/qb64/wiki/MKDIR)|Full||
 |[Mki$](https://github.com/QB64Official/qb64/wiki/MKI$)|Full||
 |[Mkl$](https://github.com/QB64Official/qb64/wiki/MKL$)|Full||
+|[Name](https://github.com/QB64Official/qb64/wiki/NAME)|Full||
 |[Oct$](https://github.com/QB64Official/qb64/wiki/OCT$)|Full||
+|[Open](https://github.com/QB64Official/qb64/wiki/OPEN)|Full||
 |[Paint](https://github.com/QB64Official/qb64/wiki/PAINT)|Partial|Tiling patterns are not currently supported for the fillColor parameter|
 |[Point](https://github.com/QB64Official/qb64/wiki/POINT)|Full||
 |[Pos](https://github.com/QB64Official/qb64/wiki/POS)|Full||
 |[PReset](https://github.com/QB64Official/qb64/wiki/PRESET)|Full||
-|[Print](https://github.com/QB64Official/qb64/wiki/PRINT)|Partial|No file handle support|
+|[Print](https://github.com/QB64Official/qb64/wiki/PRINT)|Full||
+|[Print (file statement)](https://github.com/QB64Official/qb64/wiki/PRINT-(file-statement))|Full||
 |[PSet](https://github.com/QB64Official/qb64/wiki/PSET)|Full||
+|[Put](https://github.com/QB64Official/qb64/wiki/PUT)|Full||
 |[Randomize](https://github.com/QB64Official/qb64/wiki/RANDOMIZE)|Full||
 |[Read](https://github.com/QB64Official/qb64/wiki/READ)|Full||
 |[Restore](https://github.com/QB64Official/qb64/wiki/RESTORE)|Full||
 |[Rem](https://github.com/QB64Official/qb64/wiki/REM)|Full||
 |[Right$](https://github.com/QB64Official/qb64/wiki/RIGHT$)|Full||
+|[RmDir](https://github.com/QB64Official/qb64/wiki/RMDIR)|Full||
 |[RTrim$](https://github.com/QB64Official/qb64/wiki/RTRIM$)|Full||
-|[Rnd](https://github.com/QB64Official/qb64/wiki/RND)|Partial|Parameters passed to this method are ignored.  A new random number is generated for each call.|
+|[Rnd](https://github.com/QB64Official/qb64/wiki/RND)|Partial||
 |[Screen](https://github.com/QB64Official/qb64/wiki/SCREEN)|Partial|Optional active_page and visual_page parameters are not supported.|
+|[Seek](https://github.com/QB64Official/qb64/wiki/SEEK)|Full||
 |[Select Case](https://github.com/QB64Official/qb64/wiki/SELECT_CASE)|Partial|No support currently for "SELECT EVERYCASE" or "CASE [lowerValue] TO [upperValue]|
 |[Space$](https://github.com/QB64Official/qb64/wiki/SPACE)|Full||
 |[String$](https://github.com/QB64Official/qb64/wiki/STRING$)|Full||
@@ -86,6 +103,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Val](https://github.com/QB64Official/qb64/wiki/VAL)|Full||
 |[While...WEnd](https://github.com/QB64Official/qb64/wiki/WHILE...WEND)|Full||
 |[Window](https://github.com/QB64Official/qb64/wiki/WINDOW)|Full||
+|[Write](https://github.com/QB64Official/qb64/wiki/WRITE)|Full||
+|[Write (file statement)](https://github.com/QB64Official/qb64/wiki/WRITE-(file-statement))|Full||
 
 ## QB64 Keywords
 |Keyword|Support|Notes|
@@ -107,11 +126,14 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Coth](https://github.com/QB64Official/qb64/wiki/_COTH)|Full||
 |[_CopyImage](https://github.com/QB64Official/qb64/wiki/_COPYIMAGE)|Full||
 |[_Csch](https://github.com/QB64Official/qb64/wiki/_CSCH)|Full||
+|[_CWD$](https://github.com/QB64Official/qb64/wiki/_CWD$)|Full||
 |[_D2G](https://github.com/QB64Official/qb64/wiki/_D2G)|Full||
 |[_D2R](https://github.com/QB64Official/qb64/wiki/_D2R)|Full||
 |[_Delay](https://github.com/QB64Official/qb64/wiki/_DELAY)|Full||
 |[_Dest](https://github.com/QB64Official/qb64/wiki/_DEST)|Full||
+|[_DirExists](https://github.com/QB64Official/qb64/wiki/_DIREXISTS)|Full||
 |[_Display](https://github.com/QB64Official/qb64/wiki/_DISPLAY)|Limited|Sub version of this method has no effect.  Function always returns 0. <br/>QBJS display refresh is handled automatically.  This method is included for compatibility.|
+|[_FileExists](https://github.com/QB64Official/qb64/wiki/_FILEEXISTS)|Full||
 |[_FontHeight](https://github.com/QB64Official/qb64/wiki/_FONTHEIGHT)|Partial|Only monotype default font 16 supported at present|
 |[_FontWidth](https://github.com/QB64Official/qb64/wiki/_FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
 |[_FreeImage](https://github.com/QB64Official/qb64/wiki/_FREEIMAGE)|Full||
@@ -133,6 +155,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_MouseX](https://github.com/QB64Official/qb64/wiki/_MOUSEX)|Full||
 |[_MouseY](https://github.com/QB64Official/qb64/wiki/_MOUSEY)|Full||
 |[_NewImage](https://github.com/QB64Official/qb64/wiki/_NEWIMAGE)|Full||
+|[_OS$](https://github.com/QB64Official/qb64/wiki/_OS$)|Full|Returns WEB as the OS and the name of the browser instead of the compiler bit format (e.g. [WEB][CHROME])|
 |[_PaletteColor](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
 |[_Pi](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
 |[_PrintString](https://github.com/QB64Official/qb64/wiki/_PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
@@ -164,6 +187,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_SndStop](https://github.com/QB64Official/qb64/wiki/_SNDSTOP)|Full||
 |[_SndVol](https://github.com/QB64Official/qb64/wiki/_SNDVOL)|Full||
 |[_Source](https://github.com/QB64Official/qb64/wiki/_SOURCE)|Full||
+|[_StartDir](https://github.com/QB64Official/qb64/wiki/_STARTDIR)|Full||
 |[_StrCmp](https://github.com/QB64Official/qb64/wiki/_STRCMP)|Full||
 |[_StriCmp](https://github.com/QB64Official/qb64/wiki/_STRICMP)|Full||
 |[_Tanh](https://github.com/QB64Official/qb64/wiki/_TANH)|Full||
