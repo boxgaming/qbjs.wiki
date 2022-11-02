@@ -18,4 +18,5 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Allow QB64 keywords to be referenced with or without leading underscore ($NoPrefix)
 * Add support for implicit variable declaration
 * Add support for static variables
+* Add support for mouse scroll wheel
 
