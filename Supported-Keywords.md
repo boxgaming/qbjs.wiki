@@ -101,6 +101,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[UBound](https://github.com/QB64Official/qb64/wiki/UBOUND)|Full||
 |[UCase$](https://github.com/QB64Official/qb64/wiki/UCASE$)|Full||
 |[Val](https://github.com/QB64Official/qb64/wiki/VAL)|Full||
+|[VarPtr](https://github.com/QB64Official/qb64/wiki/VARPTR)|Full||
 |[VarPtr$](https://github.com/QB64Official/qb64/wiki/VARPTR$)|Full||
 |[While...WEnd](https://github.com/QB64Official/qb64/wiki/WHILE...WEND)|Full||
 |[Window](https://github.com/QB64Official/qb64/wiki/WINDOW)|Full||
