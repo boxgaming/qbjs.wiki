@@ -2,12 +2,21 @@ Future updates for planned releases will be maintained here as the project progr
 
 _Note: Items with strikethrough text indicate that the fix/enhancement has been pushed to the [QBJS-Dev](https://boxgm.itch.io/qbjs-dev) server._
 
+### 0.7.0
+#### Enhancements
+* Add support for _MapTriangle
+* Add support for mouse scroll wheel
+* Add support for static variables
+* Add support for "shared" variable declarations in functions and subs
+* IDE enhancements
+  * ~Run current program when F5 is pressed~
+  * ~Show share/export dialog when F11 is pressed~
+
 ### Future - Unscheduled
 #### Enhancements
 * Add support for RANDOM file mode
-* Update Len function to return data type length for non-string variables
-* Add support for fixed length String variables
-* Add support for _MapTriangle
+  * Update Len function to return data type length for non-string variables
+  * Add support for fixed length String variables
 * Add support for custom fonts
 * Add support for Sound and Play
 * Add support for View
@@ -17,6 +26,4 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Performance enhancements for array operations
 * Allow QB64 keywords to be referenced with or without leading underscore ($NoPrefix)
 * Add support for implicit variable declaration
-* Add support for static variables
-* Add support for mouse scroll wheel
 
