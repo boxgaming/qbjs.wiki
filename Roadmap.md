@@ -11,13 +11,14 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * IDE enhancements
   * ~Run current program when F5 is pressed~
   * ~Show share/export dialog when F11 is pressed~
+* Add support for custom fonts
+  * _FONT, _LOADFONT, _FREEFONT
 
 ### Future - Unscheduled
 #### Enhancements
 * Add support for RANDOM file mode
   * Update Len function to return data type length for non-string variables
   * Add support for fixed length String variables
-* Add support for custom fonts
 * Add support for Sound and Play
 * Add support for View
 * Add support for $Include
