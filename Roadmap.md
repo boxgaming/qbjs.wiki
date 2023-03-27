@@ -12,7 +12,11 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
   * ~Run current program when F5 is pressed~
   * ~Show share/export dialog when F11 is pressed~
 * Add support for custom fonts
-  * _FONT, _LOADFONT, _FREEFONT
+  * _Font, _LoadFont, _FreeFont
+* Add support for setting font display behavior
+  * _PrintMode
+* Add support for querying the current foreground and background color
+  * _DefaultColor, _BackgroundColor
 
 ### Future - Unscheduled
 #### Enhancements
