@@ -4,19 +4,24 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 
 ### 0.7.0
 #### Enhancements
-* Add support for _MapTriangle
-* Add support for mouse scroll wheel
-* Add support for static variables
-* Add support for "shared" variable declarations in functions and subs
+* Add Extended 2D graphics library
+* Add Console output library
 * IDE enhancements
   * ~Run current program when F5 is pressed~
   * ~Show share/export dialog when F11 is pressed~
-* Add support for custom fonts
-  * _Font, _LoadFont, _FreeFont
-* Add support for setting font display behavior
-  * _PrintMode
 * Add support for querying the current foreground and background color
   * _DefaultColor, _BackgroundColor
+* Add support for setting font display behavior
+  * _PrintMode
+* Add support for mouse scroll wheel
+* Add support for Static variable declarations
+* Add support for Shared variable declarations in functions and subs
+* Add support for custom fonts
+  * _Font, _LoadFont, _FreeFont
+
+### 0.7.0
+#### Enhancements
+* Add support for _MapTriangle
 
 ### Future - Unscheduled
 #### Enhancements
