@@ -19,9 +19,11 @@ _Note: Items with strikethrough text indicate that the fix/enhancement has been 
 * Add support for custom fonts
   * _Font, _LoadFont, _FreeFont
 
+
 ### 0.7.0
 #### Enhancements
 * Add support for _MapTriangle
+
 
 ### Future - Unscheduled
 #### Enhancements
