@@ -1,24 +1,31 @@
 Future updates for planned releases will be maintained here as the project progresses.  
 
-_Note: Items with strikethrough text indicate that the fix/enhancement has been pushed to the [QBJS-Dev](https://boxgm.itch.io/qbjs-dev) server._
+_Note: Checked items indicate that the fix/enhancement has been pushed to the [QBJS-Dev](https://boxgm.itch.io/qbjs-dev) server._
 
 ### 0.7.0
 #### Enhancements
-* Add Extended 2D graphics library
-* Add Console output library
-* IDE enhancements
-  * ~Run current program when F5 is pressed~
-  * ~Show share/export dialog when F11 is pressed~
-* Add support for querying the current foreground and background color
-  * _DefaultColor, _BackgroundColor
-* Add support for setting font display behavior
-  * _PrintMode
-* Add support for mouse scroll wheel
-* Add support for Static variable declarations
-* Add support for Shared variable declarations in functions and subs
-* Add support for custom fonts
-  * _Font, _LoadFont, _FreeFont
+- [x] Add Extended 2D graphics library
+- [x] Add Console output library
+- IDE enhancements
+  - [x] Support for multiple IDE themes
+    - Default (QB64 dark dark blue)
+    - QBasic (classic old school look-and-feel)
+    - Windows Classic
+    - VSCode Dark
+  - [x] Run current program when F5 is pressed
+  - [x] Show share/export dialog when F11 is pressed
+- [x] Add support for querying the current foreground and background color
+  - _DefaultColor, _BackgroundColor
+- [x] Add support for setting font display behavior
+  - _PrintMode
+- [ ] Add support for custom fonts
+  - [ ] _Font, _LoadFont, _FreeFont
+- [ ] Add support for mouse scroll wheel
+- [ ] Add support for Static variable declarations
+- [ ] Add support for Shared variable declarations in functions and subs
 
+#### Fixes
+- [ ] String$ method not working correctly when character code passed for second parameter
 
 ### 0.8.0
 #### Enhancements
