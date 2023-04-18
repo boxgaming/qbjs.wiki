@@ -26,6 +26,7 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 
 #### Fixes
 - [ ] String$ method not working correctly when character code passed for second parameter
+- [ ] Missing _FontHeight method
 
 ### 0.8.0
 #### Enhancements
@@ -45,4 +46,5 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 * Performance enhancements for array operations
 * Allow QB64 keywords to be referenced with or without leading underscore ($NoPrefix)
 * Add support for implicit variable declaration
+* Performance enhancements for PSet cache when used in conjunction with line drawing methods
 
