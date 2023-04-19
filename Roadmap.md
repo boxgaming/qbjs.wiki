@@ -33,11 +33,11 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 
 ### 0.8.0
 #### Enhancements
-* Add support for _MapTriangle
 
 
 ### Future - Unscheduled
 #### Enhancements
+* Add support for _MapTriangle(3D)
 * Add support for RANDOM file mode
   * Update Len function to return data type length for non-string variables
   * Add support for fixed length String variables
