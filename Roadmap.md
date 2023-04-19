@@ -25,8 +25,11 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 - [ ] Add support for Shared variable declarations in functions and subs
 
 #### Fixes
-- [ ] String$ method not working correctly when character code passed for second parameter
-- [ ] Missing _FontHeight method
+- [x] String$ method not working correctly when character code passed for second parameter
+- [x] Missing _FontHeight method
+- [ ] Name method not using correct syntax:
+  - Expecting: NAME "oldFileName.txt", "newFileName.txt"
+  - Should Be: NAME "oldFileName.txt" **AS** "newFileName.txt"
 
 ### 0.8.0
 #### Enhancements
