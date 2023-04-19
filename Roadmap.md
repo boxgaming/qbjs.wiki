@@ -31,10 +31,6 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
   - Expecting: NAME "oldFileName.txt", "newFileName.txt"
   - Should Be: NAME "oldFileName.txt" **AS** "newFileName.txt"
 
-### 0.8.0
-#### Enhancements
-
-
 ### Future - Unscheduled
 #### Enhancements
 * Add support for _MapTriangle(3D)
