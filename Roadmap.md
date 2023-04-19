@@ -6,6 +6,8 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 #### Enhancements
 - [x] Add Extended 2D graphics library
 - [x] Add Console output library
+- [x] Add File I/O extension library
+  - Support for file listing, upload and download
 - IDE enhancements
   - [x] Support for multiple IDE themes
     - Default (QB64 dark dark blue)
@@ -14,6 +16,8 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
     - VSCode Dark
   - [x] Run current program when F5 is pressed
   - [x] Show share/export dialog when F11 is pressed
+  - [ ] Allow resizing of IDE panels
+  - [ ] Add Help tab to Console with Keyword reference
 - [x] Add support for querying the current foreground and background color
   - _DefaultColor, _BackgroundColor
 - [x] Add support for setting font display behavior
