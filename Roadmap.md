@@ -17,7 +17,6 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
   - [x] Run current program when F5 is pressed
   - [x] Show share/export dialog when F11 is pressed
   - [x] Allow resizing of IDE panels
-  - [ ] Add Help tab to Console with Keyword reference
 - [x] Add support for querying the current foreground and background color
   - _DefaultColor, _BackgroundColor
 - [x] Add support for setting font display behavior
@@ -50,4 +49,5 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 * Allow QB64 keywords to be referenced with or without leading underscore ($NoPrefix)
 * Add support for implicit variable declaration
 * Performance enhancements for PSet cache when used in conjunction with line drawing methods
+* Add Help tab to Console with Keyword reference
 
