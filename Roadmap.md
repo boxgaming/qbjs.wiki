@@ -16,14 +16,14 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
     - VSCode Dark
   - [x] Run current program when F5 is pressed
   - [x] Show share/export dialog when F11 is pressed
-  - [ ] Allow resizing of IDE panels
+  - [x] Allow resizing of IDE panels
   - [ ] Add Help tab to Console with Keyword reference
 - [x] Add support for querying the current foreground and background color
   - _DefaultColor, _BackgroundColor
 - [x] Add support for setting font display behavior
   - _PrintMode
-- [ ] Add support for custom fonts
-  - [ ] _Font, _LoadFont, _FreeFont
+- [x] Add support for custom fonts
+  - [x] _Font, _LoadFont, _FreeFont
 - [ ] Add support for mouse scroll wheel
 - [ ] Add support for Static variable declarations
 - [ ] Add support for Shared variable declarations in functions and subs
