@@ -8,7 +8,7 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 - [x] Add Console output library
 - [x] Add File I/O extension library
   - Support for file listing, upload and download
-- IDE enhancements
+- [x] IDE enhancements
   - [x] Support for multiple IDE themes
     - Default (QB64 dark dark blue)
     - QBasic (classic old school look-and-feel)
