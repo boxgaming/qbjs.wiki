@@ -25,8 +25,6 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 - [x] Add support for custom fonts
   - [x] _Font, _LoadFont, _FreeFont
 - [ ] Add support for mouse scroll wheel
-- [ ] Add support for Static variable declarations
-- [ ] Add support for Shared variable declarations in functions and subs
 
 #### Fixes
 - [x] String$ method not working correctly when character code passed for second parameter
@@ -37,6 +35,8 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 
 ### Future - Unscheduled
 #### Enhancements
+* Add support for Static variable declarations
+* Add support for Shared variable declarations in functions and subs
 * Add support for _MapTriangle(3D)
 * Add support for RANDOM file mode
   * Update Len function to return data type length for non-string variables
