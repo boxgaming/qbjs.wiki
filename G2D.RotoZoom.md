@@ -6,7 +6,6 @@ Rotates and zooms an image.
 ## Parameters
 * The _centerX&_ and _centerY&_ parameters indicate the location at which the center of the image will be rendered.
 * The _img&_ parameter is the id of the image to display.
-* The optional _text$_ parameter will set the inner text content of the created element.  For form input elements this will set the element's value attribute.
 * The optional _xScale%_ parameter defines the horizontal scale applied to the image.  If not specified, this will default to 1.0.
 * The optional _yScale%_ parameter defines the horizontal scale applied to the image.  If not specified, this will default to 1.0. 
 * The optional _rotation%_ parameter defines the rotation (in degrees) applied to the image.  If not specified, this will default to 0.
