@@ -11,7 +11,7 @@ Rotates and zooms an image.
 * The optional _rotation%_ parameter defines the rotation (in degrees) applied to the image.  If not specified, this will default to 0.
 
 ## Examples
-_Example1_: Load an image and continuously rotate, alternating between zooming in and zooming out.
+_Example1_: Load an image and continuously rotate while alternating between zooming in and zooming out.
 ```vb
 Import G2D From "lib/graphics/2d.bas"
 
