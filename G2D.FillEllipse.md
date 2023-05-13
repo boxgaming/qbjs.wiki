@@ -1,7 +1,7 @@
 Draws a filled ellipse.
 
 ## Syntax
-**G2D.FillTriangle** _x&_, _y&_, _radiusX&_, _radiusY&_ [, _rotation&_ [, _clr~&_]
+**G2D.FillEllipse** _x&_, _y&_, _radiusX&_, _radiusY&_ [, _rotation&_ [, _clr~&_]
 
 ## Parameters
 * The ellipse will be drawn with its center at the position specified by the _x&_ and _y&_ parameters.
@@ -22,3 +22,4 @@ Next i
 ```
 ## See Also
 [[G2D.Ellipse]]
+[[G2D.FillCircle]]
