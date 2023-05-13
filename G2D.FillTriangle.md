@@ -19,3 +19,5 @@ For i = 1 To 500
     _Limit 200
 Next i
 ```
+## See Also
+[[G2D.Triangle]]
