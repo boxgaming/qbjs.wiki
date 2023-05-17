@@ -23,15 +23,16 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
   - _PrintMode
 - [x] Add support for custom fonts
   - [x] _Font, _LoadFont, _FreeFont
-- [ ] Add support for mouse scroll wheel (_MouseWheel)
+- [x] Add support for mouse scroll wheel (_MouseWheel)
 
 #### Fixes
 - [x] String$ method not working correctly when character code passed for second parameter
 - [x] Missing _FontHeight method
-- [ ] Parsing error when negative numbers are used in array definition with (x To y) format
-- [ ] Line with and height are off by 1 when using the B or BF option.
+- [x] Print method not wrapping text when length would extend past the end of the screen
+- [x] Parsing error when negative numbers are used in array definition with (x To y) format
+- [x] Line with and height are off by 1 when using the B or BF option.
       This was preventing anything from being drawn when the height or width of the requested line was 0.
-- [ ] Name method not using correct syntax:
+- [x] Name method not using correct syntax:
   - Expecting: NAME "oldFileName.txt", "newFileName.txt"
   - Should Be: NAME "oldFileName.txt" **AS** "newFileName.txt"
 
