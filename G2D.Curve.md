@@ -1,7 +1,7 @@
 Draws a quadratic curve.
 
 ## Syntax
-**G2D.FillRoundRect** _sx&_, _sy&_, _cy&_, _cy&_, _ex&_, _ey&_[, _clr~&_]
+**G2D.Curve** _sx&_, _sy&_, _cy&_, _cy&_, _ex&_, _ey&_[, _clr~&_]
 
 ## Parameters
 * The curve will be drawn between the specified starting position (_sy&_, _sy&_) and the ending position (_ex&_, ey&_).
