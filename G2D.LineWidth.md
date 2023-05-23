@@ -10,7 +10,7 @@ _Example1_: Draw a thick circle.
 ```vb
 Import G2D From "lib/graphics/2d.bas"
 
-Dim oldWidth as Long
+Dim oldWidth As Long
 oldWidth = G2D.LineWidth
 
 G2D.LineWidth 10
