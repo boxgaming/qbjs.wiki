@@ -30,7 +30,7 @@ Next i
 ```
 _Example 2:_ Display the file contents of the specified directory.
 ```vb
-Import FS From "lib/io/file.bas"
+Import FS From "lib/io/fs.bas"
 
 ReDim contents(0) As String
 contents = FS.ListDirectory("/test/img", FS.FILE)
