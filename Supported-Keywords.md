@@ -214,6 +214,27 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QBJS Standard Modules
 In an effort to provide the ability for the language to grow in a scalable, modular manner beyond the original QBasic and QB64 built-in keywords, QBJS has introduced the concept of importable modules.  The bulk of features added beyond the original core keywords will be provided as standard, optional library modules which can be imported as needed.
 
+### 2D Graphics
+Provides extended 2D graphics functionality.
+```vb
+Import G2D From "lib/graphics/2d.bas"
+```  
+|Keyword|Description|
+|-------|-----------|
+|[[G2D.Bezier]]|Draws a bezier curve.|
+|[[G2D.Curve]]|Draws a quadratic curve.|
+|[[G2D.Ellipse]]|Draws an ellipse.|
+|[[G2D.FillCircle]]|Draws a filled circle.|
+|[[G2D.FillRoundRect]]|Draws a filled rectangle with rounded corners.|
+|[[G2D.FillTriangle]]|Draws a filled triangle.|
+|[[G2D.LineCap]]|Gets or sets the current line cap style.|
+|[[G2D.LineWidth]]|Gets or sets the current line width.|
+|[[G2D.RotoZoom]]|Rotates and zooms an image.|
+|[[G2D.RoundRect]]|Draws a rectangle with rounded corners.|
+|[[G2D.SaveImage]]|Saves an image to the virtual filesystem in PNG format.|
+|[[G2D.Shadow]]|Applies a shadow effect to subsequent drawing methods.|
+|[[G2D.ShadowOff]]|Turns off the shadow effect for subsequent drawing methods.|
+
 ### Console
 Provides access to the console output.
 ```vb
@@ -242,6 +263,17 @@ Import Dom From "lib/web/dom.bas"
 |[[Dom.GetImage]]|Returns the html canvas element associated with a QB image.|
 |[[Dom.Remove]]|Removes an html element from the page.|
 |[[Dom.Prompt]]|Instructs the browser to display a dialog with an optional message prompting the user to input some text, and to wait until the user either submits the text or cancels the dialog.|
+
+### FileSystem
+Extended functionality for input/output related to the virtual filesystem.
+```vb
+Import FS From "lib/io/fs.bas"
+```  
+|Keyword|Description|
+|-------|-----------|
+|[[FS.DownloadFile]]|Downloads a file from the virtual file system.|
+|[[FS.ListDirectory]]|Lists the contents of a directory in the virtual file system.|
+|[[FS.UploadFile]]|Upload a file to the virtual file system.|
 
 ### Storage
 Provides access to the browser local and session storage.
