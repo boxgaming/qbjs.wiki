@@ -119,6 +119,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Atan2](https://github.com/QB64Official/qb64/wiki/_ATAN2)|Full||
 |[_Atanh](https://github.com/QB64Official/qb64/wiki/_ATANH)|Full||
 |[_AutoDisplay](https://github.com/QB64Official/qb64/wiki/_AUTODISPLAY)|Limited|Always returns true (-1). <br/>QBJS display refresh is always handled automatically. This method is included for compatibility.|
+|[_BackgroundColor](https://github.com/QB64Official/qb64/wiki/_BACKGROUNDCOLOR)|Full||
 |[_Blue](https://github.com/QB64Official/qb64/wiki/_BLUE)|Partial|Optional imageHandle parameter is not supported|
 |[_Blue32](https://github.com/QB64Official/qb64/wiki/_BLUE32)|Full||
 |[_Ceil](https://github.com/QB64Official/qb64/wiki/_CEIL)|Full||
@@ -130,13 +131,16 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_CWD$](https://github.com/QB64Official/qb64/wiki/_CWD$)|Full||
 |[_D2G](https://github.com/QB64Official/qb64/wiki/_D2G)|Full||
 |[_D2R](https://github.com/QB64Official/qb64/wiki/_D2R)|Full||
+|[_DefaultColor](https://github.com/QB64Official/qb64/wiki/_DEFAULTCOLOR)|Partial|Optional imageHandle parameter is not supported|
 |[_Delay](https://github.com/QB64Official/qb64/wiki/_DELAY)|Full||
 |[_Dest](https://github.com/QB64Official/qb64/wiki/_DEST)|Full||
 |[_DirExists](https://github.com/QB64Official/qb64/wiki/_DIREXISTS)|Full||
 |[_Display](https://github.com/QB64Official/qb64/wiki/_DISPLAY)|Limited|Sub version of this method has no effect.  Function always returns 0. <br/>QBJS display refresh is handled automatically.  This method is included for compatibility.|
 |[_FileExists](https://github.com/QB64Official/qb64/wiki/_FILEEXISTS)|Full||
-|[_FontHeight](https://github.com/QB64Official/qb64/wiki/_FONTHEIGHT)|Partial|Only monotype default font 16 supported at present|
-|[_FontWidth](https://github.com/QB64Official/qb64/wiki/_FONTWIDTH)|Partial|Only monotype default font 16 supported at present|
+|[_Font](https://github.com/QB64Official/qb64/wiki/_FONT)|Partial|Optional imageHandle parameter is not supported|
+|[_FontHeight](https://github.com/QB64Official/qb64/wiki/_FONTHEIGHT)|Full||
+|[_FontWidth](https://github.com/QB64Official/qb64/wiki/_FONTWIDTH)|Full||
+|[_FreeFont](https://github.com/QB64Official/qb64/wiki/_FREEFONT)|Full||
 |[_FreeImage](https://github.com/QB64Official/qb64/wiki/_FREEIMAGE)|Full||
 |[_FullScreen](https://github.com/QB64Official/qb64/wiki/_FULLSCREEN)|Partial|At present _STRETCH and _SQUAREPIXELS and _SMOOTH keywords are ignored.<br/> All calls to _FullScreen except for ``` _FullScreen _OFF ``` are equivalent to the following in QB64:<br/> ``` _FullScreen _SQUAREPIXELS _SMOOTH ```|
 |[_G2D](https://github.com/QB64Official/qb64/wiki/_G2D)|Full||
@@ -150,17 +154,20 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_KeyDown](https://github.com/QB64Official/qb64/wiki/_KEYDOWN)|Full||
 |[_KeyHit](https://github.com/QB64Official/qb64/wiki/_KEYHIT)|Full||
 |[_Limit](https://github.com/QB64Official/qb64/wiki/_LIMIT)|Full||
+|[_LoadFont](https://github.com/QB64Official/qb64/wiki/_LOADFONT)|Partial|Optional style parameter is not supported|
 |[_LoadImage](https://github.com/QB64Official/qb64/wiki/_LOADIMAGE)|Full||
 |[_MouseButton](https://github.com/QB64Official/qb64/wiki/_MOUSEINPUT)|Full||
-|[_MouseInput](https://github.com/QB64Official/qb64/wiki/_MOUSEINPUT)|Partial|Not currently detecting scroll wheel events.|
+|[_MouseInput](https://github.com/QB64Official/qb64/wiki/_MOUSEINPUT)|Full||
+|[_MouseWheel](https://github.com/QB64Official/qb64/wiki/_MOUSEWHEEL)|Full||
 |[_MouseX](https://github.com/QB64Official/qb64/wiki/_MOUSEX)|Full||
 |[_MouseY](https://github.com/QB64Official/qb64/wiki/_MOUSEY)|Full||
 |[_NewImage](https://github.com/QB64Official/qb64/wiki/_NEWIMAGE)|Full||
 |[_OS$](https://github.com/QB64Official/qb64/wiki/_OS$)|Full|Returns WEB as the OS and the name of the browser instead of the compiler bit format (e.g. [WEB][CHROME])|
 |[_PaletteColor](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
 |[_Pi](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
+|[_PrintMode](https://github.com/QB64Official/qb64/wiki/_PRINTMODE)|Partial|Optional imageHandle parameter is not supported|
 |[_PrintString](https://github.com/QB64Official/qb64/wiki/_PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
-|[_PrintWidth](https://github.com/QB64Official/qb64/wiki/_PRINTWIDTH)|Partial|Only monotype font 16 supported at present|
+|[_PrintWidth](https://github.com/QB64Official/qb64/wiki/_PRINTWIDTH)|Full||
 |[_PutImage](https://github.com/QB64Official/qb64/wiki/_PUTIMAGE)|Partial|Images are not reversed when dx2 and dy2 are greater than dx1 and dy1.|
 |[_R2D](https://github.com/QB64Official/qb64/wiki/_R2D)|Full||
 |[_Red](https://github.com/QB64Official/qb64/wiki/_RED)|Partial|The optional imageHandle parameter is not supported|
