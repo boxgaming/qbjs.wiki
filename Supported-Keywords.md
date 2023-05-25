@@ -214,8 +214,19 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QBJS Standard Modules
 In an effort to provide the ability for the language to grow in a scalable, modular manner beyond the original QBasic and QB64 built-in keywords, QBJS has introduced the concept of importable modules.  The bulk of features added beyond the original core keywords will be provided as standard, optional library modules which can be imported as needed.
 
+### Console
+Provides access to the console output.
+```vb
+Import Console From "lib/web/console.bas"
+```  
+|Keyword|Description|
+|-------|-----------|
+|[[Console.Echo]]|Prints a message to the console.|
+|[[Console.Log]]|Logs a message to the console. The log level and current program source line will prefix the written log message.|
+|[[Console.LogLevel]]|Gets or sets the current console log level.|
+
 ### Dom
-This module provides access to the current web page's document object model.
+Provides access to the current web page's document object model.
 ```vb
 Import Dom From "lib/web/dom.bas"
 ```  
@@ -233,7 +244,7 @@ Import Dom From "lib/web/dom.bas"
 |[[Dom.Prompt]]|Instructs the browser to display a dialog with an optional message prompting the user to input some text, and to wait until the user either submits the text or cancels the dialog.|
 
 ### Storage
-This module provides access to the browser local and session storage.
+Provides access to the browser local and session storage.
 ```vb
 Import Storage From "lib/web/storage.bas"
 ```  
