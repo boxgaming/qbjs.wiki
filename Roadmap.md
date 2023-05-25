@@ -28,8 +28,8 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 #### Fixes
 - [x] String$ method not working correctly when character code passed for second parameter
 - [x] Missing _FontHeight method
-- [x] Print method not wrapping text when length would extend past the end of the screen
-- [ ] Print method not prefixing non-negative numbers with space character
+- [x] Print method not wrapping text when length would extend past the end of the screen (Issue #34)
+- [ ] Print method not prefixing non-negative numbers with space character (Issue #41)
 - [x] Parsing error when negative numbers are used in array definition with (x To y) format
 - [x] Line with and height are off by 1 when using the B or BF option.
       This was preventing anything from being drawn when the height or width of the requested line was 0.
