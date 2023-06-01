@@ -7,8 +7,8 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 - [x] Add support for Sound (#43, #44)
 #### Fixes
 - [ ] File operations improvements
-  - [ ] Close method with no parameters should invalidate all open file handles
-  - [ ] Allow Get to read from file into string
+  - [ ] Close method with no parameters should invalidate all open file handles (#47)
+  - [ ] Allow Get to read from file into string (#47)
 
 ### Future - Unscheduled
 #### Enhancements
