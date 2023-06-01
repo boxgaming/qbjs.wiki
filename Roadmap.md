@@ -4,13 +4,14 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 
 ### 0.8.0
 #### Enhancements
-- [ ] IDE Enhancements
-  - [ ] New Theme - QBasic + Syntax Highlighting
+- [x] IDE Enhancements
+  - [x] New Theme - QB64 VSCode
+  - [ ] Automatically set focus to code editor when in IDE mode
 - [x] Add support for Sound (#43, #44)
 #### Fixes
-- [ ] File operations improvements
-  - [ ] Close method with no parameters should invalidate all open file handles (#47)
-  - [ ] Allow Get to read from file into string (#47)
+- [x] File operations improvements
+  - [x] Close method with no parameters should invalidate all open file handles (#47)
+  - [x] Allow Get to read from file into string (#47)
 
 ### Future - Unscheduled
 #### Enhancements
