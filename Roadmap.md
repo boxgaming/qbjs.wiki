@@ -4,6 +4,8 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 
 ### 0.8.0
 #### Enhancements
+- [ ] IDE Enhancements
+  - [ ] New Theme - QBasic + Syntax Highlighting
 - [x] Add support for Sound (#43, #44)
 #### Fixes
 - [ ] File operations improvements
