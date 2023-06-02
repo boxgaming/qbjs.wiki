@@ -22,7 +22,7 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 * Add support for RANDOM file mode
   * Update Len function to return data type length for non-string variables
   * Add support for fixed length String variables
-* Add support for Sound and Play
+* Add support for Play
 * Add support for View
 * Add support for $Include
 * Update InKey$ to fill key press buffer when key is held down
