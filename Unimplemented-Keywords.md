@@ -1,3 +1,5 @@
+At present QBJS implements 58% of the total planned QBasic and QB64 keywords.
+
 Keyword|Summary|Low Complexity|Won't Do
 -------|-------|--------------|--------
 CALL ABSOLUTE (statement)|is used to access computer interrupt registers.||x
