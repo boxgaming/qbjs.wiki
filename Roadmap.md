@@ -4,6 +4,8 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 
 ### 0.8.0
 #### Enhancements
+- [ ] Add support for Static variable declarations
+- [ ] Add support for Shared variable declarations in functions and subs
 - [x] IDE Enhancements
   - [x] New Theme - QB64 VSCode
   - [ ] Automatically set focus to code editor when in IDE mode
@@ -12,11 +14,11 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 - [x] File operations improvements
   - [x] Close method with no parameters should invalidate all open file handles (#47)
   - [x] Allow Get to read from file into string (#47)
+- [ ] Subs with coordiate-style parameters with no space between the method name and the first parameter are not correctly being identified as Subs by the parser  
+  _Example_: ```_PRINTSTRING(84, 10), "Test String" ```
 
 ### Future - Unscheduled
 #### Enhancements
-* Add support for Static variable declarations
-* Add support for Shared variable declarations in functions and subs
 * Add support for implicit variable declaration
 * Add support for _MapTriangle(3D)
 * Add support for RANDOM file mode
