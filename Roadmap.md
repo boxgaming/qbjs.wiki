@@ -16,6 +16,7 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
   - [x] Allow Get to read from file into string (#47)
 - [ ] Subs with coordiate-style parameters with no space between the method name and the first parameter are not correctly being identified as Subs by the parser  
   _Example_: ```_PRINTSTRING(84, 10), "Test String" ```
+- [ ] Amount of delay by _Limit is not consistent between browser implementations.
 
 ### Future - Unscheduled
 #### Enhancements
