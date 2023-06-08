@@ -17,6 +17,7 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 - [ ] Subs with coordiate-style parameters with no space between the method name and the first parameter are not correctly being identified as Subs by the parser  
   _Example_: ```_PRINTSTRING(84, 10), "Test String" ```
 - [ ] Amount of delay by _Limit is not consistent between browser implementations.
+- [ ] New QB64 way of defining multiple variables of the same type on a line (e.g. As Integer x, y, z) does not work in custom type declarations.
 
 ### Future - Unscheduled
 #### Enhancements
