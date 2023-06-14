@@ -58,8 +58,8 @@ INP (function)|returns a numerical value from a specified port register address.
 INPUT$ (function)|returns a designated number of STRING bytes from the keyboard entry or a file number.|x|
 INTERRUPT (statement)|is used to access computer interrupt registers.||x
 INTERRUPTX (statement)|is used to access computer interrupt registers.||x
-IOCTL (statement)|||x
-IOCTL$ (function)|||x
+IOCTL (statement)|Not implemented in QB64.||x
+IOCTL$ (function)|Not implemented in QB64.||x
 KEY n (statement)|used with ON KEY(n) events to assign a "softkey" string to a key or create a user defined key.||
 KEY(n) (statement)|used with ON KEY(n) events to assign, enable, disable or suspend event trapping.||
 KEY LIST (statement)|lists the 12 Function key soft key string assignments going down left side of screen.||
