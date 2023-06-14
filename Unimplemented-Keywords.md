@@ -104,7 +104,7 @@ PRINT USING (statement)|prints a template formatted STRING to the SCREEN.||
 PRINT USING (file statement)|prints a template formatted STRING to a file.||
 PUT (TCP/IP statement)|sends raw data to a user's connection handle.||
 PUT (graphics statement)|places pixel data stored in an INTEGER array to a specified area of the SCREEN.||
-RANDOM (file mode)|creates a file or opens an existing file to GET and PUT records of a set byte size.||
+RANDOM (file mode)|creates a file or opens an existing file to GET and PUT records of a set byte size.|||[#59](https://github.com/boxgaming/qbjs/issues/59)
 RESET (statement)|closes all files and writes the directory information to a diskette before it is removed from a disk drive.||x
 RESUME (statement)|an ERROR Codes handling procedure exit that can send the program to a line number or the NEXT code line.||x
 RETURN (statement)|returns the program to the code immediately following a GOSUB call.||x
