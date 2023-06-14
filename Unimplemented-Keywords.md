@@ -241,7 +241,7 @@ _PIXELSIZE (function)|returns the pixel palette mode of a designated image handl
 _PRINTIMAGE (statement)|sends an image to the printer that is stretched to the current printer paper size.||
 $RESIZE (Metacommand)|used with ON allows a user to resize the program window where OFF does not.||
 _RESIZE (statement)|sets resizing of the window ON or OFF and sets the method as _STRETCH or _SMOOTH.||
-_SCREENCLICK (statement)|simulates clicking on a point on the desktop screen with the left mouse button.||
+_SCREENCLICK (statement)|simulates clicking on a point on the desktop screen with the left mouse button.||x
 $SCREENHIDE ([QB64 [Metacommand]])|hides the program window from view.||x
 _SCREENHIDE (statement)|hides the program window from view.||x
 _SCREENICON (function)|returns -1 or 0 to indicate if the window has been minimized to an icon on the taskbar.||x
