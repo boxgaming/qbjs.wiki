@@ -113,7 +113,7 @@ RUN (statement)|clears and restarts the program currently in memory or executes 
 SADD (function)|returns the address of a STRING variable as an offset from the current data segment.||
 SCREEN (function)|can return the ASCII character code or color of the text at a text designated coordinate.||
 SETMEM (function)|sets the memory to use. (Not implemented in QB64)||x
-SHARED (statement)|designates that a variable can be used by other procedures or the main procedure when in a sub-procedure.||
+SHARED (statement)|designates that a variable can be used by other procedures or the main procedure when in a sub-procedure.|||[#50](https://github.com/boxgaming/qbjs/issues/59)
 SHELL (statement)|sends STRING commands to the command line. SHELL calls will not affect the current path.||x
 SHELL (function)|executes an external command or calls another program. Returns codes sent by END or SYSTEM.||x
 SIGNAL (OS 2 event)|Not implemented in QB64.||x
