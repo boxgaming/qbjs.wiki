@@ -173,7 +173,7 @@ _COPYPALETTE (statement)|copies the color palette intensities from one 4 or 8 BP
 _CV (function)|converts any _MK$ STRING value to the designated numerical type value.|x|
 $DEBUG (metacommand)|enables debugging features, allowing you to step through your code line by line||x
 _DEFINE (statement)|defines a range of variable names according to their first character as a data type.||
-_DEFLATE$ (function)|compresses a string|x|
+_DEFLATE$ (function)|compresses a string|x||[#74](https://github.com/boxgaming/qbjs/issues/74)
 _DEPTHBUFFER (statement)|enables, disables, locks or clears depth buffering.||
 _DESKTOPHEIGHT (function)|returns the height of the desktop (not program window).|x|
 _DESKTOPWIDTH (function)|returns the width of the desktop (not program window).|x|
@@ -198,7 +198,7 @@ _HIDE (SHELL action)|hides the command line display during a shell.||x
 _ICON (statement)|designates a _LOADIMAGE image file handle to be used as the program's icon or loads the embedded icon (see $EXEICON).||
 _INCLERRORFILE$ {function)|returns the name of the original source code $INCLUDE module that caused the most recent error.||
 _INCLERRORLINE (function)|returns the line number in an included file that caused the most recent error.||
-_INFLATE$ (function)|decompresses a string|x|
+_INFLATE$ (function)|decompresses a string|x||[#74](https://github.com/boxgaming/qbjs/issues/74)
 $LET (Pre-Compiler Metacommand)|used to set a flag variable for the precompiler.||
 _LASTAXIS (function)|returns the number of axis available on a specified number device listed by _DEVICE$.||
 _LASTBUTTON (function)|returns the number of buttons available on a specified number device listed by DEVICE$.||
