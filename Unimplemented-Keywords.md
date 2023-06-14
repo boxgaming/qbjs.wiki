@@ -132,7 +132,7 @@ UEVENT (statement)|Not implemented in QB64.||x
 UNLOCK (statement)|unlocks a designated file or portions of it.||
 VARPTR (function)|returns the segment pointer address in memory.||x
 VARSEG (function)|returns the segment address of a value in memory.||x
-VIEW (graphics statement)|sets up a graphic view port area of the SCREEN.||
+VIEW (graphics statement)|sets up a graphic view port area of the SCREEN.|||[#63](https://github.com/boxgaming/qbjs/issues/63)
 VIEW PRINT (statement)|sets up a text viewport area of the SCREEN.||
 WAIT (statement)|waits until a vertical retrace is started or a SCREEN draw ends.||x
 WIDTH (statement)|sets the text column and row sizes in several SCREEN modes.||
