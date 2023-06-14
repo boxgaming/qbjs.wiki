@@ -1,7 +1,7 @@
 At present QBJS implements 58% of the total planned QBasic and QB64 keywords.
 
-Keyword|Summary|Low Complexity|Won't Do
--------|-------|--------------|--------
+Keyword|Summary|Low Complexity|Won't Do|Issue&nbsp;#
+-------|-------|--------------|--------|-------
 CALL ABSOLUTE (statement)|is used to access computer interrupt registers.||x
 ACCESS (file statement)|sets the read and write access of a file when opened.||
 ALIAS (QB64 DECLARE LIBRARY statement)|denotes the actual name of an imported FUNCTION or SUB procedure.||x
@@ -97,7 +97,7 @@ PEEK (function)|returns a numerical value from a specified segment address in me
 PEN (function)|returns requested information about the lightpen device used.||x
 PEN (statement)|enables/disables or suspends event trapping of a lightpen device.||x
 PLAY(n) (function)|returns the number of notes currently in the background music queue.||
-PLAY (statement)|uses a special STRING format that can produce musical tones and effects.||
+PLAY (statement)|uses a special STRING format that can produce musical tones and effects.|||[#62](https://github.com/boxgaming/qbjs/issues/62)
 PMAP (function)|returns the physical or WINDOW view graphic coordinates.||
 POKE (statement)|writes a numerical value to a specified segment address in memory.||x
 PRINT USING (statement)|prints a template formatted STRING to the SCREEN.||
