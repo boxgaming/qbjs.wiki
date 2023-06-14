@@ -16,9 +16,9 @@ CDECL (DECLARE (non-BASIC statement))|Not implemented in QB64.||x
 CHAIN (statement)|sends a program to another specified program module or compiled program.||x
 CLEAR (statement)|sets all variable and array values to zero number values or empty STRINGs.||
 COMMON (statement)|sets a variable name as shared by CHAINed program modules.||x
-CVD (function)|returns the DOUBLE numerical value of an 8 byte MKD$ STRING.|x|
+CVD (function)|returns the DOUBLE numerical value of an 8 byte MKD$ STRING.|x||[#72](https://github.com/boxgaming/qbjs/issues/72)
 CVDMBF (function)|returns the DOUBLE numerical value of a MKDMBF$ STRING.|x|
-CVS (function)|returns the SINGLE numerical value of a 4 byte MKS$ STRING.|x|
+CVS (function)|returns the SINGLE numerical value of a 4 byte MKS$ STRING.|x||[#72](https://github.com/boxgaming/qbjs/issues/72)
 CVSMBF (function)|returns the SINGLE numerical value of a MKSMBF$ STRING.|x|
 DATE$ (statement)|sets the date of the Operating System using a mm-dd-yyyy STRING format. (Not implemented in QB64)||x
 DECLARE (BASIC statement)|declares a SUB or FUNCTION procedure at the start of a program. Not required in QB64.||
@@ -71,9 +71,9 @@ LPRINT (statement)|sends STRING data to the default LPT or USB printer.||
 LPRINT USING (statement)|sends template formatted text to the default LPT or USB printer.||
 LSET (statement)|left justifies the text in a string so that there are no leading spaces.|x|
 MID$ (statement)|redefines existing characters in a STRING.||
-MKD$ (function)|returns an 8 byte ASCII STRING representation of a DOUBLE numerical value.|x|
+MKD$ (function)|returns an 8 byte ASCII STRING representation of a DOUBLE numerical value.|x||[#72](https://github.com/boxgaming/qbjs/issues/72)
 MKDMBF$ (function)|returns an 8 byte Microsoft Binary Format STRING representation of a DOUBLE numerical value.|x|
-MKS$ (function)|returns a 4 byte ASCII STRING representation of a SINGLE numerical value.|x|
+MKS$ (function)|returns a 4 byte ASCII STRING representation of a SINGLE numerical value.|x||[#72](https://github.com/boxgaming/qbjs/issues/72)
 MKSMBF$ (function)|returns an 8 byte Microsoft Binary Format STRING representation of a DOUBLE numerical value.|x|
 OFF (event statement)|turns off all ON event checking.||
 ON COM(n) (statement)|sets up a COM port event procedure call.||x
