@@ -53,7 +53,7 @@ GET (graphics statement)|maps an area the current SCREEN video information and p
 GOSUB (statement)|sends the program to a designated line label procedure in the main program.||x
 GOTO (statement)|sends the program to a designated line number or line label in a procedure.||x
 IMP (logic operator)|is used to compare two numerical values bitwise.||
-$INCLUDE (Metacommand)|designates a text code library file to include with the program.||
+$INCLUDE (Metacommand)|designates a text code library file to include with the program.|||[#64](https://github.com/boxgaming/qbjs/issues/64)
 INP (function)|returns a numerical value from a specified port register address. See Keyboard scancodes||x
 INPUT$ (function)|returns a designated number of STRING bytes from the keyboard entry or a file number.|x|
 INTERRUPT (statement)|is used to access computer interrupt registers.||x
