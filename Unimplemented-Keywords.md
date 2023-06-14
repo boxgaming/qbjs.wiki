@@ -203,7 +203,7 @@ $LET (Pre-Compiler Metacommand)|used to set a flag variable for the precompiler.
 _LASTAXIS (function)|returns the number of axis available on a specified number device listed by _DEVICE$.||
 _LASTBUTTON (function)|returns the number of buttons available on a specified number device listed by DEVICE$.||
 _LASTWHEEL (function)|returns the number of scroll wheels available on a specified number device listed by _DEVICE$.||
-_MAPTRIANGLE (statement)|maps a triangular image source area to put on a destination area.||
+_MAPTRIANGLE (statement)|maps a triangular image source area to put on a destination area.|||[#58](https://github.com/boxgaming/qbjs/issues/58)
 _MAPUNICODE (statement)|maps a Unicode value to an ASCII code number.||
 _MAPUNICODE (function)|returns the Unicode (UTF32) code point value of a mapped ASCII character code.||
 _MEM (function)|returns _MEM block referring to the largest continuous memory region beginning at a designated variable's offset.||x
