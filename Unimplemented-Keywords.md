@@ -185,7 +185,7 @@ _DISPLAYORDER (statement)|designates the order to render software, hardware and 
 _DONTBLEND (statement)|statement turns off default _BLEND 32 bit _ALPHA blending for the current image or screen.||
 _DONTWAIT (SHELL action)|specifies that the program should not wait until the shelled command/program is finished.||x
 _DROPPEDFILE (function)|returns the list of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.||
-_ECHO (statement)|used in conjunction with $IF for the precompiler.||
+_ECHO (statement)|allows outputting text to a $CONSOLE window without having to alternate between _DEST pages.||
 $ERROR (precompiler metacommand)|used to trigger compiler errors.||
 _ERRORLINE (function)|returns the source code line number that caused the most recent runtime error.||
 _ERRORMESSAGE$ (function)|returns a human-readable message describing the most recent runtime error.||
