@@ -4,11 +4,11 @@ _Note: Checked items indicate that the fix/enhancement has been pushed to the [Q
 
 ### 0.8.0
 #### Enhancements
-- [ ] Add support for Static variable declarations
-- [ ] Add support for Shared variable declarations in functions and subs
+- [x] Add support for Static variable declarations
+- [x] Add support for Shared variable declarations in functions and subs
 - [x] IDE Enhancements
   - [x] New Theme - QB64 VSCode
-  - [ ] Automatically set focus to code editor when in IDE mode
+  - [x] Automatically set focus to code editor when in IDE mode
 - [x] Add support for Sound (#43, #44)
 #### Fixes
 - [x] File operations improvements
