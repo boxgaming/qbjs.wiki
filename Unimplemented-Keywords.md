@@ -45,7 +45,7 @@ ERR (function)|returns the ERROR Codes when a program error occurs.||
 ERROR (statement)|sets a specific ERROR Codes to be simulated.||
 EXIT DEF|Not implemented in QB64.||x
 FIELD (statement)|defines the variable sizes to be written or read from a file.|||[#59](https://github.com/boxgaming/qbjs/issues/59)
-FILEATTR (function)|returns the current file access mode.||x
+FILEATTR (function)|returns the current file access mode. (Not implemented in QB4)||x
 FRE (function)|returns the number of bytes of Memory available to running programs. (Not implemented in QB64)||x
 FREE (QB64 TIMER statement)|frees a numbered TIMER event in QB64.||
 GET (TCP/IP statement)|reads a connection port to return a value.||
