@@ -118,7 +118,7 @@ SHELL (statement)|sends STRING commands to the command line. SHELL calls will no
 SHELL (function)|executes an external command or calls another program. Returns codes sent by END or SYSTEM.||x
 SIGNAL (OS 2 event)|Not implemented in QB64.||x
 SPC (function)|moves the text cursor a number of spaces on the SCREEN.|x|
-STATIC (statement)|creates a SUB or FUNCTION variable that retains its value.||
+STATIC (statement)|creates a SUB or FUNCTION variable that retains its value.|||[#49](https://github.com/boxgaming/qbjs/issues/49)
 $STATIC (Metacommand)|used at the start of a program to set all program arrays as unchangeable in size using DIM.||
 STICK (function)|returns the present joystick position.||
 STOP (statement)|stops a program when troubleshooting or stops an ON event.||x
@@ -137,7 +137,7 @@ VIEW PRINT (statement)|sets up a text viewport area of the SCREEN.||
 WAIT (statement)|waits until a vertical retrace is started or a SCREEN draw ends.||x
 WIDTH (statement)|sets the text column and row sizes in several SCREEN modes.||
 WIDTH LPRINT|Not implemented in QB64.||x
-_ACCEPTFILEDROP (statement)|turns a program window into a valid drop destination for dragging files from Windows Explorer.||
+_ACCEPTFILEDROP (statement)|turns a program window into a valid drop destination for dragging files from Windows Explorer.|||[#75](https://github.com/boxgaming/qbjs/issues/75)
 _ALLOWFULLSCREEN (statement)|allows setting the behavior of the ALT+ENTER combo.||
 _ASSERT (statement)|Performs debug tests.||
 $ASSERTS (metacommand)|Enables the _ASSERT macro||
@@ -184,14 +184,14 @@ _DIR$ (function)|returns common paths in Windows only, like My Documents, My Pic
 _DISPLAYORDER (statement)|designates the order to render software, hardware and custom-opengl-code.||
 _DONTBLEND (statement)|statement turns off default _BLEND 32 bit _ALPHA blending for the current image or screen.||
 _DONTWAIT (SHELL action)|specifies that the program should not wait until the shelled command/program is finished.||x
-_DROPPEDFILE (function)|returns the list of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.||
+_DROPPEDFILE (function)|returns the list of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.|||[#75](https://github.com/boxgaming/qbjs/issues/75)
 _ECHO (statement)|allows outputting text to a $CONSOLE window without having to alternate between _DEST pages.||
 $ERROR (precompiler metacommand)|used to trigger compiler errors.||
 _ERRORLINE (function)|returns the source code line number that caused the most recent runtime error.||
 _ERRORMESSAGE$ (function)|returns a human-readable message describing the most recent runtime error.||
 $EXEICON (Pre-Compiler Metacommand)|used with a .ICO icon file name to embed the image into the QB64 executable.||
 _EXIT (function)|prevents a user exit and indicates if a user has clicked the close X window button or CTRL + BREAK.||
-_FINISHDROP (statement)|resets _TOTALDROPPEDFILES and clears the _DROPPEDFILE list of items (files/folders).||
+_FINISHDROP (statement)|resets _TOTALDROPPEDFILES and clears the _DROPPEDFILE list of items (files/folders).|||[#75](https://github.com/boxgaming/qbjs/issues/75)
 _FREETIMER (function)|returns an unused timer number value to use with ON TIMER(n).||
 _GLRENDER (statement)|sets whether context is displayed, on top of or behind the software rendering.||
 _HIDE (SHELL action)|hides the command line display during a shell.||x
@@ -273,7 +273,7 @@ _SNDRAWDONE (statement)|pads a _SNDRAW stream so the final (partially filled) bu
 _SNDRAWLEN (function)|returns a value until the _SNDRAW buffer is empty.||
 _SNDSETPOS (statement)|sets the playing position of a sound handle.|x|
 _TITLE$ (function)|gets the program title STRING value.|x|
-_TOTALDROPPEDFILES (function)|returns the number of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.||
+_TOTALDROPPEDFILES (function)|returns the number of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.|||[#75](https://github.com/boxgaming/qbjs/issues/75)
 $VERSIONINFO (Metacommand)|adds metadata to Windows only binaries for identification purposes across the OS.||x
 $VIRTUALKEYBOARD (Metacommand - Deprecated)|turns the virtual keyboard ON or OFF for use in touch-enabled devices||x
 _WHEEL (function)|returns -1 when a control device wheel is scrolled up and 1 when scrolled down. Zero indicates no activity.||
