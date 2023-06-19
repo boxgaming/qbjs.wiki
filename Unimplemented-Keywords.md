@@ -34,15 +34,15 @@ DEFSNG (statement)|defines a set of undefined variable name starting letters as 
 DEFSTR (statement)|defines a set of undefined variable name starting letters as STRING type values.||
 $DYNAMIC (Metacommand)|used at the start of a program to set all program arrays as changeable in size using REDIM.||
 END DEF|Not implemented in QB64.||x
-ENVIRON (statement)|temporarily sets an environmental key/pair value.||
-ENVIRON$ (function)|returns a specified string setting or numerical position as an environmental STRING value.||
+ENVIRON (statement)|temporarily sets an environmental key/pair value.|||[#78](https://github.com/boxgaming/qbjs/issues/78)
+ENVIRON$ (function)|returns a specified string setting or numerical position as an environmental STRING value.|||[#78](https://github.com/boxgaming/qbjs/issues/78)
 EQV (logic operator)|is used to compare two numerical values bitwise.||
 ERASE (statement)|clears the values from $STATIC arrays and completely removes $DYNAMIC arrays.||
 ERDEV (function)|returns an error code from the last device to create an error. (Not implemented in QB64)||x
 ERDEV$ (function)|returns the 8 character name of the last device to declare an error as a STRING. (Not implemented in QB64)||x
 ERL (error function)|returns the closest line number before an error occurred if line numbers are used.||
 ERR (function)|returns the ERROR Codes when a program error occurs.||
-ERROR (statement)|sets a specific ERROR Codes to be simulated.||
+ERROR (statement)|sets a specific ERROR Codes to be simulated.|||[#78](https://github.com/boxgaming/qbjs/issues/78)
 EXIT DEF|Not implemented in QB64.||x
 FIELD (statement)|defines the variable sizes to be written or read from a file.|||[#59](https://github.com/boxgaming/qbjs/issues/59)
 FILEATTR (function)|returns the current file access mode. (Not implemented in QB4)||x
@@ -155,12 +155,12 @@ _CINP (function)|Returns a key code from $CONSOLE input||x
 _CLEARCOLOR (function)|returns the current transparent color of an image.||
 _CLEARCOLOR (statement)|sets a specific color index of an image to be transparent||
 _CLIP (PUT (graphics statement) graphics option)|allows placement of an image partially off of the screen.||
-_CLIPBOARD$ (function)|returns the operating system's clipboard contents as a STRING.|||[#79](https://github.com/boxgaming/qbjs/issues/76)
-_CLIPBOARD$ (statement)|sets and overwrites the STRING value in the operating system's clipboard.|||[#79](https://github.com/boxgaming/qbjs/issues/76)
-_CLIPBOARDIMAGE (function)|pastes an image from the clipboard into a new QB64 image in memory.|||[#79](https://github.com/boxgaming/qbjs/issues/76)
-_CLIPBOARDIMAGE (statement)|copies a valid QB64 image to the clipboard.|||[#79](https://github.com/boxgaming/qbjs/issues/76)
+_CLIPBOARD$ (function)|returns the operating system's clipboard contents as a STRING.|||[#76](https://github.com/boxgaming/qbjs/issues/76)
+_CLIPBOARD$ (statement)|sets and overwrites the STRING value in the operating system's clipboard.|||[#76](https://github.com/boxgaming/qbjs/issues/76)
+_CLIPBOARDIMAGE (function)|pastes an image from the clipboard into a new QB64 image in memory.|||[#76](https://github.com/boxgaming/qbjs/issues/76)
+_CLIPBOARDIMAGE (statement)|copies a valid QB64 image to the clipboard.|||[#76](https://github.com/boxgaming/qbjs/issues/76)
 $COLOR (metacommand)|includes named color constants in a program||x
-_COMMANDCOUNT (function)|returns the number of arguments passed to the compiled program from the command line.||
+_COMMANDCOUNT (function)|returns the number of arguments passed to the compiled program from the command line.|||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _CONNECTED (function)|returns the status of a TCP/IP connection handle.||
 _CONNECTIONADDRESS$ (TCP/IP function)|returns a connected user's STRING IP address value using the handle.||
 $CONSOLE (QB64 Metacommand)|creates a console window that can be used throughout a program.||x
@@ -175,17 +175,17 @@ $DEBUG (metacommand)|enables debugging features, allowing you to step through yo
 _DEFINE (statement)|defines a range of variable names according to their first character as a data type.||
 _DEFLATE$ (function)|compresses a string|x||[#74](https://github.com/boxgaming/qbjs/issues/74)
 _DEPTHBUFFER (statement)|enables, disables, locks or clears depth buffering.||
-_DESKTOPHEIGHT (function)|returns the height of the desktop (not program window).|x|
-_DESKTOPWIDTH (function)|returns the width of the desktop (not program window).|x|
+_DESKTOPHEIGHT (function)|returns the height of the desktop (not program window).|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
+_DESKTOPWIDTH (function)|returns the width of the desktop (not program window).|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _DEVICE$ (function)|returns a STRING expression listing a designated numbered input device name and types of input.|x|
 _DEVICEINPUT (function)|returns the _DEVICES number of an _AXIS, _BUTTON or _WHEEL event.|x|
 _DEVICES (function)|returns the number of input devices found on a computer system including the keyboard and mouse.|x|
-_DIR$ (function)|returns common paths in Windows only, like My Documents, My Pictures, My Music, Desktop.||x
+_DIR$ (function)|returns common paths in Windows only, like My Documents, My Pictures, My Music, Desktop.|||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _DISPLAYORDER (statement)|designates the order to render software, hardware and custom-opengl-code.||
 _DONTBLEND (statement)|statement turns off default _BLEND 32 bit _ALPHA blending for the current image or screen.||
 _DONTWAIT (SHELL action)|specifies that the program should not wait until the shelled command/program is finished.||x
 _DROPPEDFILE (function)|returns the list of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.|||[#75](https://github.com/boxgaming/qbjs/issues/75)
-_ECHO (statement)|allows outputting text to a $CONSOLE window without having to alternate between _DEST pages.||
+_ECHO (statement)|allows outputting text to a $CONSOLE window without having to alternate between _DEST pages.|||[#78](https://github.com/boxgaming/qbjs/issues/78)
 $ERROR (precompiler metacommand)|used to trigger compiler errors.||
 _ERRORLINE (function)|returns the source code line number that caused the most recent runtime error.||
 _ERRORMESSAGE$ (function)|returns a human-readable message describing the most recent runtime error.||
@@ -220,12 +220,12 @@ _MEMNEW (function)|allocates new memory with a designated SIZE and returns a _ME
 _MEMPUT (statement)|places a designated value into a designated memory block OFFSET||x
 _SCREENMOVE (_SCREENMOVE parameter)|centers the program window on the desktop in any screen resolution.||
 _MK$ (function)|converts a numerical value to a designated ASCII STRING value.||
-_MOUSEHIDE (statement)|hides the mouse pointer from view|x|
+_MOUSEHIDE (statement)|hides the mouse pointer from view|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _MOUSEMOVE (statement)|moves the mouse pointer to a designated position on the program SCREEN.|x|
 _MOUSEMOVEMENTX (function)|returns the relative horizontal position of the mouse cursor compared to the previous position.||
 _MOUSEMOVEMENTY (function)|returns the relative vertical position of the mouse cursor compared to the previous position.||
 _MOUSEPIPEOPEN (function)|creates a pipe handle value for a mouse when using a virtual keyboard.||
-_MOUSESHOW (statement)|displays the mouse cursor after it has been hidden or can change the cursor shape.|x|
+_MOUSESHOW (statement)|displays the mouse cursor after it has been hidden or can change the cursor shape.|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
 $NOPREFIX (metacommand)|allows QB64-specific keywords to be used without the underscore prefix.||
 _NUMLOCK (function)|returns -1 when Num Lock is on|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
 _NUMLOCK (statement)|sets Num Lock key state|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
@@ -247,12 +247,12 @@ _SCREENHIDE (statement)|hides the program window from view.||x
 _SCREENICON (function)|returns -1 or 0 to indicate if the window has been minimized to an icon on the taskbar.||x
 _SCREENICON (statement)|minimizes the program window to an icon on the taskbar.||x
 _SCREENIMAGE (function)|creates an image of the current desktop and returns an image handle.||x
-_SCREENMOVE (statement)|positions program window on the desktop using designated coordinates or the _MIDDLE option.||
+_SCREENMOVE (statement)|positions program window on the desktop using designated coordinates or the _MIDDLE option.|||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _SCREENPRINT (statement)|simulates typing text into a Windows program using the keyboard.||x
 $SCREENSHOW (QB64 Metacommand)|displays that program window after it was hidden by $SCREENHIDE.||x
 _SCREENSHOW (statement)|displays the program window after it has been hidden by _SCREENHIDE.||x
-_SCREENX (function)|returns the program window's upper left corner horizontal position on the desktop.|x|
-_SCREENY (function)|returns the program window's upper left corner vertical position on the desktop.|x|
+_SCREENX (function)|returns the program window's upper left corner horizontal position on the desktop.|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
+_SCREENY (function)|returns the program window's upper left corner vertical position on the desktop.|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _SCROLLLOCK (function)|returns -1 when Scroll Lock is on|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
 _SCROLLLOCK (statement)|sets Scroll Lock key state|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
 _SETALPHA (statement)|sets the alpha channel transparency level of some or all of the pixels of an image.||
