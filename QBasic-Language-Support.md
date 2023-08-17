@@ -142,7 +142,7 @@ Print "Name: "; stnames("KY")
 ```
 
 ## Metacommands
-QBasic and QB64 support a number of metacommands prefixed with '$' (e.g. $Include, $Dynamic). All metacommands are currently ignored by QBJS with one exception.  Any content included between the $If Javascript Then ... $End If will be evaluated as native javascript.
+QBasic and QB64 support a number of metacommands prefixed with '$' (e.g. $Include, $Dynamic). All metacommands are currently ignored by QBJS with two exceptions.  Any content included between the $If Javascript Then ... $End If will be evaluated as native javascript.
 ```vb
 Dim n as Integer
 Input "Enter a number: ", n
@@ -151,5 +151,33 @@ If n > 8 Then
         alert("That number is too large");
     $End If
 End If
+```
+Any content included within a "$If WEB Then" block will be evaluated by QBJS but ignored by QB64.  This allows for web-only code blocks to be defined.
+```vb
+Sub FCirc (CX As Long, CY As Long, R As Long, C As _Unsigned Long)
+$If WEB Then
+    G2D.FillCircle CX, CY, R, C
+$Else
+    Dim Radius As Long, RadiusError As Long
+    Dim X As Long, Y As Long
+    Radius = Abs(R): RadiusError = -Radius: X = Radius: Y = 0
+    If Radius = 0 Then PSet (CX, CY), C: Exit Sub
+    Line (CX - X, CY)-(CX + X, CY), C, BF
+    While X > Y
+        RadiusError = RadiusError + Y * 2 + 1
+        If RadiusError >= 0 Then
+            If X <> Y + 1 Then
+                Line (CX - Y, CY - X)-(CX + Y, CY - X), C, BF
+                Line (CX - Y, CY + X)-(CX + Y, CY + X), C, BF
+            End If
+            X = X - 1
+            RadiusError = RadiusError - X * 2
+        End If
+        Y = Y + 1
+        Line (CX - X, CY - Y)-(CX + X, CY - Y), C, BF
+        Line (CX - X, CY + Y)-(CX + X, CY + Y), C, BF
+    Wend
+$End If
+End Sub
 ```
 Full support of the $If, $ElseIf, $Else and $Include metacommands is planned for future inclusion.
