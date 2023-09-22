@@ -207,7 +207,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QBJS Keywords
 |Keyword|Description|
 |-------|-----------|
-|[[Export]]|Specifies a Sub, Function or Const that will be accessible in an exported module.|
+|[Export](Export)|Specifies a Sub, Function or Const that will be accessible in an exported module.|
 |[[Import]]|Imports an external module for use in the calling program.|
 |[[IncludeJS]]|Includes a javascript library for use by the current program.|
 
