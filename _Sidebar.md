@@ -1,5 +1,5 @@
-[[Home]]  
-[[QBasic Language Support]]  
-[[Supported Keywords]]  
-[[Samples]]  
-[[Roadmap]]
+[Home](Home)  
+[QBasic Language Support](QBasic-Language-Support)  
+[Supported Keywords](Supported-Keywords)  
+[Samples](Samples)  
+[Roadmap](Roadmap)
