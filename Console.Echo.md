@@ -17,4 +17,4 @@ Console.Echo "This message will be printed in the console."
 ```
 
 ## See Also
-[[Console.Log]]
+[Console.Log](Console.Log)
