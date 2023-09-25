@@ -42,5 +42,5 @@ Next i
 ```
 
 ## See Also
-[[FS.UploadFile]]
-[[FS.DownloadFile]]
+[FS.UploadFile](FS.UploadFile)   
+[FS.DownloadFile](FS.DownloadFile)
