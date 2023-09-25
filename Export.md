@@ -35,5 +35,5 @@ End Function
 ```
 
 ## See Also
-[[Import]]  
-[[IncludeJS]]
+[Import](Import)  
+[IncludeJS](IncludeJS)
