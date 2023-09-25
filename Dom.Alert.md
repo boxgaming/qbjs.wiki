@@ -8,5 +8,5 @@ Instructs the browser to display a dialog with an optional message, and to wait 
 
 ## See Also
 [Window.alert](https://developer.mozilla.org/en-US/docs/Web/API/Window/alert)  
-[[Dom.Confirm]]  
-[[Dom.Prompt]]
+[Dom.Confirm](Dom.Confirm)  
+[Dom.Prompt](Dom.Prompt)
