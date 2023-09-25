@@ -208,8 +208,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |Keyword|Description|
 |-------|-----------|
 |[Export](Export)|Specifies a Sub, Function or Const that will be accessible in an exported module.|
-|[[Import]]|Imports an external module for use in the calling program.|
-|[[IncludeJS]]|Includes a javascript library for use by the current program.|
+|[Import](Import)|Imports an external module for use in the calling program.|
+|[IncludeJS](IncludeJS)|Includes a javascript library for use by the current program.|
 
 ## QBJS Standard Modules
 In an effort to provide the ability for the language to grow in a scalable, modular manner beyond the original QBasic and QB64 built-in keywords, QBJS has introduced the concept of importable modules.  The bulk of features added beyond the original core keywords will be provided as standard, optional library modules which can be imported as needed.
@@ -221,19 +221,19 @@ Import G2D From "lib/graphics/2d.bas"
 ```  
 |Keyword|Description|
 |-------|-----------|
-|[[G2D.Bezier]]|Draws a bezier curve.|
-|[[G2D.Curve]]|Draws a quadratic curve.|
-|[[G2D.Ellipse]]|Draws an ellipse.|
-|[[G2D.FillCircle]]|Draws a filled circle.|
-|[[G2D.FillRoundRect]]|Draws a filled rectangle with rounded corners.|
-|[[G2D.FillTriangle]]|Draws a filled triangle.|
-|[[G2D.LineCap]]|Gets or sets the current line cap style.|
-|[[G2D.LineWidth]]|Gets or sets the current line width.|
-|[[G2D.RotoZoom]]|Rotates and zooms an image.|
-|[[G2D.RoundRect]]|Draws a rectangle with rounded corners.|
-|[[G2D.SaveImage]]|Saves an image to the virtual filesystem in PNG format.|
-|[[G2D.Shadow]]|Applies a shadow effect to subsequent drawing methods.|
-|[[G2D.ShadowOff]]|Turns off the shadow effect for subsequent drawing methods.|
+|[G2D.Bezier](G2D.Bezier)|Draws a bezier curve.|
+|[G2D.Curve](G2D.Curve)|Draws a quadratic curve.|
+|[G2D.Ellipse](G2D.Ellipse)|Draws an ellipse.|
+|[G2D.FillCircle](G2D.FillCircle)|Draws a filled circle.|
+|[G2D.FillRoundRect](G2D.FillRoundRect)|Draws a filled rectangle with rounded corners.|
+|[G2D.FillTriangle](G2D.FillTriangle)|Draws a filled triangle.|
+|[G2D.LineCap](G2D.LineCap)|Gets or sets the current line cap style.|
+|[G2D.LineWidth](G2D.LineWidth)|Gets or sets the current line width.|
+|[G2D.RotoZoom](G2D.RotoZoom)|Rotates and zooms an image.|
+|[G2D.RoundRect](G2D.RoundRect)|Draws a rectangle with rounded corners.|
+|[G2D.SaveImage](G2D.SaveImage)|Saves an image to the virtual filesystem in PNG format.|
+|[G2D.Shadow](G2D.Shadow)|Applies a shadow effect to subsequent drawing methods.|
+|[G2D.ShadowOff](G2D.ShadowOff)|Turns off the shadow effect for subsequent drawing methods.|
 
 ### Console
 Provides access to the console output.
@@ -242,9 +242,9 @@ Import Console From "lib/web/console.bas"
 ```  
 |Keyword|Description|
 |-------|-----------|
-|[[Console.Echo]]|Prints a message to the console.|
-|[[Console.Log]]|Logs a message to the console. The log level and current program source line will prefix the written log message.|
-|[[Console.LogLevel]]|Gets or sets the current console log level.|
+|[Console.Echo](Console.Echo)|Prints a message to the console.|
+|[Console.Log](Console.Log)|Logs a message to the console. The log level and current program source line will prefix the written log message.|
+|[Console.LogLevel](Console.LogLevel)|Gets or sets the current console log level.|
 
 ### Dom
 Provides access to the current web page's document object model.
@@ -253,16 +253,16 @@ Import Dom From "lib/web/dom.bas"
 ```  
 |Keyword|Description|
 |-------|-----------|
-|[[Dom.Add]]|Adds an existing html element to a new parent element.|
-|[[Dom.Alert]]|Instructs the browser to display a dialog with an optional message, and to wait until the user dismisses the dialog.|
-|[[Dom.Confirm]]|Instructs the browser to display a dialog with an optional message, and to wait until the user either confirms or cancels the dialog.|
-|[[Dom.Container]]|Returns the outermost containing html element for the QBJS application.|
-|[[Dom.Create]]|Creates a new html element and adds it to the current page.|
-|[[Dom.Event]]|Registers an event handler method that will be triggered when the specified event is fired.|
-|[[Dom.Get]]|Returns an html element for a specified id.|
-|[[Dom.GetImage]]|Returns the html canvas element associated with a QB image.|
-|[[Dom.Remove]]|Removes an html element from the page.|
-|[[Dom.Prompt]]|Instructs the browser to display a dialog with an optional message prompting the user to input some text, and to wait until the user either submits the text or cancels the dialog.|
+|[Dom.Add](Dom.Add)|Adds an existing html element to a new parent element.|
+|[Dom.Alert](Dom.Alert)|Instructs the browser to display a dialog with an optional message, and to wait until the user dismisses the dialog.|
+|[Dom.Confirm](Dom.Confirm)|Instructs the browser to display a dialog with an optional message, and to wait until the user either confirms or cancels the dialog.|
+|[Dom.Container](Dom.Container)|Returns the outermost containing html element for the QBJS application.|
+|[Dom.Create](Dom.Create)|Creates a new html element and adds it to the current page.|
+|[Dom.Event](Dom.Event)|Registers an event handler method that will be triggered when the specified event is fired.|
+|[Dom.Get](Dom.Get)|Returns an html element for a specified id.|
+|[Dom.GetImage](Dom.GetImage)|Returns the html canvas element associated with a QB image.|
+|[Dom.Remove](Dom.Remove)|Removes an html element from the page.|
+|[Dom.Prompt](Dom.Prompt)|Instructs the browser to display a dialog with an optional message prompting the user to input some text, and to wait until the user either submits the text or cancels the dialog.|
 
 ### FileSystem
 Extended functionality for input/output related to the virtual filesystem.
@@ -271,9 +271,9 @@ Import FS From "lib/io/fs.bas"
 ```  
 |Keyword|Description|
 |-------|-----------|
-|[[FS.DownloadFile]]|Downloads a file from the virtual file system.|
-|[[FS.ListDirectory]]|Lists the contents of a directory in the virtual file system.|
-|[[FS.UploadFile]]|Upload a file to the virtual file system.|
+|[FS.DownloadFile](FS.DownloadFile)|Downloads a file from the virtual file system.|
+|[FS.ListDirectory](FS.ListDirectory)|Lists the contents of a directory in the virtual file system.|
+|[FS.UploadFile](FS.UploadFile)|Upload a file to the virtual file system.|
 
 ### Storage
 Provides access to the browser local and session storage.
@@ -282,9 +282,9 @@ Import Storage From "lib/web/storage.bas"
 ```  
 |Keyword|Description|
 |-------|-----------|
-|[[Storage.Clear]]|Clears all values from the browser storage.|
-|[[Storage.Get]]|Returns a value from browser storage identified by the storage key.|
-|[[Storage.Key]]|Returns the key from browser storage identified by the key's index.|
-|[[Storage.Length]]|Returns the number of values stored in browser storage.|
-|[[Storage.Remove]]|Removes a value from browser storage identified by the storage key.|
-|[[Storage.Set]]|Sets value in browser storage identified by the storage key.|
+|[Storage.Clear](Storage.Clear)|Clears all values from the browser storage.|
+|[Storage.Get](Storage.Get)|Returns a value from browser storage identified by the storage key.|
+|[Storage.Key](Storage.Key)|Returns the key from browser storage identified by the key's index.|
+|[Storage.Length](Storage.Length)|Returns the number of values stored in browser storage.|
+|[Storage.Remove](Storage.Remove)|Removes a value from browser storage identified by the storage key.|
+|[Storage.Set](Storage.Set)|Sets value in browser storage identified by the storage key.|
