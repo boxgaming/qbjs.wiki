@@ -11,5 +11,5 @@ A boolean indicating whether OK (-1) or Cancel (0) was selected.
 
 ## See Also
 [Window.confirm](https://developer.mozilla.org/en-US/docs/Web/API/Window/confirm)  
-[[Dom.Alert]]  
-[[Dom.Prompt]]
+[Dom.Alert](Dom.Alert)  
+[Dom.Prompt](Dom.Prompt)
