@@ -10,9 +10,9 @@ Adds an existing html element to a new parent element.
 * The optional _insertBefore_ parameter can be either the object returned from a previous [[Dom.Create]] or [[Dom.Get]] method or the String id of a sibling html element.  The newly created element will be inserted into the specified _parent_ container element immediately before the indicated _insertBefore_ element.
 
 ## See Also
-[[Dom.Container]]
-[[Dom.Create]]
-[[Dom.Event]]
-[[Dom.Get]]
-[[Dom.GetImage]]
-[[Dom.Remove]]
+[Dom.Container](Dom.Container)
+[Dom.Create](Dom.Create)
+[Dom.Event](Dom.Event)
+[Dom.Get](Dom.Get)
+[Dom.GetImage](Dom.GetImage)
+[Dom.Remove](Dom.Remove)
