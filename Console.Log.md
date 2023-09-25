@@ -19,5 +19,5 @@ Console.Log "This is an info message."
 Console.Log "This is a trace message, it will be ignored.", Console.TRACE
 ```
 ## See Also
-[[Console.LogLevel]]
-[[Console.Echo]]
+[Console.LogLevel](Console.LogLevel)
+[Console.Echo](Console.Echo)
