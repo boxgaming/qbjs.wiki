@@ -21,4 +21,4 @@ Console.Log "This is a trace message, it will be ignored.", Console.TRACE
 ```
 
 ## See Also
-[[Console.Log]]
+[Console.Log](Console.Log)
