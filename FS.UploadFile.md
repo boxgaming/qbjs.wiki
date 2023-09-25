@@ -22,5 +22,5 @@ End Sub
 ```
 
 ## See Also
-[[FS.DownloadFile]]
-[[FS.ListDirectory]]
+[FS.DownloadFile](FS.DownloadFile)   
+[FS.ListDirectory](FS.ListDirectory)
