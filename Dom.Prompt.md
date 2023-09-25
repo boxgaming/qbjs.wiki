@@ -12,5 +12,5 @@ A string containing the text entered by the user.
 
 ## See Also
 [Window.prompt](https://developer.mozilla.org/en-US/docs/Web/API/Window/prompt)  
-[[Dom.Alert]]  
-[[Dom.Confirm]]
+[Dom.Alert](Dom.Alert)  
+[Dom.Confirm](Dom.Confirm)
