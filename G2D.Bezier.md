@@ -26,4 +26,4 @@ Circle (cx2, cy2), 5, 14
 G2D.Bezier sx, sy, cx1, cy1, cx2, cy2, ex, ey, 2
 ```
 ## See Also
-[[G2D.Curve]]
+[G2D.Curve](G2D.Curve)
