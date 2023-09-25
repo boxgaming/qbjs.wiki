@@ -1,4 +1,4 @@
-QBJS supports a large subset of the QBasic and [QB64](https://qb64.com) syntax as well as native support for the [GX](https://github.com/boxgaming/gx/wiki) API.  
+QBJS supports a large subset of the QBasic and [QB64](https://qb64.com) syntax as well as native support for the [GX](https://github.com/boxgaming/gx/wiki/Home) API.  
 The following standard keywords are currently implemented: [Supported Keywords](Supported-Keywords).
 
 ## QBasic Compatibility
