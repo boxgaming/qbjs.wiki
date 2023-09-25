@@ -15,5 +15,5 @@ FS.DownloadFile "/test/img/logo.png"
 ```
 
 ## See Also
-[[FS.UploadFile]]
-[[FS.ListDirectory]]
+[FS.UploadFile](FS.UploadFile)  
+[FS.ListDirectory](FS.ListDirectory)
