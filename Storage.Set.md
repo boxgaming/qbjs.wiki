@@ -13,8 +13,8 @@ Sets value in browser storage identified by the storage key.
 ## See Also
 [Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)  
 [Window.sessionStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage)  
-[[Storage.Get]]
-[[Storage.Clear]]
-[[Storage.Key]]
-[[Storage.Length]]
-[[Storage.Remove]]
+[Storage.Get](Storage.Get)
+[Storage.Clear](Storage.Clear)
+[Storage.Key](Storage.Key)
+[Storage.Length](Storage.Length)
+[Storage.Remove](Storage.Remove)
