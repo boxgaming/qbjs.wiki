@@ -1,6 +1,6 @@
 Returns the key from browser storage identified by the key's index.
 
-The total number of keys stored in browser storage can be retrieved with the [[StorageLength]] function.
+The total number of keys stored in browser storage can be retrieved with the [Storage.Length](Storage.Length) function.
 
 ## Syntax
 _key$_ = **Storage.Key** (_index%_ _[, storageType]_)  
@@ -14,8 +14,8 @@ _key$_ = **Storage.Key** (_index%_ _[, storageType]_)
 ## See Also
 [Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)  
 [Window.sessionStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage)  
-[[Storage.Set]]
-[[Storage.Clear]]
-[[Storage.Key]]
-[[Storage.Length]]
-[[Storage.Remove]]
+[Storage.Set](Storage.Set)
+[Storage.Clear](Storage.Clear)
+[Storage.Key](Storage.Key)
+[Storage.Length](Storage.Length)
+[Storage.Remove](Storage.Remove)
