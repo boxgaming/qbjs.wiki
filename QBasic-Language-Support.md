@@ -22,9 +22,8 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * Support for Import of external modules.  See [Import](https://github.com/boxgaming/qbjs/wiki/Import) / [Export](https://github.com/boxgaming/qbjs/wiki/Export).
 
 ### Known Issues
-
-_**NOTE**: This list enumerates outstanding, known issues with the current live release and will be updated as updates are made to the system.  This is focused on issues with currently implemented features.  Planned new functionality and features will be maintained on the [[Roadmap]] page.  Known issues for specific keywords are indicated on the [[Supported Keywords]] page._
-
+Outstanding issues and requested features are tracked here:  
+https://github.com/boxgaming/qbjs/issues
 
 ## Variable Declaration
 All variables must be declared with a DIM or REDIM statement. Errors may occur if a variable is referenced before it is declared.  
