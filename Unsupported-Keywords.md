@@ -1,4 +1,4 @@
-At present QBJS implements 58% of the total planned QBasic and QB64 keywords.
+The following list of keywords are not supported at present in QBJS.
 
 Keyword|Summary|Low Complexity|Won't Do|Issue&nbsp;#
 -------|-------|--------------|--------|-------
