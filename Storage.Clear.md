@@ -11,8 +11,8 @@ Clears all values from the browser storage.
 ## See Also
 [Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)  
 [Window.sessionStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage)  
-[[Storage.Get]]
-[[Storage.Set]]
-[[Storage.Key]]
-[[Storage.Length]]
-[[Storage.Remove]]
+[Storage.Get](Storage.Get)
+[Storage.Set](Storage.Set)
+[Storage.Key](Storage.Key)
+[Storage.Length](Storage.Length)
+[Storage.Remove](Storage.Remove)
