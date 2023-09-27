@@ -1,4 +1,8 @@
-The following table lists the QBasic and QB64 keywords that are currently supported by QBJS. If not listed here then the assumption can be made that the keyword is not supported.  This page will be updated as additional keyword support is added.
+The following table lists the QBasic and QB64 keywords that are currently supported by QBJS. This page will be updated as additional keyword support is added.
+* [QBasic 4.5 Keywords](#qbasic-45-keywords)
+* [QB64 Keywords](#qb64-keywords)
+* [QBJS Keywords](#qbjs-keywords)
+* [QBJS Standard Modules](#qbjs-standard-modules)
 
 ## QBasic 4.5 Keywords
 |Keyword|Support|Notes|
