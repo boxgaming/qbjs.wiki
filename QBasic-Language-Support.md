@@ -133,7 +133,7 @@ y: 45
 ## Associative Arrays
 In addition to support for standard QBasic arrays, QBJS also provides the ability to create associative arrays, also called hashtable, map, or dictionary.
 ```vb
-Dim stnames(0) As String
+Dim stnames() As String
 stnames("CA") = "California"
 stnames("NY") = "New York"
 stnames("KY") = "Kentucky" 
