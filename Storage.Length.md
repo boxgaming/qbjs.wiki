@@ -11,8 +11,8 @@ _length%_ = **Storage.Length** _[(storageType)]_
 ## See Also
 [Window.localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage)  
 [Window.sessionStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage)  
-[[Storage.Get]]
-[[Storage.Set]]
-[[Storage.Clear]]
-[[Storage.Key]]
-[[Storage.Remove]]
+[Storage.Get](Storage.Get)
+[Storage.Set](Storage.Set)
+[Storage.Clear](Storage.Clear)
+[Storage.Key](Storage.Key)
+[Storage.Remove](Storage.Remove)
