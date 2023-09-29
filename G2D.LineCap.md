@@ -23,4 +23,4 @@ Line (100, 100)-(500,300), 2
 ```
 
 ## See Also
-[[G2D.LineWidth]]
+[G2D.LineWidth](G2D.LineWidth)
