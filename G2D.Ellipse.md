@@ -21,5 +21,5 @@ For i = 0 to 500
 Next i
 ```
 ## See Also
-[[G2D.FillEllipse]]
-[[G2D.FillCircle]]
+[G2D.FillEllipse](G2D.FillEllipse)
+[G2D.FillCircle](G2D.FillCircle)
