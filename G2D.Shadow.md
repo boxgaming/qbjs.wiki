@@ -34,4 +34,4 @@ G2D.Shadow 14, 0, 0, 7
 Circle (200, 200), 100, 2
 ```
 ## See Also
-[[G2D.ShadowOff]]
+[G2D.ShadowOff](G2D.ShadowOff)
