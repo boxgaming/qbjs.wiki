@@ -20,4 +20,4 @@ For i = 1 To 500
 Next i
 ```
 ## See Also
-[[G2D.Triangle]]
+[G2D.Triangle](G2D.Triangle)
