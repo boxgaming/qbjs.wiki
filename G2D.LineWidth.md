@@ -18,4 +18,4 @@ Circle (200, 200), 100, 2
 ```
 
 ## See Also
-[[G2D.LineCap]]
+[G2D.LineCap](G2D.LineCap)
