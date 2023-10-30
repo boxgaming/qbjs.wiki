@@ -226,7 +226,6 @@ _MEMIMAGE (function)|returns a _MEM block referring to a designated image handle
 _MEMNEW (function)|allocates new memory with a designated SIZE and returns a _MEM block referring to it.||x
 _MEMPUT (statement)|places a designated value into a designated memory block OFFSET||x
 _MEMSOUND (function)|Returns a _MEM value referring to a sound's raw data in memory using a designated sound handle created by the _SNDOPEN or _SNDNEW function
-_SCREENMOVE (_SCREENMOVE parameter)|centers the program window on the desktop in any screen resolution.||
 _MK$ (function)|converts a numerical value to a designated ASCII STRING value.||
 _MOUSEHIDE (statement)|hides the mouse pointer from view|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _MOUSEMOVE (statement)|moves the mouse pointer to a designated position on the program SCREEN.|x|
