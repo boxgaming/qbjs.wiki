@@ -16,6 +16,7 @@ CDECL (DECLARE (non-BASIC statement))|Not implemented in QB64.||x
 CHAIN (statement)|sends a program to another specified program module or compiled program.||x
 CLEAR (statement)|sets all variable and array values to zero number values or empty STRINGs.||
 COMMON (statement)|sets a variable name as shared by CHAINed program modules.||x
+CSNG (function)|Converts a numerical value to the closest SINGLE-precision number|x||
 CVD (function)|returns the DOUBLE numerical value of an 8 byte MKD$ STRING.|x||[#72](https://github.com/boxgaming/qbjs/issues/72)
 CVDMBF (function)|returns the DOUBLE numerical value of a MKDMBF$ STRING.|x||[#73](https://github.com/boxgaming/qbjs/issues/73)
 CVS (function)|returns the SINGLE numerical value of a 4 byte MKS$ STRING.|x||[#72](https://github.com/boxgaming/qbjs/issues/72)
