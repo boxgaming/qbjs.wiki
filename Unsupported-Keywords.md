@@ -174,6 +174,8 @@ _CONSOLETITLE (statement)|creates the title of the console window using a litera
 _CONTROLCHR (statement)|OFF allows the control characters to be used as text characters. ON (default) can use them as commands.||
 _CONTROLCHR (function)|returns the current state of _CONTROLCHR as 1 when OFF and 0 when ON.||
 _COPYPALETTE (statement)|copies the color palette intensities from one 4 or 8 BPP image to another image.||
+_COT (function)|Cotangent|x|
+_CSC (function)|Cosecant|x|
 _CV (function)|converts any _MK$ STRING value to the designated numerical type value.|x|
 $DEBUG (metacommand)|enables debugging features, allowing you to step through your code line by line||x
 _DEFINE (statement)|defines a range of variable names according to their first character as a data type.||
