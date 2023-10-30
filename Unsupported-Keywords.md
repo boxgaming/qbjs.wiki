@@ -193,6 +193,7 @@ _DONTWAIT (SHELL action)|specifies that the program should not wait until the sh
 _DROPPEDFILE (function)|returns the list of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.|||[#75](https://github.com/boxgaming/qbjs/issues/75)
 _ECHO (statement)|allows outputting text to a $CONSOLE window without having to alternate between _DEST pages.|||[#78](https://github.com/boxgaming/qbjs/issues/78)
 $ERROR (precompiler metacommand)|used to trigger compiler errors.||
+_ENVIRONCOUNT (function)|returns the number of items (key/value pairs) currently stored in the system environment variables table.|x|
 _ERRORLINE (function)|returns the source code line number that caused the most recent runtime error.||
 _ERRORMESSAGE$ (function)|returns a human-readable message describing the most recent runtime error.||
 $EXEICON (Pre-Compiler Metacommand)|used with a .ICO icon file name to embed the image into the QB64 executable.||
