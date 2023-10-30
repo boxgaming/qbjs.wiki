@@ -167,7 +167,6 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_MouseY](https://github.com/QB64Official/qb64/wiki/_MOUSEY)|Full||
 |[_NewImage](https://github.com/QB64Official/qb64/wiki/_NEWIMAGE)|Full||
 |[_OS$](https://github.com/QB64Official/qb64/wiki/_OS$)|Full|Returns WEB as the OS and the name of the browser instead of the compiler bit format (e.g. [WEB][CHROME])|
-|[_PaletteColor](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
 |[_Pi](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
 |[_PrintMode](https://github.com/QB64Official/qb64/wiki/_PRINTMODE)|Partial|Optional imageHandle parameter is not supported|
 |[_PrintString](https://github.com/QB64Official/qb64/wiki/_PRINTSTRING)|Partial|Optional imageHandle parameter is not supported|
