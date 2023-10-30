@@ -180,6 +180,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_ResizeWidth](https://github.com/QB64Official/qb64/wiki/_RESIZEWIDTH)|Full||
 |[_R2G](https://github.com/QB64Official/qb64/wiki/_R2G)|Full||
 |[_ReadBit](https://github.com/QB64Official/qb64/wiki/_READBIT)|Full||
+|[_ResetBit](https://github.com/QB64Official/qb64/wiki/_RESETBIT)|Full||
 |[_RGB](https://github.com/QB64Official/qb64/wiki/_RGB)|Partial|The optional imageHandle parameter is not supported|
 |[_RGBA](https://github.com/QB64Official/qb64/wiki/_RGBA)|Partial|The optional imageHandle parameter is not supported|
 |[_RGB32](https://github.com/QB64Official/qb64/wiki/_RGB32)|Full||
