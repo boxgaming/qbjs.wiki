@@ -142,6 +142,9 @@ _ACCEPTFILEDROP (statement)|turns a program window into a valid drop destination
 _ALLOWFULLSCREEN (statement)|allows setting the behavior of the ALT+ENTER combo.||
 _ASSERT (statement)|Performs debug tests.||
 $ASSERTS (metacommand)|Enables the _ASSERT macro||
+_ARCCOT (function)|Inverse cotangent function|x|
+_ARCCSC (function)|Inverse cosecant function|x|
+_ARCSEC (function)|Inverse secant function|x|
 _AXIS (function)|returns a SINGLE value between -1 and 1 indicating the maximum distance from the device axis center, 0.||
 _BLEND (statement)|statement turns on 32 bit alpha blending for the current image or screen mode and is default.||
 _BLEND (function)|returns -1 if enabled or 0 if disabled by _DONTBLEND statement.||
