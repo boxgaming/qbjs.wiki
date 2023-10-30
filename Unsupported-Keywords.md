@@ -231,8 +231,8 @@ _MOUSEHIDE (statement)|hides the mouse pointer from view|x||[#78](https://github
 _MOUSEMOVE (statement)|moves the mouse pointer to a designated position on the program SCREEN.|x|
 _MOUSEMOVEMENTX (function)|returns the relative horizontal position of the mouse cursor compared to the previous position.||
 _MOUSEMOVEMENTY (function)|returns the relative vertical position of the mouse cursor compared to the previous position.||
-_MOUSEPIPECLOSE (function)|_undocumented QB64 keyword_||
-_MOUSEPIPEOPEN (function)|creates a pipe handle value for a mouse when using a virtual keyboard.||
+_MOUSEPIPECLOSE (function)|_undocumented QB64 keyword_||x
+_MOUSEPIPEOPEN (function)|creates a pipe handle value for a mouse when using a virtual keyboard.||x
 _MOUSESHOW (statement)|displays the mouse cursor after it has been hidden or can change the cursor shape.|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
 $NOPREFIX (metacommand)|allows QB64-specific keywords to be used without the underscore prefix.||
 _NUMLOCK (function)|returns -1 when Num Lock is on|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
