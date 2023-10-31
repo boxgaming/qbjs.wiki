@@ -242,7 +242,6 @@ _OPENCONNECTION (TCP/IP function)|open's a connection from a client that the hos
 _OPENHOST (TCP/IP function)|opens a Host and returns a Host status handle.||x
 OPTION _EXPLICIT (Pre-compiler directive)|instructs the compiler to require variable declaration with DIM or an equivalent statement.||
 OPTION _EXPLICITARRAY (Pre-compiler directive)|instructs the compiler to require array declaration with DIM or an equivalent statement.||
-_PALETTECOLOR (statement)|sets the color value of a palette entry of an image using 256 colors or less palette modes.||
 _PALETTECOLOR (function)|return the 32 bit attribute color setting of an image or screen page handle's palette.||
 _PIXELSIZE (function)|returns the pixel palette mode of a designated image handle.||
 _PRINTIMAGE (statement)|sends an image to the printer that is stretched to the current printer paper size.||
