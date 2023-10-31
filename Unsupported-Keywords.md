@@ -264,7 +264,6 @@ _SCREENY (function)|returns the program window's upper left corner vertical posi
 _SCROLLLOCK (function)|returns -1 when Scroll Lock is on|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
 _SCROLLLOCK (statement)|sets Scroll Lock key state|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
 _SEC (function)|Secant||
-_SECH (function)|Hyperbolic secant||
 _SETALPHA (statement)|sets the alpha channel transparency level of some or all of the pixels of an image.||
 _SHELLHIDE (function)|returns the code sent by a program exit using END or SYSTEM followed by an INTEGER value.||
 _SNDBAL (statement)|attempts to set the balance or 3D position of a sound file.||
