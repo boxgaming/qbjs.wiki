@@ -64,7 +64,7 @@ KEY n (statement)|used with ON KEY(n) events to assign a "softkey" string to a k
 KEY(n) (statement)|used with ON KEY(n) events to assign, enable, disable or suspend event trapping.||
 KEY LIST (statement)|lists the 12 Function key soft key string assignments going down left side of screen.||
 KEY LIST|displays the current ON KEY(n) function key (F1 to F10) "soft key" settings.||
-LOC (function)|returns the present file byte position or number of bytes in the OPEN COM buffer.||x
+LOC (function)|returns the present file byte position or number of bytes in the OPEN COM buffer.||
 LOCK (statement)|restricts access to portions or all of a file by other programs or processes.||
 LPOS (function)|returns the printer head position.||x
 LPRINT (statement)|sends STRING data to the default LPT or USB printer.||
