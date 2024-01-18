@@ -152,7 +152,7 @@ _BLINK (function)|returns -1 if enabled or 0 if disabled by _BLINK statement.||
 _BUTTON (function)|returns -1 when a controller device button is pressed and 0 when button is released.||
 _BUTTONCHANGE (function)|returns -1 when a device button has been pressed and 1 when released. Zero indicates no change.||
 _CAPSLOCK (function)|returns -1 when Caps Lock is on|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
-_CAPSLOCK (statement)|sets Caps Lock key state|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
+_CAPSLOCK (statement)|sets Caps Lock key state|||
 $CHECKING (QB64 C++ Metacommand)|turns event error checking OFF or ON.||
 _CINP (function)|Returns a key code from $CONSOLE input||x
 _CLEARCOLOR (function)|returns the current transparent color of an image.||
@@ -235,7 +235,7 @@ _MOUSEPIPEOPEN (function)|creates a pipe handle value for a mouse when using a v
 _MOUSESHOW (statement)|displays the mouse cursor after it has been hidden or can change the cursor shape.|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
 $NOPREFIX (metacommand)|allows QB64-specific keywords to be used without the underscore prefix.||
 _NUMLOCK (function)|returns -1 when Num Lock is on|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
-_NUMLOCK (statement)|sets Num Lock key state|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
+_NUMLOCK (statement)|sets Num Lock key state|||
 _OFFSET (function)|returns the memory offset of a variable when used with DECLARE LIBRARY or _MEM only.||x
 _OPENCLIENT (TCP/IP function)|connects to a Host on the Internet as a Client and returns the Client status handle.||
 _OPENCONNECTION (TCP/IP function)|open's a connection from a client that the host has detected and returns a status handle.||
@@ -262,7 +262,7 @@ _SCREENSHOW (statement)|displays the program window after it has been hidden by 
 _SCREENX (function)|returns the program window's upper left corner horizontal position on the desktop.|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _SCREENY (function)|returns the program window's upper left corner vertical position on the desktop.|x||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _SCROLLLOCK (function)|returns -1 when Scroll Lock is on|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
-_SCROLLLOCK (statement)|sets Scroll Lock key state|x||[#77](https://github.com/boxgaming/qbjs/issues/77)
+_SCROLLLOCK (statement)|sets Scroll Lock key state|||
 _SEC (function)|Secant||
 _SETALPHA (statement)|sets the alpha channel transparency level of some or all of the pixels of an image.||
 _SHELLHIDE (function)|returns the code sent by a program exit using END or SYSTEM followed by an INTEGER value.||
