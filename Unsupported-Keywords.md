@@ -81,9 +81,6 @@ _ACCEPTFILEDROP (statement)|turns a program window into a valid drop destination
 _ALLOWFULLSCREEN (statement)|allows setting the behavior of the ALT+ENTER combo.||
 _ASSERT (statement)|Performs debug tests.||
 $ASSERTS (metacommand)|Enables the _ASSERT macro||
-_ARCCOT (function)|Inverse cotangent function|x|[#92](https://github.com/boxgaming/qbjs/issues/92)
-_ARCCSC (function)|Inverse cosecant function|x|[#92](https://github.com/boxgaming/qbjs/issues/92)
-_ARCSEC (function)|Inverse secant function|x|[#92](https://github.com/boxgaming/qbjs/issues/92)
 _AXIS (function)|returns a SINGLE value between -1 and 1 indicating the maximum distance from the device axis center, 0.||
 _BLEND (statement)|statement turns on 32 bit alpha blending for the current image or screen mode and is default.||
 _BLEND (function)|returns -1 if enabled or 0 if disabled by _DONTBLEND statement.||
@@ -107,8 +104,6 @@ _CONNECTIONADDRESS$ (TCP/IP function)|returns a connected user's STRING IP addre
 _CONTROLCHR (statement)|OFF allows the control characters to be used as text characters. ON (default) can use them as commands.||
 _CONTROLCHR (function)|returns the current state of _CONTROLCHR as 1 when OFF and 0 when ON.||
 _COPYPALETTE (statement)|copies the color palette intensities from one 4 or 8 BPP image to another image.||
-_COT (function)|Cotangent|x|[#92](https://github.com/boxgaming/qbjs/issues/92)
-_CSC (function)|Cosecant|x|[#92](https://github.com/boxgaming/qbjs/issues/92)
 _CV (function)|converts any _MK$ STRING value to the designated numerical type value.|x|
 _DEFINE (statement)|defines a range of variable names according to their first character as a data type.||
 _DEFLATE$ (function)|compresses a string|x|[#74](https://github.com/boxgaming/qbjs/issues/74)
@@ -167,7 +162,6 @@ _SCREENX (function)|returns the program window's upper left corner horizontal po
 _SCREENY (function)|returns the program window's upper left corner vertical position on the desktop.|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
 _SCROLLLOCK (function)|returns -1 when Scroll Lock is on|x|[#77](https://github.com/boxgaming/qbjs/issues/77)
 _SCROLLLOCK (statement)|sets Scroll Lock key state|||
-_SEC (function)|Secant||
 _SETALPHA (statement)|sets the alpha channel transparency level of some or all of the pixels of an image.||
 _SHELLHIDE (function)|returns the code sent by a program exit using END or SYSTEM followed by an INTEGER value.||
 _SNDBAL (statement)|attempts to set the balance or 3D position of a sound file.||
