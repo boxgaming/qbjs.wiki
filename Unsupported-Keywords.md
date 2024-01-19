@@ -99,7 +99,6 @@ _CLIPBOARD$ (function)|returns the operating system's clipboard contents as a ST
 _CLIPBOARD$ (statement)|sets and overwrites the STRING value in the operating system's clipboard.||[#76](https://github.com/boxgaming/qbjs/issues/76)
 _CLIPBOARDIMAGE (function)|pastes an image from the clipboard into a new QB64 image in memory.||[#76](https://github.com/boxgaming/qbjs/issues/76)
 _CLIPBOARDIMAGE (statement)|copies a valid QB64 image to the clipboard.||[#76](https://github.com/boxgaming/qbjs/issues/76)
-_COMMANDCOUNT (function)|returns the number of arguments passed to the compiled program from the command line.||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _CONNECTED (function)|returns the status of a TCP/IP connection handle.||
 _CONNECTIONADDRESS$ (TCP/IP function)|returns a connected user's STRING IP address value using the handle.||
 _CONTROLCHR (statement)|OFF allows the control characters to be used as text characters. ON (default) can use them as commands.||
