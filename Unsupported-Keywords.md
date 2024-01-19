@@ -1,4 +1,4 @@
-##Planned
+## Planned
 The following list of keywords are not supported at present in QBJS but are still being evaluated or are planned for inclusion in future releases.
 
 Keyword|Summary|Low Complexity|Issue&nbsp;#
@@ -190,7 +190,7 @@ _TOTALDROPPEDFILES (function)|returns the number of items (files or folders) dro
 _WHEEL (function)|returns -1 when a control device wheel is scrolled up and 1 when scrolled down. Zero indicates no activity.||
 
 ## Not Planned  
-The following list of keywords are not planned to be supported in QBJS.
+The following list of keywords are _**not**_ planned to be supported in QBJS.
 Keyword|Summary|Supported in QB64
 -------|-------|-----------------
 ALIAS (QB64 DECLARE LIBRARY statement)|denotes the actual name of an imported FUNCTION or SUB procedure.|x
