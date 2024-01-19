@@ -113,8 +113,6 @@ _DEVICES (function)|returns the number of input devices found on a computer syst
 _DISPLAYORDER (statement)|designates the order to render software, hardware and custom-opengl-code.||
 _DONTBLEND (statement)|statement turns off default _BLEND 32 bit _ALPHA blending for the current image or screen.||
 _DROPPEDFILE (function)|returns the list of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.||[#75](https://github.com/boxgaming/qbjs/issues/75)
-_ECHO (statement)|allows outputting text to a $CONSOLE window without having to alternate between _DEST pages.||[#78](https://github.com/boxgaming/qbjs/issues/78)
-_ENVIRONCOUNT (function)|returns the number of items (key/value pairs) currently stored in the system environment variables table.|x|
 _ERRORLINE (function)|returns the source code line number that caused the most recent runtime error.||
 _ERRORMESSAGE$ (function)|returns a human-readable message describing the most recent runtime error.||
 _EXIT (function)|prevents a user exit and indicates if a user has clicked the close X window button or CTRL + BREAK.||
@@ -132,11 +130,9 @@ _MAPUNICODE (statement)|maps a Unicode value to an ASCII code number.||
 _MAPUNICODE (function)|returns the Unicode (UTF32) code point value of a mapped ASCII character code.||
 _MEMSOUND (function)|Returns a _MEM value referring to a sound's raw data in memory using a designated sound handle created by the _SNDOPEN or _SNDNEW function
 _MK$ (function)|converts a numerical value to a designated ASCII STRING value.||
-_MOUSEHIDE (statement)|hides the mouse pointer from view|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
 _MOUSEMOVE (statement)|moves the mouse pointer to a designated position on the program SCREEN.|x|
 _MOUSEMOVEMENTX (function)|returns the relative horizontal position of the mouse cursor compared to the previous position.||
 _MOUSEMOVEMENTY (function)|returns the relative vertical position of the mouse cursor compared to the previous position.||
-_MOUSESHOW (statement)|displays the mouse cursor after it has been hidden or can change the cursor shape.|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
 _NUMLOCK (function)|returns -1 when Num Lock is on|x|[#77](https://github.com/boxgaming/qbjs/issues/77)
 _NUMLOCK (statement)|sets Num Lock key state||
 _OPENCLIENT (TCP/IP function)|connects to a Host on the Internet as a Client and returns the Client status handle.||
