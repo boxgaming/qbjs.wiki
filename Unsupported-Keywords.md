@@ -1,3 +1,4 @@
+##Planned
 The following list of keywords are not supported at present in QBJS but are still being evaluated or are planned for inclusion in future releases.
 
 Keyword|Summary|Low Complexity|Issue&nbsp;#
@@ -190,105 +191,104 @@ _WHEEL (function)|returns -1 when a control device wheel is scrolled up and 1 wh
 
 ## Not Planned  
 The following list of keywords are not planned to be supported in QBJS.
-Keyword|Summary|Low Complexity|Won't Do|Issue&nbsp;#
--------|-------|--------------|--------|-------
-CALL ABSOLUTE (statement)|is used to access computer interrupt registers.||x
-ALIAS (QB64 DECLARE LIBRARY statement)|denotes the actual name of an imported FUNCTION or SUB procedure.||x
-AND (logical operator)|is used to compare two numerical values bitwise.||x
-ANY|Not implemented in QB64.||x
-BYVAL (statement)|assigns a numerical variable value by its value, not the name.||x
-CALL ABSOLUTE (statement)|is used to access computer interrupt registers.||x
-CALLS (non-BASIC call statement)|Not implemented in QB64.||x
-CDECL (DECLARE (non-BASIC statement))|Not implemented in QB64.||x
-CHAIN (statement)|sends a program to another specified program module or compiled program.||x
-COMMON (statement)|sets a variable name as shared by CHAINed program modules.||x
-DATE$ (statement)|sets the date of the Operating System using a mm-dd-yyyy STRING format. (Not implemented in QB64)||x
-DECLARE (non-BASIC statement)|declares non-basic SUB or FUNCTION procedures. Not implemented in QB64.||x
-DECLARE LIBRARY|declares a C++, SDL or Operating System SUB or FUNCTION to be used.||x
-DECLARE DYNAMIC LIBRARY|declares DYNAMIC, CUSTOMTYPE or STATIC library(DLL) SUB or FUNCTION.||x
-DEF FN|Not implemented in QB64.||x
-DEF SEG (statement)|defines a segment in memory to be accessed by a memory procedure.||x
-END DEF|Not implemented in QB64.||x
-ERDEV (function)|returns an error code from the last device to create an error. (Not implemented in QB64)||x
-ERDEV$ (function)|returns the 8 character name of the last device to declare an error as a STRING. (Not implemented in QB64)||x
-EXIT DEF|Not implemented in QB64.||x
-FRE (function)|returns the number of bytes of Memory available to running programs. (Not implemented in QB64)||x
-GOSUB (statement)|sends the program to a designated line label procedure in the main program.||x
-GOTO (statement)|sends the program to a designated line number or line label in a procedure.||x
-INP (function)|returns a numerical value from a specified port register address. See Keyboard scancodes||x
-INTERRUPT (statement)|is used to access computer interrupt registers.||x
-INTERRUPTX (statement)|is used to access computer interrupt registers.||x
-IOCTL (statement)|Not implemented in QB64.||x
-IOCTL$ (function)|Not implemented in QB64.||x
-LPOS (function)|returns the printer head position.||x
-ON COM(n) (statement)|sets up a COM port event procedure call.||x
-ON PEN (statement)|sets up a pen event procedure call. (Not implemented in QB64)||x
-ON PLAY(n) (statement)|sets up a PLAY event procedure call. (Not implemented in QB64)||x
-ON STRIG(n) (statement)|sets up a joystick button event procedure call.||x
-ON...GOSUB (statement)|sets up a numerical event procedure call.||x
-ON...GOTO (statement)|sets up a numerical event procedure call.||x
-ON UEVENT (statement)|Not implemented in QB64.||x
-OPEN COM (statement)|opens a serial communication port for access at a certain speed and mode.||x
-OR (logic operator)|is used to compare two numerical values bitwise.||x
-OUT (statement)|writes numerical data to a specified register port.||x
-PEEK (function)|returns a numerical value from a specified segment address in memory.||x
-PEN (function)|returns requested information about the lightpen device used. (Not implemented in QB64)||x
-PEN (statement)|enables/disables or suspends event trapping of a lightpen device. (Not implemented in QB64)||x
-POKE (statement)|writes a numerical value to a specified segment address in memory.||x
-RESET (statement)|closes all files and writes the directory information to a diskette before it is removed from a disk drive.||x
-RESUME (statement)|an ERROR Codes handling procedure exit that can send the program to a line number or the NEXT code line.||x
-RETURN (statement)|returns the program to the code immediately following a GOSUB call.||x
-RUN (statement)|clears and restarts the program currently in memory or executes another specified program.||x
-SETMEM (function)|sets the memory to use. (Not implemented in QB64)||x
-SHELL (statement)|sends STRING commands to the command line. SHELL calls will not affect the current path.||x
-SHELL (function)|executes an external command or calls another program. Returns codes sent by END or SYSTEM.||x
-SIGNAL (OS 2 event)|Not implemented in QB64.||x
-STOP (statement)|stops a program when troubleshooting or stops an ON event.||x
-TIME$ (statement)|Not implemented in QB64.||x
-TRON|Not implemented in QB64.||x
-TROFF|Not implemented in QB64.||x
-UEVENT (statement)|Not implemented in QB64.||x
-VARPTR (function)|returns the segment pointer address in memory.||x
-VARSEG (function)|returns the segment address of a value in memory.||x
-WAIT (statement)|waits until a vertical retrace is started or a SCREEN draw ends.||x
-WIDTH LPRINT|Not implemented in QB64.||x
-$COLOR (metacommand)|includes named color constants in a program||x
-$CONSOLE (QB64 Metacommand)|creates a console window that can be used throughout a program.||x
-$DEBUG (metacommand)|enables debugging features, allowing you to step through your code line by line||x
-$SCREENHIDE ([QB64 [Metacommand]])|hides the program window from view.||x
-$SCREENSHOW (QB64 Metacommand)|displays that program window after it was hidden by $SCREENHIDE.||x
-$VERSIONINFO (Metacommand)|adds metadata to Windows only binaries for identification purposes across the OS.||x
-$VIRTUALKEYBOARD (Metacommand - Deprecated)|turns the virtual keyboard ON or OFF for use in touch-enabled devices||x
-_CINP (function)|Returns a key code from $CONSOLE input||x
-_CONSOLE (statement)|used to turn a console window OFF or ON or to designate _DEST _CONSOLE for output.||x
-_CONSOLEINPUT (function)|fetches input data from a $CONSOLE window to be read later (both mouse and keyboard)||x
-_CONSOLETITLE (statement)|creates the title of the console window using a literal or variable STRING.||x
-_DONTWAIT (SHELL action)|specifies that the program should not wait until the shelled command/program is finished.||x
-_HIDE (SHELL action)|hides the command line display during a shell.||x
-_MEM (function)|returns _MEM block referring to the largest continuous memory region beginning at a designated variable's offset.||x
-_MEM (variable type)|contains read only dot elements for the OFFSET, SIZE, TYPE and ELEMENTSIZE of a block of memory.||x
-_MEMCOPY (statement)|copies a value from a designated OFFSET and SIZE TO a block of memory at a designated OFFSET.||x
-_MEMELEMENT (function)|returns a _MEM block referring to a variable's memory (but not past it).||x
-_MEMEXISTS (function)|verifies that a memory block exists for a memory variable name or returns zero.||x
-_MEMFILL (statement)|fills a designated memory block OFFSET with a certain SIZE and TYPE of value.||x
-_MEMFREE (statement)|frees a designated memory block in a program. Only free memory blocks once.||x
-_MEMGET (statement)|reads a value from a designated memory block at a designated OFFSET||x
-_MEMGET (function)|returns a value from a designated memory block and OFFSET using a designated variable TYPE.||x
-_MEMIMAGE (function)|returns a _MEM block referring to a designated image handle's memory||x
-_MEMNEW (function)|allocates new memory with a designated SIZE and returns a _MEM block referring to it.||x
-_MEMPUT (statement)|places a designated value into a designated memory block OFFSET||x
-_MOUSEPIPECLOSE (function)|_undocumented QB64 keyword_||x
-_MOUSEPIPEOPEN (function)|creates a pipe handle value for a mouse when using a virtual keyboard.||x
-_OFFSET (function)|returns the memory offset of a variable when used with DECLARE LIBRARY or _MEM only.||x
-_OPENHOST (TCP/IP function)|opens a Host and returns a Host status handle.||x
-_SCALEDHEIGHT (function)|_undocumented QB64 keyword_||x
-_SCALEDWIDTH (function)|_undocumented QB64 keyword_||x
-_SCREENCLICK (statement)|simulates clicking on a point on the desktop screen with the left mouse button.||x
-_SCREENHIDE (statement)|hides the program window from view.||x
-_SCREENICON (function)|returns -1 or 0 to indicate if the window has been minimized to an icon on the taskbar.||x
-_SCREENICON (statement)|minimizes the program window to an icon on the taskbar.||x
-_SCREENIMAGE (function)|creates an image of the current desktop and returns an image handle.||x
-_SCREENPRINT (statement)|simulates typing text into a Windows program using the keyboard.||x
-_SCREENSHOW (statement)|displays the program window after it has been hidden by _SCREENHIDE.||x
-_WINDOWHANDLE (function)|returns the window handle assigned to the current program by the OS. Windows-only.||x
-_WINDOWHASFOCUS (function)|returns true (-1) if the current program's window has focus. Windows-only.||x
+Keyword|Summary|Supported in QB64
+-------|-------|-----------------
+ALIAS (QB64 DECLARE LIBRARY statement)|denotes the actual name of an imported FUNCTION or SUB procedure.|x
+AND (logical operator)|is used to compare two numerical values bitwise.|x
+ANY|Not implemented in QB64.|
+BYVAL (statement)|assigns a numerical variable value by its value, not the name.|x
+CALL ABSOLUTE (statement)|is used to access computer interrupt registers.|x
+CALLS (non-BASIC call statement)|Not implemented in QB64.|
+CDECL (DECLARE (non-BASIC statement))|Not implemented in QB64.|
+CHAIN (statement)|sends a program to another specified program module or compiled program.|x
+COMMON (statement)|sets a variable name as shared by CHAINed program modules.|x
+DATE$ (statement)|sets the date of the Operating System using a mm-dd-yyyy STRING format. (Not implemented in QB64)|x
+DECLARE (non-BASIC statement)|declares non-basic SUB or FUNCTION procedures. Not implemented in QB64.|
+DECLARE LIBRARY|declares a C++, SDL or Operating System SUB or FUNCTION to be used.|x
+DECLARE DYNAMIC LIBRARY|declares DYNAMIC, CUSTOMTYPE or STATIC library(DLL) SUB or FUNCTION.|x
+DEF FN|Not implemented in QB64.|
+DEF SEG (statement)|defines a segment in memory to be accessed by a memory procedure.|x
+END DEF|Not implemented in QB64.|
+ERDEV (function)|returns an error code from the last device to create an error. (Not implemented in QB64)|
+ERDEV$ (function)|returns the 8 character name of the last device to declare an error as a STRING. (Not implemented in QB64)|
+EXIT DEF|Not implemented in QB64.|
+FRE (function)|returns the number of bytes of Memory available to running programs. (Not implemented in QB64)|
+GOSUB (statement)|sends the program to a designated line label procedure in the main program.|x
+GOTO (statement)|sends the program to a designated line number or line label in a procedure.|x
+INP (function)|returns a numerical value from a specified port register address. See Keyboard scancodes|x
+INTERRUPT (statement)|is used to access computer interrupt registers.|x
+INTERRUPTX (statement)|is used to access computer interrupt registers.|x
+IOCTL (statement)|Not implemented in QB64.|
+IOCTL$ (function)|Not implemented in QB64.|
+LPOS (function)|returns the printer head position.|x
+ON COM(n) (statement)|sets up a COM port event procedure call.|
+ON PEN (statement)|sets up a pen event procedure call. (Not implemented in QB64)|
+ON PLAY(n) (statement)|sets up a PLAY event procedure call. (Not implemented in QB64)|
+ON STRIG(n) (statement)|sets up a joystick button event procedure call.|x
+ON...GOSUB (statement)|sets up a numerical event procedure call.|x
+ON...GOTO (statement)|sets up a numerical event procedure call.|x
+ON UEVENT (statement)|Not implemented in QB64.|
+OPEN COM (statement)|opens a serial communication port for access at a certain speed and mode.|x
+OR (logic operator)|is used to compare two numerical values bitwise.|x
+OUT (statement)|writes numerical data to a specified register port.|x
+PEEK (function)|returns a numerical value from a specified segment address in memory.|x
+PEN (function)|returns requested information about the lightpen device used. (Not implemented in QB64)|
+PEN (statement)|enables/disables or suspends event trapping of a lightpen device. (Not implemented in QB64)|
+POKE (statement)|writes a numerical value to a specified segment address in memory.|x
+RESET (statement)|closes all files and writes the directory information to a diskette before it is removed from a disk drive.|x
+RESUME (statement)|an ERROR Codes handling procedure exit that can send the program to a line number or the NEXT code line.|x
+RETURN (statement)|returns the program to the code immediately following a GOSUB call.|x
+RUN (statement)|clears and restarts the program currently in memory or executes another specified program.|x
+SETMEM (function)|sets the memory to use. (Not implemented in QB64)|
+SHELL (statement)|sends STRING commands to the command line. SHELL calls will not affect the current path.|x
+SHELL (function)|executes an external command or calls another program. Returns codes sent by END or SYSTEM.|x
+SIGNAL (OS 2 event)|Not implemented in QB64.|
+STOP (statement)|stops a program when troubleshooting or stops an ON event.|x
+TIME$ (statement)|Not implemented in QB64.|
+TRON|Not implemented in QB64.|
+TROFF|Not implemented in QB64.|
+UEVENT (statement)|Not implemented in QB64.|
+VARPTR (function)|returns the segment pointer address in memory.|x
+VARSEG (function)|returns the segment address of a value in memory.|x
+WAIT (statement)|waits until a vertical retrace is started or a SCREEN draw ends.|x
+WIDTH LPRINT|Not implemented in QB64.|
+$COLOR (metacommand)|includes named color constants in a program|x
+$CONSOLE (QB64 Metacommand)|creates a console window that can be used throughout a program.|x
+$DEBUG (metacommand)|enables debugging features, allowing you to step through your code line by line|x
+$SCREENHIDE ([QB64 [Metacommand]])|hides the program window from view.|x
+$SCREENSHOW (QB64 Metacommand)|displays that program window after it was hidden by $SCREENHIDE.|x
+$VERSIONINFO (Metacommand)|adds metadata to Windows only binaries for identification purposes across the OS.|x
+$VIRTUALKEYBOARD (Metacommand - Deprecated)|turns the virtual keyboard ON or OFF for use in touch-enabled devices|x
+_CINP (function)|Returns a key code from $CONSOLE input|x
+_CONSOLE (statement)|used to turn a console window OFF or ON or to designate _DEST _CONSOLE for output.|x
+_CONSOLEINPUT (function)|fetches input data from a $CONSOLE window to be read later (both mouse and keyboard)|x
+_CONSOLETITLE (statement)|creates the title of the console window using a literal or variable STRING.|x
+_DONTWAIT (SHELL action)|specifies that the program should not wait until the shelled command/program is finished.|x
+_HIDE (SHELL action)|hides the command line display during a shell.|x
+_MEM (function)|returns _MEM block referring to the largest continuous memory region beginning at a designated variable's offset.|x
+_MEM (variable type)|contains read only dot elements for the OFFSET, SIZE, TYPE and ELEMENTSIZE of a block of memory.|x
+_MEMCOPY (statement)|copies a value from a designated OFFSET and SIZE TO a block of memory at a designated OFFSET.|x
+_MEMELEMENT (function)|returns a _MEM block referring to a variable's memory (but not past it).|x
+_MEMEXISTS (function)|verifies that a memory block exists for a memory variable name or returns zero.|x
+_MEMFILL (statement)|fills a designated memory block OFFSET with a certain SIZE and TYPE of value.|x
+_MEMFREE (statement)|frees a designated memory block in a program. Only free memory blocks once.|x
+_MEMGET (statement)|reads a value from a designated memory block at a designated OFFSET|x
+_MEMGET (function)|returns a value from a designated memory block and OFFSET using a designated variable TYPE.|x
+_MEMIMAGE (function)|returns a _MEM block referring to a designated image handle's memory|x
+_MEMNEW (function)|allocates new memory with a designated SIZE and returns a _MEM block referring to it.|x
+_MEMPUT (statement)|places a designated value into a designated memory block OFFSET|x
+_MOUSEPIPECLOSE (function)|_undocumented QB64 keyword_|x
+_MOUSEPIPEOPEN (function)|creates a pipe handle value for a mouse when using a virtual keyboard.|x
+_OFFSET (function)|returns the memory offset of a variable when used with DECLARE LIBRARY or _MEM only.|x
+_OPENHOST (TCP/IP function)|opens a Host and returns a Host status handle.|x
+_SCALEDHEIGHT (function)|_undocumented QB64 keyword_|x
+_SCALEDWIDTH (function)|_undocumented QB64 keyword_|x
+_SCREENCLICK (statement)|simulates clicking on a point on the desktop screen with the left mouse button.|x
+_SCREENHIDE (statement)|hides the program window from view.|x
+_SCREENICON (function)|returns -1 or 0 to indicate if the window has been minimized to an icon on the taskbar.|x
+_SCREENICON (statement)|minimizes the program window to an icon on the taskbar.|x
+_SCREENIMAGE (function)|creates an image of the current desktop and returns an image handle.|x
+_SCREENPRINT (statement)|simulates typing text into a Windows program using the keyboard.|x
+_SCREENSHOW (statement)|displays the program window after it has been hidden by _SCREENHIDE.|x
+_WINDOWHANDLE (function)|returns the window handle assigned to the current program by the OS. Windows-only.|x
+_WINDOWHASFOCUS (function)|returns true (-1) if the current program's window has focus. Windows-only.|x
