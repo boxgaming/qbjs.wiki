@@ -154,6 +154,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Dir$](https://github.com/QB64Official/qb64/wiki/_DIR$)|Limited|Always returns "./".  Included for compatibility.
 |[_DirExists](https://github.com/QB64Official/qb64/wiki/_DIREXISTS)|Full||
 |[_Display](https://github.com/QB64Official/qb64/wiki/_DISPLAY)|Limited|Sub version of this method has no effect.  Function always returns 0. <br/>QBJS display refresh is handled automatically.  This method is included for compatibility.|
+|[_Echo]()|Partial|Messages passed to this method will be displayed in the browser's debug console. This is equivalent to calling ```console.log("message text");``` in Javascript
 |[_FileExists](https://github.com/QB64Official/qb64/wiki/_FILEEXISTS)|Full||
 |[_Font](https://github.com/QB64Official/qb64/wiki/_FONT)|Partial|Optional imageHandle parameter is not supported|
 |[_FontHeight](https://github.com/QB64Official/qb64/wiki/_FONTHEIGHT)|Full||
