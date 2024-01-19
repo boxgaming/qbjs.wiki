@@ -1,4 +1,4 @@
-The following list of keywords are not supported at present in QBJS but are planned for inclusion in future releases.
+The following list of keywords are not supported at present in QBJS but are still being evaluated or are planned for inclusion in future releases.
 
 Keyword|Summary|Low Complexity|Won't Do|Issue&nbsp;#
 -------|-------|--------------|--------|-------
