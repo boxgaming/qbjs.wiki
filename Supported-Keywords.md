@@ -118,6 +118,9 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Acosh](https://github.com/QB64Official/qb64/wiki/_ACOSH)|Full||
 |[_Alpha](https://github.com/QB64Official/qb64/wiki/_ALPHA)|Partial|Optional imageHandle parameter is not supported|
 |[_Alpha32](https://github.com/QB64Official/qb64/wiki/_ALPHA32)|Full||
+|_Arccot|Full||
+|_Arccsc|Full||
+|_Arcsec|Full||
 |[_Asin](https://github.com/QB64Official/qb64/wiki/_ASIN)|Full||
 |[_Asinh](https://github.com/QB64Official/qb64/wiki/_ASINH)|Full||
 |[_Atan2](https://github.com/QB64Official/qb64/wiki/_ATAN2)|Full||
@@ -129,8 +132,10 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Ceil](https://github.com/QB64Official/qb64/wiki/_CEIL)|Full||
 |[_Continue](https://github.com/QB64Official/qb64/wiki/_CONTINUE)|Full||
 |[_Cosh](https://github.com/QB64Official/qb64/wiki/_COSH)|Full||
+|_Cot|Full||
 |[_Coth](https://github.com/QB64Official/qb64/wiki/_COTH)|Full||
 |[_CopyImage](https://github.com/QB64Official/qb64/wiki/_COPYIMAGE)|Full||
+|_Csc|Full||
 |[_Csch](https://github.com/QB64Official/qb64/wiki/_CSCH)|Full||
 |[_CWD$](https://github.com/QB64Official/qb64/wiki/_CWD$)|Full||
 |[_D2G](https://github.com/QB64Official/qb64/wiki/_D2G)|Full||
@@ -187,6 +192,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_RGBA32](https://github.com/QB64Official/qb64/wiki/_RGBA32)|Full||
 |[_Round](https://github.com/QB64Official/qb64/wiki/_ROUND)|Full||
 |[_ScreenExists](https://github.com/QB64Official/qb64/wiki/S_CREENEXISTS)|Limited|Always returns true|
+|_Sec|Full||
+|_Sech|Full||
 |[_SetBit](https://github.com/QB64Official/qb64/wiki/_SETBIT)|Full||
 |[_Shl](https://github.com/QB64Official/qb64/wiki/_SHL)|Full||
 |[_Shr](https://github.com/QB64Official/qb64/wiki/_SHR)|Full||
