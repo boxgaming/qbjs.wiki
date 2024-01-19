@@ -110,7 +110,6 @@ _DEPTHBUFFER (statement)|enables, disables, locks or clears depth buffering.||
 _DEVICE$ (function)|returns a STRING expression listing a designated numbered input device name and types of input.|x|
 _DEVICEINPUT (function)|returns the _DEVICES number of an _AXIS, _BUTTON or _WHEEL event.|x|
 _DEVICES (function)|returns the number of input devices found on a computer system including the keyboard and mouse.|x|
-_DIR$ (function)|returns common paths in Windows only, like My Documents, My Pictures, My Music, Desktop.||[#78](https://github.com/boxgaming/qbjs/issues/78)
 _DISPLAYORDER (statement)|designates the order to render software, hardware and custom-opengl-code.||
 _DONTBLEND (statement)|statement turns off default _BLEND 32 bit _ALPHA blending for the current image or screen.||
 _DROPPEDFILE (function)|returns the list of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.||[#75](https://github.com/boxgaming/qbjs/issues/75)
