@@ -90,8 +90,6 @@ _BLINK (statement)|statement turns blinking colors on/off in SCREEN 0||
 _BLINK (function)|returns -1 if enabled or 0 if disabled by _BLINK statement.||
 _BUTTON (function)|returns -1 when a controller device button is pressed and 0 when button is released.||
 _BUTTONCHANGE (function)|returns -1 when a device button has been pressed and 1 when released. Zero indicates no change.||
-_CAPSLOCK (function)|returns -1 when Caps Lock is on|x|[#77](https://github.com/boxgaming/qbjs/issues/77)
-_CAPSLOCK (statement)|sets Caps Lock key state|||
 _CLEARCOLOR (function)|returns the current transparent color of an image.||
 _CLEARCOLOR (statement)|sets a specific color index of an image to be transparent||
 _CLIP (PUT (graphics statement) graphics option)|allows placement of an image partially off of the screen.||
@@ -134,7 +132,6 @@ _MOUSEMOVE (statement)|moves the mouse pointer to a designated position on the p
 _MOUSEMOVEMENTX (function)|returns the relative horizontal position of the mouse cursor compared to the previous position.||
 _MOUSEMOVEMENTY (function)|returns the relative vertical position of the mouse cursor compared to the previous position.||
 _NUMLOCK (function)|returns -1 when Num Lock is on|x|[#77](https://github.com/boxgaming/qbjs/issues/77)
-_NUMLOCK (statement)|sets Num Lock key state||
 _OPENCLIENT (TCP/IP function)|connects to a Host on the Internet as a Client and returns the Client status handle.||
 _OPENCONNECTION (TCP/IP function)|open's a connection from a client that the host has detected and returns a status handle.||
 OPTION _EXPLICIT (Pre-compiler directive)|instructs the compiler to require variable declaration with DIM or an equivalent statement.||
@@ -147,7 +144,6 @@ _SCREENMOVE (statement)|positions program window on the desktop using designated
 _SCREENX (function)|returns the program window's upper left corner horizontal position on the desktop.|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
 _SCREENY (function)|returns the program window's upper left corner vertical position on the desktop.|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
 _SCROLLLOCK (function)|returns -1 when Scroll Lock is on|x|[#77](https://github.com/boxgaming/qbjs/issues/77)
-_SCROLLLOCK (statement)|sets Scroll Lock key state|||
 _SETALPHA (statement)|sets the alpha channel transparency level of some or all of the pixels of an image.||
 _SHELLHIDE (function)|returns the code sent by a program exit using END or SYSTEM followed by an INTEGER value.||
 _SNDBAL (statement)|attempts to set the balance or 3D position of a sound file.||
