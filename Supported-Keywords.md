@@ -59,6 +59,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Line](https://github.com/QB64Official/qb64/wiki/LINE)|Full||
 |[Line Input](https://github.com/QB64Official/qb64/wiki/LINE-INPUT)|Full||
 |[Line Input (file statement)](https://github.com/QB64Official/qb64/wiki/LINE-INPUT-(file-statement))|Full||
+|[Loc](https://github.com/QB64Official/qb64/wiki/LOC)|Partial|Returns the present file byte position. No COM usage is supported.
 |[Locate](https://github.com/QB64Official/qb64/wiki/LOCATE)|Partial|Only monotype font 16 supported at present|
 |[LOF](https://github.com/QB64Official/qb64/wiki/LOF)|Full||
 |[Log](https://github.com/QB64Official/qb64/wiki/LOG)|Full||
@@ -141,6 +142,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_D2G](https://github.com/QB64Official/qb64/wiki/_D2G)|Full||
 |[_D2R](https://github.com/QB64Official/qb64/wiki/_D2R)|Full||
 |[_DefaultColor](https://github.com/QB64Official/qb64/wiki/_DEFAULTCOLOR)|Partial|Optional imageHandle parameter is not supported|
+|[_Deflate$](https://github.com/QB64Official/qb64/wiki/_DEFLATE$)|Full|
 |[_Delay](https://github.com/QB64Official/qb64/wiki/_DELAY)|Full||
 |[_Dest](https://github.com/QB64Official/qb64/wiki/_DEST)|Full||
 |[_DirExists](https://github.com/QB64Official/qb64/wiki/_DIREXISTS)|Full||
@@ -158,6 +160,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Green32](https://github.com/QB64Official/qb64/wiki/_GREEN32)|Full||
 |[_Height](https://github.com/QB64Official/qb64/wiki/_HEIGHT)|Full||
 |[_Hypot](https://github.com/QB64Official/qb64/wiki/_HYPOT)|Full||
+|[_Inflate$](https://github.com/QB64Official/qb64/wiki/_INFLATE$)|Full|
 |[_InStrRev](https://github.com/QB64Official/qb64/wiki/_INSTRREV)|Full||
 |[_KeyClear](https://github.com/QB64Official/qb64/wiki/_KEYCLEAR)|Partial|Option 3 has no effect for buffer parameter as there is no support for INP(&H60) buffer.|
 |[_KeyDown](https://github.com/QB64Official/qb64/wiki/_KEYDOWN)|Full||
