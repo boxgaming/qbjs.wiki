@@ -133,6 +133,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_BackgroundColor](https://github.com/QB64Official/qb64/wiki/_BACKGROUNDCOLOR)|Full||
 |[_Blue](https://github.com/QB64Official/qb64/wiki/_BLUE)|Partial|Optional imageHandle parameter is not supported|
 |[_Blue32](https://github.com/QB64Official/qb64/wiki/_BLUE32)|Full||
+|[_Capslock](https://github.com/QB64Official/qb64/wiki/_CAPSLOCK-(function))|Partial|Statement version not supported as browser security prevents changing the button state.
 |[_Ceil](https://github.com/QB64Official/qb64/wiki/_CEIL)|Full||
 |[_CommandCount](https://github.com/QB64Official/qb64/wiki/_COMMANDCOUNT)|Limited|Always returns 0. Included for compatibility.
 |[_Continue](https://github.com/QB64Official/qb64/wiki/_CONTINUE)|Full||
@@ -185,6 +186,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_MouseX](https://github.com/QB64Official/qb64/wiki/_MOUSEX)|Full||
 |[_MouseY](https://github.com/QB64Official/qb64/wiki/_MOUSEY)|Full||
 |[_NewImage](https://github.com/QB64Official/qb64/wiki/_NEWIMAGE)|Full||
+|[_Numlock](https://github.com/QB64Official/qb64/wiki/_NUMLOCK-(function))|Partial|Statement version not supported as browser security prevents changing the button state.
 |[_OS$](https://github.com/QB64Official/qb64/wiki/_OS$)|Full|Returns WEB as the OS and the name of the browser instead of the compiler bit format (e.g. [WEB][CHROME])|
 |[_Pi](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
 |[_PrintMode](https://github.com/QB64Official/qb64/wiki/_PRINTMODE)|Partial|Optional imageHandle parameter is not supported|
@@ -206,6 +208,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_RGBA32](https://github.com/QB64Official/qb64/wiki/_RGBA32)|Full||
 |[_Round](https://github.com/QB64Official/qb64/wiki/_ROUND)|Full||
 |[_ScreenExists](https://github.com/QB64Official/qb64/wiki/S_CREENEXISTS)|Limited|Always returns true|
+|[_ScrollLock](https://github.com/QB64Official/qb64/wiki/_SCROLLLOCK-(function))|Partial|Statement version not supported as browser security prevents changing the button state.
 |_Sec|Full||
 |_Sech|Full||
 |[_SetBit](https://github.com/QB64Official/qb64/wiki/_SETBIT)|Full||
