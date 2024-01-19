@@ -22,7 +22,6 @@ EQV (logic operator)|is used to compare two numerical values bitwise.|
 ERASE (statement)|clears the values from $STATIC arrays and completely removes $DYNAMIC arrays.|
 ERL (error function)|returns the closest line number before an error occurred if line numbers are used.|
 ERR (function)|returns the ERROR Codes when a program error occurs.|
-ERROR (statement)|sets a specific ERROR Codes to be simulated.||[#78](https://github.com/boxgaming/qbjs/issues/78)
 FIELD (statement)|defines the variable sizes to be written or read from a file.||[#59](https://github.com/boxgaming/qbjs/issues/59)
 FREE (QB64 TIMER statement)|frees a numbered TIMER event in QB64.|
 GET (TCP/IP statement)|reads a connection port to return a value.|
