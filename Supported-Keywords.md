@@ -94,6 +94,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Seek](https://github.com/QB64Official/qb64/wiki/SEEK)|Full||
 |[Select Case](https://github.com/QB64Official/qb64/wiki/SELECT_CASE)|Partial|No support currently for "SELECT EVERYCASE" or "CASE [lowerValue] TO [upperValue]|
 |[Space$](https://github.com/QB64Official/qb64/wiki/SPACE)|Full||
+|[Static](https://github.com/QB64Official/qb64/wiki/STATIC)|Partial|Static variable declarations within SUBs and FUNCTIONs are supported. At present using the STATIC keyword after a function or sub definition to force all variables to be static is not supported.
 |[String$](https://github.com/QB64Official/qb64/wiki/STRING$)|Full||
 |[Sgn](https://github.com/QB64Official/qb64/wiki/SGN)|Full||
 |[Sin](https://github.com/QB64Official/qb64/wiki/SIN)|Full||
