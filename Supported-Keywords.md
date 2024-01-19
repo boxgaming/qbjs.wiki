@@ -37,6 +37,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Environ](https://github.com/QB64Official/qb64/wiki/ENVIRON)|Limited|No-op. Included for compatibility
 |[Environ$](https://github.com/QB64Official/qb64/wiki/ENVIRON$)|Limited|Always returns empty string "". Included for compatibility
 |[EOF](https://github.com/QB64Official/qb64/wiki/EOF)|Full||
+|[Error](https://github.com/QB64Official/qb64/wiki/ERROR)|Partial|Calling this method will trigger an error and halt execution. Unlike the QB/QB64 implementation, errors will be reported as "Unhandled Error #{errorNumber}" regardless of the error number passed to the method.
 |[Exit](https://github.com/QB64Official/qb64/wiki/EXIT)|Full||
 |[Exp](https://github.com/QB64Official/qb64/wiki/EXP)|Full||
 |[Files](https://github.com/QB64Official/qb64/wiki/FILES)|Full||
