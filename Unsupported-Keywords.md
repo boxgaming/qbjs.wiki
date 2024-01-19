@@ -94,9 +94,9 @@ PALETTE (statement)|sets the Red, Green and Blue color attribute intensities usi
 PALETTE USING (statement)|sets the color intensity settings using a designated arrays.||
 PCOPY (statement)|swaps two designated memory page images when page swapping is enabled in the SCREEN statement.||
 PEEK (function)|returns a numerical value from a specified segment address in memory.||x
-PEN (function)|returns requested information about the lightpen device used.||x
-PEN (statement)|enables/disables or suspends event trapping of a lightpen device.||x
-PLAY(n) (function)|returns the number of notes currently in the background music queue.||
+PEN (function)|returns requested information about the lightpen device used. (Not implemented in QB64)||x
+PEN (statement)|enables/disables or suspends event trapping of a lightpen device. (Not implemented in QB64)||x
+PLAY(n) (function)|returns the number of notes currently in the background music queue. (Not implemented in QB64)||
 PLAY (statement)|uses a special STRING format that can produce musical tones and effects.|||[#62](https://github.com/boxgaming/qbjs/issues/62)
 PMAP (function)|returns the physical or WINDOW view graphic coordinates.||
 POKE (statement)|writes a numerical value to a specified segment address in memory.||x
