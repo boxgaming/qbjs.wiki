@@ -68,7 +68,6 @@ SCREEN (function)|can return the ASCII character code or color of the text at a 
 SHARED (statement)|designates that a variable can be used by other procedures or the main procedure when in a sub-procedure.|||[#50](https://github.com/boxgaming/qbjs/issues/59)
 SPC (function)|moves the text cursor a number of spaces on the SCREEN.|x|
 STATIC (statement)|creates a SUB or FUNCTION variable that retains its value.||[#49](https://github.com/boxgaming/qbjs/issues/49)
-$STATIC (Metacommand)|used at the start of a program to set all program arrays as unchangeable in size using DIM.||
 STICK (function)|returns the present joystick position.||
 STRIG (function)|returns the joystick button press values when read.||
 STRIG(n) (statement)|||
@@ -78,9 +77,16 @@ VIEW (graphics statement)|sets up a graphic view port area of the SCREEN.||[#63]
 VIEW PRINT (statement)|sets up a text viewport area of the SCREEN.||
 WIDTH (statement)|sets the text column and row sizes in several SCREEN modes.||
 _ACCEPTFILEDROP (statement)|turns a program window into a valid drop destination for dragging files from Windows Explorer.||[#75](https://github.com/boxgaming/qbjs/issues/75)
+$ASSERTS (metacommand)|Enables the _ASSERT macro||
+$CHECKING (QB64 C++ Metacommand)|turns event error checking OFF or ON.||
+$ERROR (precompiler metacommand)|used to trigger compiler errors.||
+$EXEICON (Pre-Compiler Metacommand)|used with a .ICO icon file name to embed the image into the QB64 executable.||
+$LET (Pre-Compiler Metacommand)|used to set a flag variable for the precompiler.||
+$NOPREFIX (metacommand)|allows QB64-specific keywords to be used without the underscore prefix.||
+$RESIZE (Metacommand)|used with ON allows a user to resize the program window where OFF does not.||
+$STATIC (Metacommand)|used at the start of a program to set all program arrays as unchangeable in size using DIM.||
 _ALLOWFULLSCREEN (statement)|allows setting the behavior of the ALT+ENTER combo.||
 _ASSERT (statement)|Performs debug tests.||
-$ASSERTS (metacommand)|Enables the _ASSERT macro||
 _AXIS (function)|returns a SINGLE value between -1 and 1 indicating the maximum distance from the device axis center, 0.||
 _BLEND (statement)|statement turns on 32 bit alpha blending for the current image or screen mode and is default.||
 _BLEND (function)|returns -1 if enabled or 0 if disabled by _DONTBLEND statement.||
@@ -90,7 +96,6 @@ _BUTTON (function)|returns -1 when a controller device button is pressed and 0 w
 _BUTTONCHANGE (function)|returns -1 when a device button has been pressed and 1 when released. Zero indicates no change.||
 _CAPSLOCK (function)|returns -1 when Caps Lock is on|x|[#77](https://github.com/boxgaming/qbjs/issues/77)
 _CAPSLOCK (statement)|sets Caps Lock key state|||
-$CHECKING (QB64 C++ Metacommand)|turns event error checking OFF or ON.||
 _CLEARCOLOR (function)|returns the current transparent color of an image.||
 _CLEARCOLOR (statement)|sets a specific color index of an image to be transparent||
 _CLIP (PUT (graphics statement) graphics option)|allows placement of an image partially off of the screen.||
@@ -106,7 +111,6 @@ _CONTROLCHR (function)|returns the current state of _CONTROLCHR as 1 when OFF an
 _COPYPALETTE (statement)|copies the color palette intensities from one 4 or 8 BPP image to another image.||
 _CV (function)|converts any _MK$ STRING value to the designated numerical type value.|x|
 _DEFINE (statement)|defines a range of variable names according to their first character as a data type.||
-_DEFLATE$ (function)|compresses a string|x|[#74](https://github.com/boxgaming/qbjs/issues/74)
 _DEPTHBUFFER (statement)|enables, disables, locks or clears depth buffering.||
 _DESKTOPHEIGHT (function)|returns the height of the desktop (not program window).|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
 _DESKTOPWIDTH (function)|returns the width of the desktop (not program window).|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
@@ -118,11 +122,9 @@ _DISPLAYORDER (statement)|designates the order to render software, hardware and 
 _DONTBLEND (statement)|statement turns off default _BLEND 32 bit _ALPHA blending for the current image or screen.||
 _DROPPEDFILE (function)|returns the list of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.||[#75](https://github.com/boxgaming/qbjs/issues/75)
 _ECHO (statement)|allows outputting text to a $CONSOLE window without having to alternate between _DEST pages.||[#78](https://github.com/boxgaming/qbjs/issues/78)
-$ERROR (precompiler metacommand)|used to trigger compiler errors.||
 _ENVIRONCOUNT (function)|returns the number of items (key/value pairs) currently stored in the system environment variables table.|x|
 _ERRORLINE (function)|returns the source code line number that caused the most recent runtime error.||
 _ERRORMESSAGE$ (function)|returns a human-readable message describing the most recent runtime error.||
-$EXEICON (Pre-Compiler Metacommand)|used with a .ICO icon file name to embed the image into the QB64 executable.||
 _EXIT (function)|prevents a user exit and indicates if a user has clicked the close X window button or CTRL + BREAK.||
 _FINISHDROP (statement)|resets _TOTALDROPPEDFILES and clears the _DROPPEDFILE list of items (files/folders).||[#75](https://github.com/boxgaming/qbjs/issues/75)
 _FREETIMER (function)|returns an unused timer number value to use with ON TIMER(n).||
@@ -130,8 +132,6 @@ _GLRENDER (statement)|sets whether context is displayed, on top of or behind the
 _ICON (statement)|designates a _LOADIMAGE image file handle to be used as the program's icon or loads the embedded icon (see $EXEICON).||
 _INCLERRORFILE$ {function)|returns the name of the original source code $INCLUDE module that caused the most recent error.||
 _INCLERRORLINE (function)|returns the line number in an included file that caused the most recent error.||
-_INFLATE$ (function)|decompresses a string|x|[#74](https://github.com/boxgaming/qbjs/issues/74)
-$LET (Pre-Compiler Metacommand)|used to set a flag variable for the precompiler.||
 _LASTAXIS (function)|returns the number of axis available on a specified number device listed by _DEVICE$.||
 _LASTBUTTON (function)|returns the number of buttons available on a specified number device listed by DEVICE$.||
 _LASTWHEEL (function)|returns the number of scroll wheels available on a specified number device listed by _DEVICE$.||
@@ -145,7 +145,6 @@ _MOUSEMOVE (statement)|moves the mouse pointer to a designated position on the p
 _MOUSEMOVEMENTX (function)|returns the relative horizontal position of the mouse cursor compared to the previous position.||
 _MOUSEMOVEMENTY (function)|returns the relative vertical position of the mouse cursor compared to the previous position.||
 _MOUSESHOW (statement)|displays the mouse cursor after it has been hidden or can change the cursor shape.|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
-$NOPREFIX (metacommand)|allows QB64-specific keywords to be used without the underscore prefix.||
 _NUMLOCK (function)|returns -1 when Num Lock is on|x|[#77](https://github.com/boxgaming/qbjs/issues/77)
 _NUMLOCK (statement)|sets Num Lock key state||
 _OPENCLIENT (TCP/IP function)|connects to a Host on the Internet as a Client and returns the Client status handle.||
@@ -155,7 +154,6 @@ OPTION _EXPLICITARRAY (Pre-compiler directive)|instructs the compiler to require
 _PALETTECOLOR (function)|return the 32 bit attribute color setting of an image or screen page handle's palette.||
 _PIXELSIZE (function)|returns the pixel palette mode of a designated image handle.||
 _PRINTIMAGE (statement)|sends an image to the printer that is stretched to the current printer paper size.||
-$RESIZE (Metacommand)|used with ON allows a user to resize the program window where OFF does not.||
 _RESIZE (statement)|sets resizing of the window ON or OFF and sets the method as _STRETCH or _SMOOTH.||
 _SCREENMOVE (statement)|positions program window on the desktop using designated coordinates or the _MIDDLE option.|[#78](https://github.com/boxgaming/qbjs/issues/78)
 _SCREENX (function)|returns the program window's upper left corner horizontal position on the desktop.|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
