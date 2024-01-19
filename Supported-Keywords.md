@@ -134,6 +134,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Blue](https://github.com/QB64Official/qb64/wiki/_BLUE)|Partial|Optional imageHandle parameter is not supported|
 |[_Blue32](https://github.com/QB64Official/qb64/wiki/_BLUE32)|Full||
 |[_Ceil](https://github.com/QB64Official/qb64/wiki/_CEIL)|Full||
+|[_CommandCount](https://github.com/QB64Official/qb64/wiki/_COMMANDCOUNT)|Limited|Always returns 0. Included for compatibility.
 |[_Continue](https://github.com/QB64Official/qb64/wiki/_CONTINUE)|Full||
 |[_Cosh](https://github.com/QB64Official/qb64/wiki/_COSH)|Full||
 |_Cot|Full||
