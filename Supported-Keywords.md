@@ -178,7 +178,9 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_LoadFont](https://github.com/QB64Official/qb64/wiki/_LOADFONT)|Partial|Optional style parameter is not supported|
 |[_LoadImage](https://github.com/QB64Official/qb64/wiki/_LOADIMAGE)|Full||
 |[_MouseButton](https://github.com/QB64Official/qb64/wiki/_MOUSEINPUT)|Full||
+|[_MouseHide](https://github.com/QB64Official/qb64/wiki/_MOUSEHIDE)|Full||
 |[_MouseInput](https://github.com/QB64Official/qb64/wiki/_MOUSEINPUT)|Full||
+|[_MouseShow](https://github.com/QB64Official/qb64/wiki/_MOUSESHOW)|Full|In addition to the cursorShape options from QB64, the following cursor shape options are also available: "PROGRESS", "WAIT", "MOVE", "NOT_ALLOWED", "GRAB", "GRABBING", "ZOOM_IN", "ZOOM_OUT"|
 |[_MouseWheel](https://github.com/QB64Official/qb64/wiki/_MOUSEWHEEL)|Full||
 |[_MouseX](https://github.com/QB64Official/qb64/wiki/_MOUSEX)|Full||
 |[_MouseY](https://github.com/QB64Official/qb64/wiki/_MOUSEY)|Full||
