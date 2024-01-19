@@ -34,6 +34,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[ReDim](https://github.com/QB64Official/qb64/wiki/REDIM)|Full||
 |[Do...Loop](https://github.com/QB64Official/qb64/wiki/DO...LOOP)|Full||
 |[End](https://github.com/QB64Official/qb64/wiki/END)|Partial|Optional return code parameter is ignored|
+|[Environ](https://github.com/QB64Official/qb64/wiki/ENVIRON)|Limited|No-op. Included for compatibility
+|[Environ$](https://github.com/QB64Official/qb64/wiki/ENVIRON$)|Limited|Always returns empty string "". Included for compatibility
 |[EOF](https://github.com/QB64Official/qb64/wiki/EOF)|Full||
 |[Exit](https://github.com/QB64Official/qb64/wiki/EXIT)|Full||
 |[Exp](https://github.com/QB64Official/qb64/wiki/EXP)|Full||
