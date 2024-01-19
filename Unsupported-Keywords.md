@@ -107,8 +107,6 @@ _COPYPALETTE (statement)|copies the color palette intensities from one 4 or 8 BP
 _CV (function)|converts any _MK$ STRING value to the designated numerical type value.|x|
 _DEFINE (statement)|defines a range of variable names according to their first character as a data type.||
 _DEPTHBUFFER (statement)|enables, disables, locks or clears depth buffering.||
-_DESKTOPHEIGHT (function)|returns the height of the desktop (not program window).|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
-_DESKTOPWIDTH (function)|returns the width of the desktop (not program window).|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
 _DEVICE$ (function)|returns a STRING expression listing a designated numbered input device name and types of input.|x|
 _DEVICEINPUT (function)|returns the _DEVICES number of an _AXIS, _BUTTON or _WHEEL event.|x|
 _DEVICES (function)|returns the number of input devices found on a computer system including the keyboard and mouse.|x|
