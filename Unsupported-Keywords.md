@@ -1,4 +1,4 @@
-The following list of keywords are not supported at present in QBJS.
+The following list of keywords are not supported at present in QBJS but are planned for inclusion in future releases.
 
 Keyword|Summary|Low Complexity|Won't Do|Issue&nbsp;#
 -------|-------|--------------|--------|-------
@@ -188,7 +188,7 @@ _TITLE$ (function)|gets the program title STRING value.|x|
 _TOTALDROPPEDFILES (function)|returns the number of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.|||[#75](https://github.com/boxgaming/qbjs/issues/75)
 _WHEEL (function)|returns -1 when a control device wheel is scrolled up and 1 when scrolled down. Zero indicates no activity.||
 
-
+## Not Planned  
 The following list of keywords are not planned to be supported in QBJS.
 Keyword|Summary|Low Complexity|Won't Do|Issue&nbsp;#
 -------|-------|--------------|--------|-------
