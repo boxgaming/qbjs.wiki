@@ -207,8 +207,11 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_RGB32](https://github.com/QB64Official/qb64/wiki/_RGB32)|Full||
 |[_RGBA32](https://github.com/QB64Official/qb64/wiki/_RGBA32)|Full||
 |[_Round](https://github.com/QB64Official/qb64/wiki/_ROUND)|Full||
-|[_ScreenExists](https://github.com/QB64Official/qb64/wiki/S_CREENEXISTS)|Limited|Always returns true|
+|[_ScreenExists](https://github.com/QB64Official/qb64/wiki/_SCREENEXISTS)|Limited|Always returns true|
 |[_ScrollLock](https://github.com/QB64Official/qb64/wiki/_SCROLLLOCK-(function))|Partial|Statement version not supported as browser security prevents changing the button state.
+|[_ScreenMove](https://github.com/QB64Official/qb64/wiki/_SCREENMOVE)|Limited|No-op. Included for compatibility.
+|[_ScreenX](https://github.com/QB64Official/qb64/wiki/_SCREENX)|Full||
+|[_ScreenY](https://github.com/QB64Official/qb64/wiki/_SCREENY)|Full||
 |_Sec|Full||
 |_Sech|Full||
 |[_SetBit](https://github.com/QB64Official/qb64/wiki/_SETBIT)|Full||
