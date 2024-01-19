@@ -63,7 +63,6 @@ SADD (function)|returns the address of a STRING variable as an offset from the c
 SCREEN (function)|can return the ASCII character code or color of the text at a text designated coordinate.||
 SHARED (statement)|designates that a variable can be used by other procedures or the main procedure when in a sub-procedure.|||[#50](https://github.com/boxgaming/qbjs/issues/59)
 SPC (function)|moves the text cursor a number of spaces on the SCREEN.|x|
-STATIC (statement)|creates a SUB or FUNCTION variable that retains its value.||[#49](https://github.com/boxgaming/qbjs/issues/49)
 STICK (function)|returns the present joystick position.||
 STRIG (function)|returns the joystick button press values when read.||
 STRIG(n) (statement)|||
@@ -140,9 +139,6 @@ _PALETTECOLOR (function)|return the 32 bit attribute color setting of an image o
 _PIXELSIZE (function)|returns the pixel palette mode of a designated image handle.||
 _PRINTIMAGE (statement)|sends an image to the printer that is stretched to the current printer paper size.||
 _RESIZE (statement)|sets resizing of the window ON or OFF and sets the method as _STRETCH or _SMOOTH.||
-_SCREENMOVE (statement)|positions program window on the desktop using designated coordinates or the _MIDDLE option.|[#78](https://github.com/boxgaming/qbjs/issues/78)
-_SCREENX (function)|returns the program window's upper left corner horizontal position on the desktop.|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
-_SCREENY (function)|returns the program window's upper left corner vertical position on the desktop.|x|[#78](https://github.com/boxgaming/qbjs/issues/78)
 _SCROLLLOCK (function)|returns -1 when Scroll Lock is on|x|[#77](https://github.com/boxgaming/qbjs/issues/77)
 _SETALPHA (statement)|sets the alpha channel transparency level of some or all of the pixels of an image.||
 _SHELLHIDE (function)|returns the code sent by a program exit using END or SYSTEM followed by an INTEGER value.||
@@ -161,7 +157,6 @@ _SNDRAW (statement)|creates mono or stereo sounds from calculated wave frequency
 _SNDRAWDONE (statement)|pads a _SNDRAW stream so the final (partially filled) buffer section is played.||
 _SNDRAWLEN (function)|returns a value until the _SNDRAW buffer is empty.||
 _SNDSETPOS (statement)|sets the playing position of a sound handle.|x|
-_TITLE$ (function)|gets the program title STRING value.|x|
 _TOTALDROPPEDFILES (function)|returns the number of items (files or folders) dropped in a program's window after _ACCEPTFILEDROP is enabled.||[#75](https://github.com/boxgaming/qbjs/issues/75)
 _WHEEL (function)|returns -1 when a control device wheel is scrolled up and 1 when scrolled down. Zero indicates no activity.||
 
