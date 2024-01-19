@@ -151,6 +151,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_DesktopHeight](https://github.com/QB64Official/qb64/wiki/_DESKTOPHEIGHT)|Full||
 |[_DesktopWidth](https://github.com/QB64Official/qb64/wiki/_DESKTOPWIDTH)|Full||
 |[_Dest](https://github.com/QB64Official/qb64/wiki/_DEST)|Full||
+|[_Dir$](https://github.com/QB64Official/qb64/wiki/_DIR$)|Limited|Always returns "./".  Included for compatibility.
 |[_DirExists](https://github.com/QB64Official/qb64/wiki/_DIREXISTS)|Full||
 |[_Display](https://github.com/QB64Official/qb64/wiki/_DISPLAY)|Limited|Sub version of this method has no effect.  Function always returns 0. <br/>QBJS display refresh is handled automatically.  This method is included for compatibility.|
 |[_FileExists](https://github.com/QB64Official/qb64/wiki/_FILEEXISTS)|Full||
