@@ -18,8 +18,6 @@ DEFLNG (statement)|defines a set of undefined variable name starting letters as 
 DEFSNG (statement)|defines a set of undefined variable name starting letters as SINGLE type numerical values.|
 DEFSTR (statement)|defines a set of undefined variable name starting letters as STRING type values.|
 $DYNAMIC (Metacommand)|used at the start of a program to set all program arrays as changeable in size using REDIM.|
-ENVIRON (statement)|temporarily sets an environmental key/pair value.||[#78](https://github.com/boxgaming/qbjs/issues/78)
-ENVIRON$ (function)|returns a specified string setting or numerical position as an environmental STRING value.||[#78](https://github.com/boxgaming/qbjs/issues/78)
 EQV (logic operator)|is used to compare two numerical values bitwise.|
 ERASE (statement)|clears the values from $STATIC arrays and completely removes $DYNAMIC arrays.|
 ERL (error function)|returns the closest line number before an error occurred if line numbers are used.|
