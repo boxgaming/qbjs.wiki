@@ -231,6 +231,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_StriCmp](https://github.com/QB64Official/qb64/wiki/_STRICMP)|Full||
 |[_Tanh](https://github.com/QB64Official/qb64/wiki/_TANH)|Full||
 |[_Title](https://github.com/QB64Official/qb64/wiki/_TITLE)|Full||
+|[_Title$](https://github.com/QB64Official/qb64/wiki/_TITLE$)|Full||
 |[_ToggleBit](https://github.com/QB64Official/qb64/wiki/_TOGGLEBIT)|Full||
 |[_Trim](https://github.com/QB64Official/qb64/wiki/_TRIM)|Full||
 |[_Width](https://github.com/QB64Official/qb64/wiki/_WIDTH)|Full||
