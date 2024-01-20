@@ -61,7 +61,6 @@ RANDOM (file mode)|creates a file or opens an existing file to GET and PUT recor
 RSET (statement)|right justifies a string value so that any end spaces are moved to the beginning.|x|
 SADD (function)|returns the address of a STRING variable as an offset from the current data segment.||
 SCREEN (function)|can return the ASCII character code or color of the text at a text designated coordinate.||
-SHARED (statement)|designates that a variable can be used by other procedures or the main procedure when in a sub-procedure.|||[#50](https://github.com/boxgaming/qbjs/issues/59)
 SPC (function)|moves the text cursor a number of spaces on the SCREEN.|x|
 STICK (function)|returns the present joystick position.||
 STRIG (function)|returns the joystick button press values when read.||
