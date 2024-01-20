@@ -91,6 +91,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[RTrim$](https://github.com/QB64Official/qb64/wiki/RTRIM$)|Full||
 |[Rnd](https://github.com/QB64Official/qb64/wiki/RND)|Partial||
 |[Screen](https://github.com/QB64Official/qb64/wiki/SCREEN)|Partial|Optional active_page and visual_page parameters are not supported.|
+|[Shared](https://github.com/QB64Official/qb64/wiki/SHARED)|Partial|Declaration of shared variables in the main module when used in combination with DIM is supported.  Declaring shared variables inside SUBs or FUNCTIONs (without DIM) is supported for syntax compatibility. However, because implicit variable declaration is not yet supported, shared variables must be declared in the main module.
 |[Seek](https://github.com/QB64Official/qb64/wiki/SEEK)|Full||
 |[Select Case](https://github.com/QB64Official/qb64/wiki/SELECT_CASE)|Partial|No support currently for "SELECT EVERYCASE" or "CASE [lowerValue] TO [upperValue]|
 |[Space$](https://github.com/QB64Official/qb64/wiki/SPACE)|Full||
