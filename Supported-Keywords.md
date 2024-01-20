@@ -260,7 +260,10 @@ Import G2D From "lib/graphics/2d.bas"
 |[G2D.FillCircle](G2D.FillCircle)|Draws a filled circle.|
 |[G2D.FillRoundRect](G2D.FillRoundRect)|Draws a filled rectangle with rounded corners.|
 |[G2D.FillTriangle](G2D.FillTriangle)|Draws a filled triangle.|
+|[G2D.InvertRect](G2D.InvertRect)|Inverts the colors of a specified rectangle.|
 |[G2D.LineCap](G2D.LineCap)|Gets or sets the current line cap style.|
+|[G2D.LineDash](G2D.LineDash)|Sets a dashed style for line drawing methods.|
+|[G2D.LineDashOff](G2D.LineDashOff)|Turns off the dashed line style for subsequent drawing methods.|
 |[G2D.LineWidth](G2D.LineWidth)|Gets or sets the current line width.|
 |[G2D.RotoZoom](G2D.RotoZoom)|Rotates and zooms an image.|
 |[G2D.RoundRect](G2D.RoundRect)|Draws a rectangle with rounded corners.|
