@@ -4,6 +4,10 @@ All subsequent line drawing methods will use line width set by this method.  The
 ## Syntax
 **G2D.LineDash** _dashWidth&_[, _spaceWidth&_]
 
+## Parameters
+* The _dashWidth&_ parameter specifies the length in pixels of the dashes.
+* The optional _spaceWidth&_ parameter specifies the distance in pixes between dashes. If not specified this will be set to the same value as _dashWidth&_.
+
 ## Examples
 _Example1_: Draw a dashed circle.
 ```vb
