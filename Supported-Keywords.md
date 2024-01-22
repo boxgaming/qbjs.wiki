@@ -94,6 +94,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Shared](https://github.com/QB64Official/qb64/wiki/SHARED)|Partial|Declaration of shared variables in the main module when used in combination with DIM is supported.  Declaring shared variables inside SUBs or FUNCTIONs (without DIM) is supported for syntax compatibility. However, because implicit variable declaration is not yet supported, shared variables must be declared in the main module.
 |[Seek](https://github.com/QB64Official/qb64/wiki/SEEK)|Full||
 |[Select Case](https://github.com/QB64Official/qb64/wiki/SELECT_CASE)|Partial|No support currently for "SELECT EVERYCASE" or "CASE [lowerValue] TO [upperValue]|
+|[Sound](https://github.com/QB64Official/qb64/wiki/SOUND)|Full|In addition to the required frequency and duration parameters, the following option parameters are also available:<br>  ```SOUND frequency, duration, shape, decay, gain```<br>shape - the sound waveform to use. Valid options are: "square", "sine", "sawtooth", and "triangle"<br>decay - the rate at which the sound fades to silence. Valid values are in the range 0.0-1.0.<br>gain - |
 |[Space$](https://github.com/QB64Official/qb64/wiki/SPACE)|Full||
 |[Static](https://github.com/QB64Official/qb64/wiki/STATIC)|Partial|Static variable declarations within SUBs and FUNCTIONs are supported. At present using the STATIC keyword after a function or sub definition to force all variables to be static is not supported.
 |[String$](https://github.com/QB64Official/qb64/wiki/STRING$)|Full||
