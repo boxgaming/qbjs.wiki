@@ -53,11 +53,11 @@ PCOPY (statement)|swaps two designated memory page images when page swapping is 
 PLAY(n) (function)|returns the number of notes currently in the background music queue. (Not implemented in QB64)||
 PLAY (statement)|uses a special STRING format that can produce musical tones and effects.||[#62](https://github.com/boxgaming/qbjs/issues/62)
 PMAP (function)|returns the physical or WINDOW view graphic coordinates.||
-PRINT USING (statement)|prints a template formatted STRING to the SCREEN.||
-PRINT USING (file statement)|prints a template formatted STRING to a file.||
+PRINT USING (statement)|prints a template formatted STRING to the SCREEN.||[#107](https://github.com/boxgaming/qbjs/issues/107)
+PRINT USING (file statement)|prints a template formatted STRING to a file.||[#107](https://github.com/boxgaming/qbjs/issues/107)
 PUT (TCP/IP statement)|sends raw data to a user's connection handle.||
 PUT (graphics statement)|places pixel data stored in an INTEGER array to a specified area of the SCREEN.||
-RANDOM (file mode)|creates a file or opens an existing file to GET and PUT records of a set byte size.|||[#59](https://github.com/boxgaming/qbjs/issues/59)
+RANDOM (file mode)|creates a file or opens an existing file to GET and PUT records of a set byte size.||[#59](https://github.com/boxgaming/qbjs/issues/59)
 RSET (statement)|right justifies a string value so that any end spaces are moved to the beginning.|x|
 SADD (function)|returns the address of a STRING variable as an offset from the current data segment.||
 SCREEN (function)|can return the ASCII character code or color of the text at a text designated coordinate.||
