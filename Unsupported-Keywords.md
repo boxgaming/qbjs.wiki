@@ -60,7 +60,7 @@ PUT (graphics statement)|places pixel data stored in an INTEGER array to a speci
 RANDOM (file mode)|creates a file or opens an existing file to GET and PUT records of a set byte size.||[#59](https://github.com/boxgaming/qbjs/issues/59)
 RSET (statement)|right justifies a string value so that any end spaces are moved to the beginning.|x|
 SADD (function)|returns the address of a STRING variable as an offset from the current data segment.||
-SCREEN (function)|can return the ASCII character code or color of the text at a text designated coordinate.||#115
+SCREEN (function)|can return the ASCII character code or color of the text at a text designated coordinate.||[#115](https://github.com/boxgaming/qbjs/issues/115)
 SPC (function)|moves the text cursor a number of spaces on the SCREEN.|x|
 STICK (function)|returns the present joystick position.||
 STRIG (function)|returns the joystick button press values when read.||
