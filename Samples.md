@@ -1,4 +1,13 @@
-
+## UPDATE: This page has moved.
+Going forward samples will be maintained in the dedicated QBJS samples site:  
+https://boxgaming.github.io/qbjs-samples
+  
+  
+  
+ 
+***
+  
+  
 ## Drawing and Basic Input
 * [Simple Drawing Demo](https://qbjs.org/index.html?qbcode=JEaW0BAMyOTC7tLcz8FBc2Mktzoys7K5QAVwURvPmBSWZAF/yU1vdXNlQnV0dG/gG7QCjADGwClQao0Mrd4ASISc3ulV9j/3hqCmyuk4lCpre6ubKsHALKDCpre6ubKsot/+yUA9tgFpjf4g0Vsc2Vv/wBpjS3MsFKzS7hyN/vhIrcySN7+P9NjUAMB5OYe88RMaW1pdLsAzLgoNMb29wA==)  
 * [Fractal Fern](https://qbjs.org/?code=U2NyZWVuIDEyClJhbmRvbWl6ZSBUaW1lcgpDb2xvciBfUkdCKFJuZCAqIDI1NSwg1AspCkRpbSBBcyBTaW5nbGUgWCwgWSwgeHgsIHl5xRthcyBJbnRlZ2VyIG4sIGkKRm9yIGkgPSAxIFRPIDEwxAEKICAgIG4gPSBSTkQgKsQVxRJJZiBuIDzEKWhlbsUSxAFYcCA9IMYhxAFZxA8uMTYgKiBZxRVFbHNlxTo+xGRBbmTERT0gONNGLjIgKiBYIC0gLjLKQMpVMjPFHysgLjLEKVkgKyAxLjbRZTjKZTE102YtLjE1yUk41GjEfcYfNMdoLjQ0yWjOTi44yU0wxS7OTS3GFsUgxSrtALZuZCBJZsULWCA9IFhwxQtZID0gWcYLeHjEFyAqIDQ1xRB5ecQcxRAgLSAyMsYWUFNldCAoeHggKyAzMjAsIC15eSArIDI0MCkKTmV4dCBp)  
