@@ -75,6 +75,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Oct$](https://github.com/QB64Official/qb64/wiki/OCT$)|Full||
 |[Open](https://github.com/QB64Official/qb64/wiki/OPEN)|Full||
 |[Paint](https://github.com/QB64Official/qb64/wiki/PAINT)|Partial|Tiling patterns are not currently supported for the fillColor parameter|
+|[Play](https://github.com/QB64Official/qb64/wiki/PLAY)|Full||
 |[Point](https://github.com/QB64Official/qb64/wiki/POINT)|Full||
 |[Pos](https://github.com/QB64Official/qb64/wiki/POS)|Full||
 |[PReset](https://github.com/QB64Official/qb64/wiki/PRESET)|Full||
