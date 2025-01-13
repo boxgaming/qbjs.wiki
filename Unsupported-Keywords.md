@@ -51,7 +51,6 @@ PALETTE (statement)|sets the Red, Green and Blue color attribute intensities usi
 PALETTE USING (statement)|sets the color intensity settings using a designated arrays.||
 PCOPY (statement)|swaps two designated memory page images when page swapping is enabled in the SCREEN statement.||
 PLAY(n) (function)|returns the number of notes currently in the background music queue. (Not implemented in QB64)||
-PLAY (statement)|uses a special STRING format that can produce musical tones and effects.||[#62](https://github.com/boxgaming/qbjs/issues/62)
 PMAP (function)|returns the physical or WINDOW view graphic coordinates.||
 PRINT USING (statement)|prints a template formatted STRING to the SCREEN.||[#107](https://github.com/boxgaming/qbjs/issues/107)
 PRINT USING (file statement)|prints a template formatted STRING to a file.||[#107](https://github.com/boxgaming/qbjs/issues/107)
@@ -60,7 +59,6 @@ PUT (graphics statement)|places pixel data stored in an INTEGER array to a speci
 RANDOM (file mode)|creates a file or opens an existing file to GET and PUT records of a set byte size.||[#59](https://github.com/boxgaming/qbjs/issues/59)
 RSET (statement)|right justifies a string value so that any end spaces are moved to the beginning.|x|
 SADD (function)|returns the address of a STRING variable as an offset from the current data segment.||
-SCREEN (function)|can return the ASCII character code or color of the text at a text designated coordinate.||[#115](https://github.com/boxgaming/qbjs/issues/115)
 SPC (function)|moves the text cursor a number of spaces on the SCREEN.|x|
 STICK (function)|returns the present joystick position.||
 STRIG (function)|returns the joystick button press values when read.||
