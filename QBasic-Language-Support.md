@@ -4,11 +4,10 @@ The following standard keywords are currently implemented: [Supported Keywords](
 ## QBasic Compatibility
 Much effort has been made to allow QBJS to be as compatible as possible with applications built with classic QBasic and QB64. At the same time, another aspiration of this project is to allow access to powerful features of the browser's javascript engine.  In an effort to balance these goals the following differences exist between QBJS and QBasic/QB64.
 
-### Differences from QBasic
+### Differences from QBasic/QB64
 * All variables must be declared
 * Subs and function parameters are [pass by value](#pass-by-value) instead of pass by reference
 * Goto and GoSub are not supported.  Labels are supported only in the context of Data/Read/Restore.
-* Bitwise operators are unsupported at present (with the exception of XOR)
 * Limited support of [metacommands](#metacommands)
 
 ### Functionality New to QBJS
@@ -126,8 +125,6 @@ y: 45
 
 ## Operators
 * All mathematical operators are supported with the exception of the integer division operator ( \\ ).  At present integer division operators are just evaluated as a normal division ( / ) operation.
-* All logical operations are supported with the exception of XOR
-* Bitwise operations are not supported at present with the exception of XOR
 
 ## Associative Arrays
 In addition to support for standard QBasic arrays, QBJS also provides the ability to create associative arrays, also called hashtable, map, or dictionary.
