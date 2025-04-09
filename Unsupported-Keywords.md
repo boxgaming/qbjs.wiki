@@ -162,7 +162,6 @@ The following list of keywords are _**not**_ planned to be supported in QBJS.
 Keyword|Summary|Supported in QB64
 -------|-------|-----------------
 ALIAS (QB64 DECLARE LIBRARY statement)|denotes the actual name of an imported FUNCTION or SUB procedure.|x
-AND (logical operator)|is used to compare two numerical values bitwise.|x
 ANY|Not implemented in QB64.|
 BYVAL (statement)|assigns a numerical variable value by its value, not the name.|x
 CALL ABSOLUTE (statement)|is used to access computer interrupt registers.|x
@@ -197,7 +196,6 @@ ON...GOSUB (statement)|sets up a numerical event procedure call.|x
 ON...GOTO (statement)|sets up a numerical event procedure call.|x
 ON UEVENT (statement)|Not implemented in QB64.|
 OPEN COM (statement)|opens a serial communication port for access at a certain speed and mode.|x
-OR (logic operator)|is used to compare two numerical values bitwise.|x
 OUT (statement)|writes numerical data to a specified register port.|x
 PEEK (function)|returns a numerical value from a specified segment address in memory.|x
 PEN (function)|returns requested information about the lightpen device used. (Not implemented in QB64)|
