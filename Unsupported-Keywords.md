@@ -89,8 +89,6 @@ _BUTTONCHANGE (function)|returns -1 when a device button has been pressed and 1 
 _CLEARCOLOR (function)|returns the current transparent color of an image.||
 _CLEARCOLOR (statement)|sets a specific color index of an image to be transparent||
 _CLIP (PUT (graphics statement) graphics option)|allows placement of an image partially off of the screen.||
-_CLIPBOARD$ (function)|returns the operating system's clipboard contents as a STRING.||[#76](https://github.com/boxgaming/qbjs/issues/76)
-_CLIPBOARD$ (statement)|sets and overwrites the STRING value in the operating system's clipboard.||[#76](https://github.com/boxgaming/qbjs/issues/76)
 _CLIPBOARDIMAGE (function)|pastes an image from the clipboard into a new QB64 image in memory.||[#76](https://github.com/boxgaming/qbjs/issues/76)
 _CLIPBOARDIMAGE (statement)|copies a valid QB64 image to the clipboard.||[#76](https://github.com/boxgaming/qbjs/issues/76)
 _CONNECTED (function)|returns the status of a TCP/IP connection handle.||
