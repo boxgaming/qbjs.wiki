@@ -139,6 +139,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Blue32](https://github.com/QB64Official/qb64/wiki/_BLUE32)|Full||
 |[_Capslock](https://github.com/QB64Official/qb64/wiki/_CAPSLOCK-(function))|Partial|Statement version not supported as browser security prevents changing the button state.
 |[_Ceil](https://github.com/QB64Official/qb64/wiki/_CEIL)|Full||
+|[_Clipboard$ (function)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARD$)|Full||
+|[_Clipboard$ (statement)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARD$-(statement))|Full||
 |[_CommandCount](https://github.com/QB64Official/qb64/wiki/_COMMANDCOUNT)|Limited|Always returns 0. Included for compatibility.
 |[_Continue](https://github.com/QB64Official/qb64/wiki/_CONTINUE)|Full||
 |[_Cosh](https://github.com/QB64Official/qb64/wiki/_COSH)|Full||
