@@ -37,7 +37,7 @@ LOCK (statement)|restricts access to portions or all of a file by other programs
 LPRINT (statement)|sends STRING data to the default LPT or USB printer.|
 LPRINT USING (statement)|sends template formatted text to the default LPT or USB printer.|
 LSET (statement)|left justifies the text in a string so that there are no leading spaces.|x|
-MID$ (statement)|redefines existing characters in a STRING.|
+MID$ (statement)|redefines existing characters in a STRING.||[#149](https://github.com/boxgaming/qbjs/pull/149)
 MKD$ (function)|returns an 8 byte ASCII STRING representation of a DOUBLE numerical value.|x|[#72](https://github.com/boxgaming/qbjs/issues/72)
 MKDMBF$ (function)|returns an 8 byte Microsoft Binary Format STRING representation of a DOUBLE numerical value.|x|[#73](https://github.com/boxgaming/qbjs/issues/73)
 MKS$ (function)|returns a 4 byte ASCII STRING representation of a SINGLE numerical value.|x|[#72](https://github.com/boxgaming/qbjs/issues/72)
