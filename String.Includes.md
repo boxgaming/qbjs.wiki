@@ -10,4 +10,5 @@ _result_ = **String.Includes** (_s$_, _searchStr$_)
 
 ## See Also
 [String.StartsWith](String.StartsWith)  
-[String.EndsWith](String.EndsWith)
+[String.EndsWith](String.EndsWith)  
+[Javascript String.includes()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/includes)
