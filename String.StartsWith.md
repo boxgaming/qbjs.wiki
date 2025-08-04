@@ -10,4 +10,5 @@ _result_ = **String.StartsWith** (_s$_, _searchStr$_)
 
 ## See Also
 [String.EndsWith](String.EndsWith)  
-[String.Includes](String.Includes)
+[String.Includes](String.Includes)  
+[Javascript - String.startsWith](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith)
