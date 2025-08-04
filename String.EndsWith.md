@@ -11,3 +11,4 @@ _result_ = **String.EndsWith** (_s$_, _searchStr$_)
 ## See Also
 [String.StartsWith](String.StartsWith)  
 [String.Includes](String.Includes)  
+[Javascript String.endsWith()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/endsWith)
