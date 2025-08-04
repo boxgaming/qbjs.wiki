@@ -1,7 +1,6 @@
-Determines whether a string ends with the characters of this string, returning true or false as appropriate.
+Determines whether a string ends with the characters of this string, returning true (-1) or false (0) as appropriate.
 
 ## Syntax
-_domElement_ = **Dom.GetImage** (_imageId&_)
 _result_ = **String.EndsWith** (_s$_, _searchStr$_)
 
 ## Parameters
