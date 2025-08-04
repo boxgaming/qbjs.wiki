@@ -9,4 +9,5 @@ _result_ = **String.StartsWith** (_s$_, _searchStr$_)
 
 
 ## See Also
-[String.EndsWith](String.EndsWith)
+[String.EndsWith](String.EndsWith)  
+[String.Includes](String.Includes)
