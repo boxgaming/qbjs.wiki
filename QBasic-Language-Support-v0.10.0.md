@@ -130,6 +130,22 @@ stnames("KY") = "Kentucky"
 Print "Name: "; stnames("KY")
 ```
 
+## Method Pointers
+QBJS adds the ability to define Functions and Subs as variable types.  Additionally, pointers to existing subs or functions can be referenced with the '@' operator. One of the primary use cases for this feature is to support passing "callback" methods for event-based programming.  In the example below we can define a method to handle button click events and then pass a reference to that method to register it with the Dom.Event method.
+```qbasic
+Import Dom From "lib/web/dom.bas"
+
+Dim btn As Object
+Dom.Create "br"
+btn = Dom.Create("button", , "Push Me")
+Dom.Event btn, "click", @OnButtonClick
+
+
+Sub OnButtonClick (event As Object)
+    Print "You pushed it!"
+End Sub
+```
+
 ## Metacommands
 QBasic and QB64 support a number of metacommands prefixed with '$' (e.g. $Include, $Dynamic). All metacommands are currently ignored by QBJS with two exceptions.  Any content included between the $If Javascript Then ... $End If will be evaluated as native javascript.
 ```qbasic
