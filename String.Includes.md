@@ -7,6 +7,21 @@ _result_ = **String.Includes** (_s$_, _searchStr$_)
 * The _s$_ parameter contains the string to search.
 * The _searchString$_ parameter contains the string to search for within _s$_.
 
+## Example
+```basic
+Import String From "lib/lang/string.bas"
+
+Dim s As String
+s = "The quick brown fox jumped over the lazy dog."
+
+Print "Includes 'fox'    "; String.Includes(s, "fox")
+Print "Includes 'wolf'   "; String.Includes(s, "wolf")
+```
+### Output
+```
+Includes 'fox'    -1
+Includes 'wolf'   0
+```
 
 ## See Also
 [String.StartsWith](String.StartsWith)  
