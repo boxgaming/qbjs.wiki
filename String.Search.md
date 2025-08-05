@@ -1,4 +1,4 @@
-Executes a search for a match between a regular expression and this string, returning the index of the first match in the string, or 0 if no match was found.
+Executes a search for a match between a [regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions) and this string, returning the index of the first match in the string, or 0 if no match was found.
 
 ## Syntax
 _result_ = **String.Search** (_s$_, _regex$_)
