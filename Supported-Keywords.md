@@ -316,6 +316,26 @@ Import FS From "lib/io/fs.bas"
 |[FS.ListDirectory](FS.ListDirectory)|Lists the contents of a directory in the virtual file system.|
 |[FS.UploadFile](FS.UploadFile)|Upload a file to the virtual file system.|
 
+### String Utilities
+Provides extended common string utility methods.  
+_Available as of version 0.10.0._
+```vb
+Import Storage From "lib/lang/string.bas"
+```
+|Keyword|Description|
+|-------|-----------|
+|[String.EndsWith](String.EndsWith)|Determines whether a string ends with the characters of this string, returning true (-1) or false (0) as appropriate.|
+|[String.Includes](String.Includes)|Performs a case-sensitive search to determine whether a given string may be found within this string, returning true (-1) or false (0) as appropriate.|
+|[String.Match](String.Match)|Retrieves the result of matching this string against a regular expression. Results are returned as an array of strings.|
+|[String.PadEnd](String.PadEnd)|Pads a string with a given string (repeated and/or truncated, if needed) so that the resulting string has a given length. The padding is applied from the end of this string.|
+|[String.PadStart](String.PadStart)|Pads a string with a given string (repeated and/or truncated, if needed) so that the resulting string has a given length. The padding is applied from the start of this string.|
+|[String.Replace](String.Replace)|Returns a new string with all matches of a pattern replaced by a replacement. The pattern can be a string or a regular expression.|
+|[String.Search](String.Search)|Executes a search for a match between a regular expression and this string, returning the index of the first match in the string, or 0 if no match was found.|
+|[String.Split](String.Split)|Takes a pattern and divides this string into an ordered list of substrings by searching for the pattern, puts these substrings into an array, and returns the array.|
+|[String.StartsWith](String.StartsWith)|Determines whether a string starts with the characters of this string, returning true (-1) or false (0) as appropriate.|
+|[String.TrimEnd](String.TrimEnd)|Removes whitespace from the end of this string and returns a new string, without modifying the original string.|
+|[String.TrimStart](String.TrimStart)|Removes whitespace from the beginning of this string and returns a new string, without modifying the original string.|
+
 ### Storage
 Provides access to the browser local and session storage.
 ```vb
