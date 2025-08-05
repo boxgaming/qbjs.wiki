@@ -257,7 +257,7 @@ In an effort to provide the ability for the language to grow in a scalable, modu
 
 ### 2D Graphics
 Provides extended 2D graphics functionality.
-```vb
+```qbasic
 Import G2D From "lib/graphics/2d.bas"
 ```  
 |Keyword|Description|
@@ -281,7 +281,7 @@ Import G2D From "lib/graphics/2d.bas"
 
 ### Console
 Provides access to the console output.
-```vb
+```qbasic
 Import Console From "lib/web/console.bas"
 ```  
 |Keyword|Description|
@@ -292,7 +292,7 @@ Import Console From "lib/web/console.bas"
 
 ### Dom
 Provides access to the current web page's document object model.
-```vb
+```qbasic
 Import Dom From "lib/web/dom.bas"
 ```  
 |Keyword|Description|
@@ -310,7 +310,7 @@ Import Dom From "lib/web/dom.bas"
 
 ### FileSystem
 Extended functionality for input/output related to the virtual filesystem.
-```vb
+```qbasic
 Import FS From "lib/io/fs.bas"
 ```  
 |Keyword|Description|
@@ -322,7 +322,7 @@ Import FS From "lib/io/fs.bas"
 ### String Utilities
 Provides extended common string utility methods.  
 _Available as of version 0.10.0._
-```vb
+```qbasic
 Import Storage From "lib/lang/string.bas"
 ```
 |Keyword|Description|
@@ -341,7 +341,7 @@ Import Storage From "lib/lang/string.bas"
 
 ### Storage
 Provides access to the browser local and session storage.
-```vb
+```qbasic
 Import Storage From "lib/web/storage.bas"
 ```  
 |Keyword|Description|
