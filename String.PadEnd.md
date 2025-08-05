@@ -9,7 +9,7 @@ _result$_ = **String.PadEnd** (_s$_, _targetLength%_ [,__padStr%_])
 * The optional _padStr$_ parameter contains the string to pad the current _s$_ with. If _padStr$_ is too long to stay within _targetLength%_, it will be truncated from the end. The default value is the space character.
 
 ## Example
-```basic
+```qbasic
 Import String From "lib/lang/string.bas"
 
 Print String.PadEnd("monkeys", 25, ".")
