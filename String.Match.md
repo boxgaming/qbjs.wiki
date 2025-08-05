@@ -10,7 +10,7 @@ Retrieves the result of matching this string against a [regular expression](http
 * The optional group identifier parameter, _g_, can be used when the regular expression contains a group pattern.  This can either be the group number or group name.
 
 ## Example
-```basic
+```qbasic
 Import String From "lib/lang/string.bas"
 
 Dim s As String
