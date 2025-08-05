@@ -37,7 +37,7 @@ LOCK (statement)|restricts access to portions or all of a file by other programs
 LPRINT (statement)|sends STRING data to the default LPT or USB printer.|
 LPRINT USING (statement)|sends template formatted text to the default LPT or USB printer.|
 LSET (statement)|left justifies the text in a string so that there are no leading spaces.|x|
-MID$ (statement)|redefines existing characters in a STRING.||[#149](https://github.com/boxgaming/qbjs/pull/149)
+MID$ (statement)|redefines existing characters in a STRING.<br>_Supported as of version 0.10.0_||[#149](https://github.com/boxgaming/qbjs/pull/149)
 MKD$ (function)|returns an 8 byte ASCII STRING representation of a DOUBLE numerical value.|x|[#72](https://github.com/boxgaming/qbjs/issues/72)
 MKDMBF$ (function)|returns an 8 byte Microsoft Binary Format STRING representation of a DOUBLE numerical value.|x|[#73](https://github.com/boxgaming/qbjs/issues/73)
 MKS$ (function)|returns a 4 byte ASCII STRING representation of a SINGLE numerical value.|x|[#72](https://github.com/boxgaming/qbjs/issues/72)
@@ -89,8 +89,8 @@ _BUTTONCHANGE (function)|returns -1 when a device button has been pressed and 1 
 _CLEARCOLOR (function)|returns the current transparent color of an image.||
 _CLEARCOLOR (statement)|sets a specific color index of an image to be transparent||
 _CLIP (PUT (graphics statement) graphics option)|allows placement of an image partially off of the screen.||
-_CLIPBOARDIMAGE (function)|pastes an image from the clipboard into a new QB64 image in memory.||[#76](https://github.com/boxgaming/qbjs/issues/76)
-_CLIPBOARDIMAGE (statement)|copies a valid QB64 image to the clipboard.||[#76](https://github.com/boxgaming/qbjs/issues/76)
+_CLIPBOARDIMAGE (function)|pastes an image from the clipboard into a new QB64 image in memory.<br>_Supported as of version 0.10.0_||[#76](https://github.com/boxgaming/qbjs/issues/76)
+_CLIPBOARDIMAGE (statement)|copies a valid QB64 image to the clipboard.<br>_Supported as of version 0.10.0_||[#76](https://github.com/boxgaming/qbjs/issues/76)
 _CONNECTED (function)|returns the status of a TCP/IP connection handle.||
 _CONNECTIONADDRESS$ (TCP/IP function)|returns a connected user's STRING IP address value using the handle.||
 _CONTROLCHR (statement)|OFF allows the control characters to be used as text characters. ON (default) can use them as commands.||
