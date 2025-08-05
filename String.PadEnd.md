@@ -24,5 +24,5 @@ alligators...............
 ```
 
 ## See Also
-[String.PadStart](String.Padtart)  
+[String.PadStart](String.PadStart)  
 [Javascript - String.padEnd()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/padEnd)
