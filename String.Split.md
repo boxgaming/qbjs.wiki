@@ -1,13 +1,13 @@
 Takes a pattern and divides this string into an ordered list of substrings by searching for the pattern, puts these substrings into an array, and returns the array.
 
 ## Syntax
-**String.Split** _s$_, _delimiter$_, _results$()_ [, _regex$_]
+**String.Split** _s$_, _delimiter$_, _results$()_ [, _regex%_]
 
 ## Parameters
 * The _s$_ parameter contains the string to split.
 * The _searchStr$_ indicates the search pattern for the delimiter that will be used to split the string.
 * The _results$()_ parameter is a string array that will contain the results of the split.
-* If true (non-zero) the optional _regex$_ parameter indicates that the _delimiter$_ parameter should be evaluated as a [regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions). By default, it will be treated as a plain string.
+* If true (non-zero) the optional _regex&_ parameter indicates that the _delimiter$_ parameter should be evaluated as a [regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions). By default, it will be treated as a plain string.
 
 ## Example
 ```basic
