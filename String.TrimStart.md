@@ -1,7 +1,7 @@
 Removes whitespace from the beginning of this string and returns a new string, without modifying the original string.
 
 ## Syntax
-_result_ = **String.TrimStart** (_s$_)
+_result$_ = **String.TrimStart** (_s$_)
 
 ## Parameters
 * The _s$_ parameter contains the string to trim.
