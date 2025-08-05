@@ -1,7 +1,7 @@
 Returns a new string with all matches of a pattern replaced by a replacement. The pattern can be a string or a [regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions).
 
 ## Syntax
-_result_ = **String.Replace** (_s$_, _searchStr$_, _replaceStr$_ [, _regex%_])
+_result$_ = **String.Replace** (_s$_, _searchStr$_, _replaceStr$_ [, _regex%_])
 
 ## Parameters
 * The _s$_ parameter contains the source string.
