@@ -8,7 +8,7 @@ _result_ = **String.Includes** (_s$_, _searchStr$_)
 * The _searchString$_ parameter contains the string to search for within _s$_.
 
 ## Example
-```basic
+```qbasic
 Import String From "lib/lang/string.bas"
 
 Dim s As String
