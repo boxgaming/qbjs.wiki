@@ -67,7 +67,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[LOF](https://github.com/QB64Official/qb64/wiki/LOF)|Full||
 |[Log](https://github.com/QB64Official/qb64/wiki/LOG)|Full||
 |[LTrim$](https://github.com/QB64Official/qb64/wiki/LTRIM$)|Full||
-|[Mid$](https://github.com/QB64Official/qb64/wiki/MID$)|Partial|Only the Mid$ function is supported at present|
+|[Mid$ (function)](https://github.com/QB64Official/qb64/wiki/MID$)|Full||
+|[Mid$ (statement)](https://github.com/QB64Official/qb64/wiki/MID$-(statement))|Partial|_Available as of version 0.10.0._|
 |[MkDir](https://github.com/QB64Official/qb64/wiki/MKDIR)|Full||
 |[Mki$](https://github.com/QB64Official/qb64/wiki/MKI$)|Full||
 |[Mkl$](https://github.com/QB64Official/qb64/wiki/MKL$)|Full||
@@ -139,8 +140,10 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Blue32](https://github.com/QB64Official/qb64/wiki/_BLUE32)|Full||
 |[_Capslock](https://github.com/QB64Official/qb64/wiki/_CAPSLOCK-(function))|Partial|Statement version not supported as browser security prevents changing the button state.
 |[_Ceil](https://github.com/QB64Official/qb64/wiki/_CEIL)|Full||
-|[_Clipboard$ (function)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARD$)|Full||
-|[_Clipboard$ (statement)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARD$-(statement))|Full||
+|[_Clipboard$ (function)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARD$)|Full|_Available as of version 0.10.0._|
+|[_Clipboard$ (statement)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARD$-(statement))|Full|_Available as of version 0.10.0._|
+|[_ClipboardImage (function)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARDIMAGE-(function))|Full|_Available as of version 0.10.0._|
+|[_ClipboardImage (statement)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARDIMAGE)|Full|_Available as of version 0.10.0._|
 |[_CommandCount](https://github.com/QB64Official/qb64/wiki/_COMMANDCOUNT)|Limited|Always returns 0. Included for compatibility.
 |[_Continue](https://github.com/QB64Official/qb64/wiki/_CONTINUE)|Full||
 |[_Cosh](https://github.com/QB64Official/qb64/wiki/_COSH)|Full||
@@ -169,7 +172,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_FontWidth](https://github.com/QB64Official/qb64/wiki/_FONTWIDTH)|Full||
 |[_FreeFont](https://github.com/QB64Official/qb64/wiki/_FREEFONT)|Full||
 |[_FreeImage](https://github.com/QB64Official/qb64/wiki/_FREEIMAGE)|Full||
-|[_FullScreen](https://github.com/QB64Official/qb64/wiki/_FULLSCREEN)|Partial|At present _STRETCH and _SQUAREPIXELS and _SMOOTH keywords are ignored.<br/> All calls to _FullScreen except for ``` _FullScreen _OFF ``` are equivalent to the following in QB64:<br/> ``` _FullScreen _SQUAREPIXELS _SMOOTH ```|
+|[_FullScreen](https://github.com/QB64Official/qb64/wiki/_FULLSCREEN)|Partial|At present _STRETCH and _SQUAREPIXELS keywords are ignored.|
 |[_G2D](https://github.com/QB64Official/qb64/wiki/_G2D)|Full||
 |[_G2R](https://github.com/QB64Official/qb64/wiki/_G2R)|Full||
 |[_Green](https://github.com/QB64Official/qb64/wiki/_GREEN)|Partial|Optional imageHandle parameter is not supported|
