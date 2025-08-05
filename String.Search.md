@@ -17,7 +17,10 @@ s = "The quick brown fox jumped over the lazy dog."
 Print String.Search(s, "[^\w\s']"); 'Anything not a word character, whitespace or apostrophe
 Print " "; Mid$(s, String.Search(s, "[^\w\s']"))
 ```
-
+### Output
+```
+ 45  .
+```
 ## See Also
 [String.Match](String.Match)  
 [Javascript - String.search()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/search)
