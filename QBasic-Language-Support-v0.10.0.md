@@ -14,11 +14,15 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * Functions do not require type suffix to return non-single values
 * QBJS takes advantage of [flexible typing](#flexible-typing)
 * Support for [associative arrays](#associative-arrays) (i.e. hashtable, dictionary)
-* [Inline javascript](#metacommands)
-* Support for HTML DOM manipulation, event handling and standard web dialogs
-* Support for browser local and session storage
-* Support for Import of external modules.  See [Import](https://github.com/boxgaming/qbjs/wiki/Import) / [Export](https://github.com/boxgaming/qbjs/wiki/Export).
-* Support for method pointers
+* Support for [inline Javascript](#metacommands)
+* Support for external modules.  See [Import](https://github.com/boxgaming/qbjs/wiki/Import) / [Export](https://github.com/boxgaming/qbjs/wiki/Export).
+* Standard extension modules to support:
+  * HTML DOM manipulation, event handling and standard web dialogs
+  * Browser local and session storage
+  * Extended 2D graphics functionality
+  * Extended file I/O
+  * Advanced string methods
+* Support for [method pointers](#method-pointers)
 
 ### Known Issues
 Outstanding issues and requested features are tracked here:  
