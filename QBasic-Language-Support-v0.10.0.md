@@ -17,11 +17,12 @@ Much effort has been made to allow QBJS to be as compatible as possible with app
 * Support for [inline Javascript](#metacommands)
 * Support for external modules.  See [Import](https://github.com/boxgaming/qbjs/wiki/Import) / [Export](https://github.com/boxgaming/qbjs/wiki/Export).
 * Standard extension modules to support:
-  * HTML DOM manipulation, event handling and standard web dialogs
-  * Browser local and session storage
-  * Extended 2D graphics functionality
-  * Extended file I/O
-  * Advanced string methods
+  * HTML [DOM](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#dom) manipulation, event handling and standard web dialogs
+  * Browser local and session [storage](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#storage)
+  * IDE [console](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#console) logging
+  * Extended [2D graphics](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#2d-graphics) functionality
+  * Extended [file I/O](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#filesystem)
+  * Advanced [string utilities](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#string-utilities)
 * Support for [method pointers](#method-pointers)
 
 ### Known Issues
