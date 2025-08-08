@@ -136,7 +136,7 @@ Print "Name: "; stnames("KY")
 ```
 
 ## Method Pointers
-QBJS adds the ability to define Functions and Subs as variable types.  Additionally, pointers to existing subs or functions can be referenced with the '@' operator. One of the primary use cases for this feature is to support passing "callback" methods for event-based programming.  In the example below we can define a method to handle button click events and then pass a reference to that method to register it with the Dom.Event method.
+QBJS adds the ability to define Functions and Subs as variable types.  Additionally, pointers to existing subs or functions can be referenced with the '@' operator. One of the primary use cases for this feature is to support passing "callback" methods for event-based programming.  In the example below we can define a method to handle button click events and then pass a reference to that method to register it with the Dom.Event method so that it can be called by the framework each time the button is clicked.
 ```qbasic
 Import Dom From "lib/web/dom.bas"
 
@@ -148,6 +148,49 @@ Dom.Event btn, "click", @OnButtonClick
 
 Sub OnButtonClick (event As Object)
     Print "You pushed it!"
+End Sub
+```
+Function and Sub variable types can be used for creating custom callback functions as well as enabling dynamic method assignment:
+```qbasic
+Randomize Timer
+
+' Dynamically assign a function reference and call it
+Dim fn As Function
+fn = @Emphasize
+Print fn("This is working")
+Print "---------------------------------------"
+
+' Pass a callback function to another method
+Delegate "Is this a question", @Question
+Delegate "Yes it is", @Emphasize
+Print "---------------------------------------"
+
+' Initialize a list of function references as objects
+Dim As Object funcRefs(15)
+For i = 1 To UBound(funcRefs)
+    If Rnd*2 > 1 Then
+        funcRefs(i) = @Emphasize
+    Else
+        funcRefs(i) = @Question
+    End If
+Next i
+
+For i = 1 To UBound(funcRefs)
+    fn = funcRefs(i)
+    Print i; fn("This is a function")
+Next i
+
+
+Function Emphasize (s As String)
+    Emphasize = s + "!!"
+End Function
+
+Function Question (s As String)
+    Question = s + "?"
+End Function
+
+Sub Delegate (s As String, fnCallback As Function)
+    Print fnCallback(s)
 End Sub
 ```
 
