@@ -11,7 +11,7 @@ TODO: needs full description highlighting the following:
 - Miscellaneous compatibility fixes
 
 ## IDE Updates
-Need write-up and screenshots for:
+TODO: Need write-up and screenshots for:
 - Code tabs
 - New button
 - Blackout Theme
