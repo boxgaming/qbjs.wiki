@@ -12,9 +12,18 @@ TODO: needs full description highlighting the following:
 
 ## IDE Updates
 TODO: Need write-up and screenshots for:
-- Code tabs
 - New button
+- Code tabs
+![Code Tabs](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/code-tabs-1.png)
+![Code Tabs](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/code-tabs-2.png)
+![Code Tabs](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/code-tabs-3.png)
+![Code Tabs](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/code-tabs-4.png)
+
 - Blackout Theme
+![Blackout Theme](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/blackout.png)
+
+- Javascript Tab Syntax Highlighting  
+![Blackout Theme](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/js-tab.png)
 
 # Release Notes
 
