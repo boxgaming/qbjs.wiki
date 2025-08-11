@@ -9,7 +9,7 @@ This release contains a number of important language compatibility updates which
 One of the most significant updates included in this release is support for implicit variable declaration.  It is no longer necessary to make sure that you DIM all of your variables in QBJS.  This enhancement also includes support for the QB64 Option _Explicit and Option _ExplicitArray directives.
 
 ### Integer Division Operator
-This release also now includes full support for the integer division (\) operator.  In previous releases integer division was treated identically to a normal division operator (/) and did not perform the expected rounding.
+This release also now includes full support for the integer division (\\) operator.  In previous releases integer division was treated identically to a normal division operator (/) and did not perform the expected rounding.
 
 ### More Keywords
 Support has been added for QBasic Mid$ statement as well as the QB64 Clipboard methods:
