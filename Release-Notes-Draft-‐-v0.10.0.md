@@ -24,13 +24,17 @@ Numerous other compatibility enhancements and fixes can be found in the full rel
 This release adds support for [Method Pointers](https://github.com/boxgaming/qbjs/wiki/QBasic-Language-Support-v0.10.0#method-pointers) which provides the ability to define Functions and Subs as variable types. Pointers to existing subs or functions can be referenced with the new '@' operator.  Also included in this release is a new standard [String library](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#string-utilities) containing commonly used string operations (e.g. Replace, Split) as well as advanced regular expression matching.
 
 ## IDE Updates
-TODO: Need write-up and screenshots for:
-- New button
-- Code tabs
+The QBJS IDE has also received a major update with this refresh.  A "New Project" button has been added to the toolbar to allow convenient creation of a new, blank project when one is already open.
+
+Code tabs have been added to make it easier to manage larger projects with multiple resources in the QBJS IDE.  Users can now open additional files from the virtual file system for edit in separate code tabs.  This includes syntax highlighting for a number of known text file formats:
 ![Code Tabs](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/code-tabs-1.png)
+All other text files will be loaded in a plain text editor as shown below:
 ![Code Tabs](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/code-tabs-2.png)
+Image formats will be loaded in an image preview tab:
 ![Code Tabs](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/code-tabs-3.png)
+Sound file formats will be loaded in an audio preview tab:
 ![Code Tabs](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/code-tabs-4.png)
+All other binary files will be loaded in a hex viewer tab.
 
 - Blackout Theme
 ![Blackout Theme](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/blackout.png)
