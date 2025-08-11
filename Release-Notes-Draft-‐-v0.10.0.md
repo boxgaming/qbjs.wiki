@@ -3,10 +3,10 @@ Try out the release online here: https://boxgaming.github.io/qbjs/
 # Release Highlights
 
 ## Language/Compatibility Enhancements
-This release contains a number of important language compatibility updates which should greatly enhance the compatibility of QBJS with QBasic/QB64.
+This release contains a number of important language support updates which should greatly enhance the compatibility of QBJS with QBasic/QB64.
 
 ### Implicit Variable Declaration
-One of the most significant updates included in this release is support for implicit variable declaration.  It is no longer necessary to make sure that you DIM all of your variables in QBJS.  This enhancement also includes support for the QB64 Option _Explicit and Option _ExplicitArray directives.
+One of the most significant updates included in this release is support for implicit variable declaration.  It is no longer necessary to make sure that you DIM all of your variables in QBJS.  This enhancement also includes support for the QB64 _Option \_Explicit_ and _Option \_ExplicitArray_ directives.
 
 ### Integer Division Operator
 This release also now includes full support for the integer division (\\) operator.  In previous releases integer division was treated identically to a normal division operator (/) and did not perform the expected rounding.
@@ -21,10 +21,10 @@ Support has been added for QBasic Mid$ statement as well as the QB64 Clipboard m
 Numerous other compatibility enhancements and fixes can be found in the full release notes below.
 
 ## New Language Features
-This release adds support for [Method Pointers](https://github.com/boxgaming/qbjs/wiki/QBasic-Language-Support-v0.10.0#method-pointers) which provides the ability to define Functions and Subs as variable types. Pointers to existing subs or functions can be referenced with the new '@' operator.  Also included in this release is a new standard [String library](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#string-utilities) containing commonly used string operations (e.g. Replace, Split) as well as advanced regular expression matching.
+This release adds support for [Method Pointers](https://github.com/boxgaming/qbjs/wiki/QBasic-Language-Support-v0.10.0#method-pointers) which provide the ability to define Functions and Subs as variable types. Pointers to existing subs or functions can be referenced with the new '@' operator.  Also included is a new standard [String library](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#string-utilities) containing commonly used string operations (e.g. Replace, Split) as well as advanced regular expression matching.
 
 ## IDE Updates
-The QBJS IDE has also received a major update with this refresh.  A "New Project" button has been added to the toolbar to allow convenient creation of a new, blank project when one is already open.
+The QBJS IDE has also received a major refresh with this update.  A "New Project" button has been added to the toolbar to allow convenient creation of a new, blank project when one is already open.
 
 Code tabs have been added to make it easier to manage larger projects with multiple resources in the QBJS IDE.  Users can now open additional files from the virtual file system for edit in separate code tabs.  This includes syntax highlighting for a number of known text file formats:
 ![Code Tabs](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/code-tabs-1.png)
@@ -36,10 +36,12 @@ Sound file formats will be loaded in an audio preview tab:
 ![Code Tabs](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/code-tabs-4.png)
 All other binary files will be loaded in a hex viewer tab.
 
-- Blackout Theme
+## New Theme
+A new theme named _Blackout_ has been added for those who like a very dark look but retains the same font and feel as the original QBasic IDE.
 ![Blackout Theme](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/blackout.png)
 
-- Javascript Tab Syntax Highlighting  
+## Javascript Tab Syntax Highlighting
+Syntax highlighting has been enabled for the Javascript tab in the console to aid in readability of the generated Javascript for troubleshooting:  
 ![Blackout Theme](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/js-tab.png)
 
 # Release Notes
