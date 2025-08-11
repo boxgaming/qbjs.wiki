@@ -52,7 +52,7 @@ Syntax highlighting has been enabled for the Javascript tab in the console to ai
   - Fixes for method-level SHARED variable declarations. 
 - Variables declared in the main module are effectively "Shared" whether they are defined as such or not. (#158)
 - Added support for method-level CONSTs
-- Full support for integer divison (\) operator (#147)
+- Full support for integer divison (\\) operator (#147)
 - Implement Mid$ statement
 - Implement QB64 Clipboard functions (#76)
   - Implements _Clipboard$ (statement and function)
