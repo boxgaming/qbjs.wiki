@@ -3,12 +3,25 @@ Try out the release online here: https://boxgaming.github.io/qbjs/
 # Release Highlights
 
 ## Language/Compatibility Enhancements
-TODO: needs full description highlighting the following:
-- Implicit variable declaration
-- Integer division operator
-- Additional Keyword Support
-  - Clipboard, ClipboardImage, Mid$ statement
-- Miscellaneous compatibility fixes
+This release contains a number of important language compatibility updates which should greatly enhance the compatibility of QBJS with QBasic/QB64.
+
+### Implicit Variable Declaration
+One of the most significant updates included in this release is support for implicit variable declaration.  It is no longer necessary to make sure that you DIM all of your variables in QBJS.  This enhancement also includes support for the QB64 Option _Explicit and Option _ExplicitArray directives.
+
+### Integer Division Operator
+This release also now includes full support for the integer division (\) operator.  In previous releases integer division was treated identically to a normal division operator (/) and did not perform the expected rounding.
+
+### More Keywords
+Support has been added for QBasic Mid$ statement as well as the QB64 Clipboard methods:
+- _Clipboard (statement)
+- _Clipboard (function)
+- _ClipboardImage (statement)
+- _ClipboardImage (function)
+
+Numerous other compatibility enhancements and fixes can be found in the full release notes below.
+
+## New Language Features
+This release adds support for [Method Pointers](https://github.com/boxgaming/qbjs/wiki/QBasic-Language-Support-v0.10.0#method-pointers) which provides the ability to define Functions and Subs as variable types. Pointers to existing subs or functions can be referenced with the new '@' operator.  Also included in this release is a new standard [String library](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#string-utilities) containing commonly used string operations (e.g. Replace, Split) as well as advanced regular expression matching.
 
 ## IDE Updates
 TODO: Need write-up and screenshots for:
