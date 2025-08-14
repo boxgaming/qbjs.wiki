@@ -42,7 +42,7 @@ A new theme named _Blackout_ has been added for those who like a very dark look 
 
 ## Javascript Tab Syntax Highlighting
 Syntax highlighting has been enabled for the Javascript tab in the console to aid in readability of the generated Javascript for troubleshooting:  
-![Blackout Theme](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/js-tab.png)
+![Javascript Syntax Highlighting](https://raw.githubusercontent.com/boxgaming/qbjs/refs/heads/main/samples/screenshots/0.10.0/js-tab.png)
 
 # Release Notes
 
