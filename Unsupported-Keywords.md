@@ -6,7 +6,7 @@ and separate forks were created. For convenience, a compatibility list is also b
 
 * [QBasic 4.5](#qbasic-45)
 * [QB64 Core](#qb64-core)
-* [QB64 Phoenix](#qb64-phoenix-edition)
+* [_QB64 Phoenix Edition_](#qb64-phoenix-edition)
 
 ## QBasic 4.5
 
@@ -14,13 +14,13 @@ Keyword|Summary|Issue&nbsp;#
 -------|-------|-------
 ACCESS (file statement)|sets the read and write access of a file when opened.|
 ALIAS (QB64 DECLARE LIBRARY statement)|denotes the actual name of an imported FUNCTION or SUB procedure.|
-ANY|Not implemented in QB64.|
+_ANY_|_Not implemented in QB64._|
 BLOAD (statement)|transfers the contents of a BINARY BSAVE file to a specific Arrays.|
 BSAVE (statement)|transfers the contents of an Arrays to a specified size BINARY file.|
 BYVAL (statement)|assigns a numerical variable value by its value, not the name.|
 CALL ABSOLUTE (statement)|is used to access computer interrupt registers.|
-CALLS (non-BASIC call statement)|Not implemented in QB64.|
-CDECL (DECLARE (non-BASIC statement))|Not implemented in QB64.|
+_CALLS (non-BASIC call statement)_|_Not implemented in QB64._|
+_CDECL (DECLARE (non-BASIC statement))_|_Not implemented in QB64._|
 CHAIN (statement)|sends a program to another specified program module or compiled program.|
 CLEAR (statement)|sets all variable and array values to zero number values or empty STRINGs.|
 COMMON (statement)|sets a variable name as shared by CHAINed program modules.|
@@ -28,12 +28,12 @@ CVD (function)|returns the DOUBLE numerical value of an 8 byte MKD$ STRING.|[#72
 CVDMBF (function)|returns the DOUBLE numerical value of a MKDMBF$ STRING.|[#73](https://github.com/boxgaming/qbjs/issues/73)
 CVS (function)|returns the SINGLE numerical value of a 4 byte MKS$ STRING.|[#72](https://github.com/boxgaming/qbjs/issues/72)
 CVSMBF (function)|returns the SINGLE numerical value of a MKSMBF$ STRING.|[#73](https://github.com/boxgaming/qbjs/issues/73)
-DATE$ (statement)|sets the date of the Operating System using a mm-dd-yyyy STRING format. (Not implemented in QB64)|
+_DATE$ (statement)_|_sets the date of the Operating System using a mm-dd-yyyy STRING format. (Not implemented in QB64)_|
 DECLARE (BASIC statement)|declares a SUB or FUNCTION procedure at the start of a program. Not required in QB64.|
-DECLARE (non-BASIC statement)|declares non-basic SUB or FUNCTION procedures. Not implemented in QB64.|
+_DECLARE (non-BASIC statement)_|_declares non-basic SUB or FUNCTION procedures. Not implemented in QB64._|
 DECLARE LIBRARY|declares a C++, SDL or Operating System SUB or FUNCTION to be used.|
 DECLARE DYNAMIC LIBRARY|declares DYNAMIC, CUSTOMTYPE or STATIC library(DLL) SUB or FUNCTION.|
-DEF FN|Not implemented in QB64.|
+_DEF FN_|_Not implemented in QB64._|
 DEF SEG (statement)|defines a segment in memory to be accessed by a memory procedure.|
 DEFDBL (statement)|defines a set of undefined variable name starting letters as DOUBLE type numerical values.|
 DEFINT (statement)|defines a set of undefined variable name starting letters as INTEGER type numerical values.|
@@ -41,16 +41,16 @@ DEFLNG (statement)|defines a set of undefined variable name starting letters as 
 DEFSNG (statement)|defines a set of undefined variable name starting letters as SINGLE type numerical values.|
 DEFSTR (statement)|defines a set of undefined variable name starting letters as STRING type values.|
 $DYNAMIC (Metacommand)|used at the start of a program to set all program arrays as changeable in size using REDIM.|
-END DEF|Not implemented in QB64.|
+_END DEF_|_Not implemented in QB64._|
 EQV (logic operator)|is used to compare two numerical values bitwise.|
-ERDEV (function)|returns an error code from the last device to create an error. (Not implemented in QB64)|
-ERDEV$ (function)|returns the 8 character name of the last device to declare an error as a STRING. (Not implemented in QB64)|
+_ERDEV (function)_|_returns an error code from the last device to create an error. (Not implemented in QB64)_|
+_ERDEV$ (function)_|_returns the 8 character name of the last device to declare an error as a STRING. (Not implemented in QB64)_|
 ERASE (statement)|clears the values from $STATIC arrays and completely removes $DYNAMIC arrays.|
 ERL (error function)|returns the closest line number before an error occurred if line numbers are used.|
 ERR (function)|returns the ERROR Codes when a program error occurs.|
-EXIT DEF|Not implemented in QB64.|
+_EXIT DEF_|_Not implemented in QB64._|
 FIELD (statement)|defines the variable sizes to be written or read from a file.|[#59](https://github.com/boxgaming/qbjs/issues/59)
-FRE (function)|returns the number of bytes of Memory available to running programs. (Not implemented in QB64)|
+_FRE (function)_|_returns the number of bytes of Memory available to running programs. (Not implemented in QB64)_|
 FREE (QB64 TIMER statement)|frees a numbered TIMER event in QB64.|
 GET (TCP/IP statement)|reads a connection port to return a value.|
 GET (graphics statement)|maps an area the current SCREEN video information and places it in an INTEGER arrays.|
@@ -62,8 +62,8 @@ $INCLUDE (Metacommand)|designates a text code library file to include with the p
 INPUT$ (function)|returns a designated number of STRING bytes from the keyboard entry or a file number.|
 INTERRUPT (statement)|is used to access computer interrupt registers.|
 INTERRUPTX (statement)|is used to access computer interrupt registers.|
-IOCTL (statement)|Not implemented in QB64.|
-IOCTL$ (function)|Not implemented in QB64.|
+_IOCTL (statement)_|_Not implemented in QB64._|
+_IOCTL$ (function)_|_Not implemented in QB64._|
 KEY n (statement)|used with ON KEY(n) events to assign a "softkey" string to a key or create a user defined key.|
 KEY(n) (statement)|used with ON KEY(n) events to assign, enable, disable or suspend event trapping.|
 KEY LIST (statement)|lists the 12 Function key soft key string assignments going down left side of screen.|
@@ -81,11 +81,11 @@ OFF (event statement)|turns off all ON event checking.|
 ON COM(n) (statement)|sets up a COM port event procedure call.|
 ON ERROR (statement)|sets up and activates an error event checking procedure call. Use to avoid program errors.|
 ON KEY(n) (statement)|sets up a keyboard key entry event procedure.|
-ON PEN (statement)|sets up a pen event procedure call. (Not implemented in QB64)|
-ON PLAY(n) (statement)|sets up a PLAY event procedure call. (Not implemented in QB64)|
+_ON PEN (statement)_|_sets up a pen event procedure call. (Not implemented in QB64)_|
+_ON PLAY(n) (statement)_|_sets up a PLAY event procedure call. (Not implemented in QB64)_|
 ON STRIG(n) (statement)|sets up a joystick button event procedure call.|
 ON TIMER(n) (statement)|sets up a timed event procedure call.|
-ON UEVENT (statement)|Not implemented in QB64.|
+_ON UEVENT (statement)_|_Not implemented in QB64._|
 ON...GOSUB (statement)|sets up a numerical event procedure call.|
 ON...GOTO (statement)|sets up a numerical event procedure call.|
 OPEN COM (statement)|opens a serial communication port for access at a certain speed and mode.|
@@ -94,10 +94,10 @@ OUT (statement)|writes numerical data to a specified register port.|
 PALETTE (statement)|sets the Red, Green and Blue color attribute intensities using a RGB multiplier calculation.|
 PALETTE USING (statement)|sets the color intensity settings using a designated arrays.|
 PEEK (function)|returns a numerical value from a specified segment address in memory.|
-PEN (function)|returns requested information about the lightpen device used. (Not implemented in QB64)|
-PEN (statement)|enables/disables or suspends event trapping of a lightpen device. (Not implemented in QB64)|
+_PEN (function)_|_returns requested information about the lightpen device used. (Not implemented in QB64)_|
+_PEN (statement)_|_enables/disables or suspends event trapping of a lightpen device. (Not implemented in QB64)_|
 PCOPY (statement)|swaps two designated memory page images when page swapping is enabled in the SCREEN statement.|
-PLAY(n) (function)|returns the number of notes currently in the background music queue. (Not implemented in QB64)|
+_PLAY(n) (function)_|_returns the number of notes currently in the background music queue. (Not implemented in QB64)_|
 PMAP (function)|returns the physical or WINDOW view graphic coordinates.|
 POKE (statement)|writes a numerical value to a specified segment address in memory.|
 PRINT USING (statement)|prints a template formatted STRING to the SCREEN.|[#107](https://github.com/boxgaming/qbjs/issues/107)
@@ -111,28 +111,28 @@ RETURN (statement)|returns the program to the code immediately following a GOSUB
 RSET (statement)|right justifies a string value so that any end spaces are moved to the beginning.|
 RUN (statement)|clears and restarts the program currently in memory or executes another specified program.|
 SADD (function)|returns the address of a STRING variable as an offset from the current data segment.|
-SETMEM (function)|sets the memory to use. (Not implemented in QB64)|
+_SETMEM (function)_|_sets the memory to use. (Not implemented in QB64)_|
 SHELL (statement)|sends STRING commands to the command line. SHELL calls will not affect the current path.|
 SHELL (function)|executes an external command or calls another program. Returns codes sent by END or SYSTEM.|
-SIGNAL (OS 2 event)|Not implemented in QB64.|
+_SIGNAL (OS 2 event)_|_Not implemented in QB64._|
 SPC (function)|moves the text cursor a number of spaces on the SCREEN.|
 STICK (function)|returns the present joystick position.|
 STOP (statement)|stops a program when troubleshooting or stops an ON event.|
 STRIG (function)|returns the joystick button press values when read.|
 STRIG(n) (statement)|controls event trapping for a particular joystick or game pad device button.
 TAB (function)|moves a designated number of columns on the SCREEN.|
-TIME$ (statement)|Not implemented in QB64.|
-TRON|Not implemented in QB64.|
-TROFF|Not implemented in QB64.|
+_TIME$ (statement)_|_Not implemented in QB64._|
+_TRON_|_Not implemented in QB64._|
+_TROFF_|Not implemented in QB64.|
 UNLOCK (statement)|unlocks a designated file or portions of it.|
-UEVENT (statement)|Not implemented in QB64.|
+_UEVENT (statement)_|_Not implemented in QB64._|
 VARPTR (function)|returns the segment pointer address in memory.|
 VARSEG (function)|returns the segment address of a value in memory.|
 VIEW (graphics statement)|sets up a graphic view port area of the SCREEN.|[#63](https://github.com/boxgaming/qbjs/issues/63)
 VIEW PRINT (statement)|sets up a text viewport area of the SCREEN.|
 WAIT (statement)|waits until a vertical retrace is started or a SCREEN draw ends.|
 WIDTH (statement)|sets the text column and row sizes in several SCREEN modes.|
-WIDTH LPRINT|Not implemented in QB64.|
+_WIDTH LPRINT_|_Not implemented in QB64._|
 
 
 ## QB64 Core
@@ -270,7 +270,7 @@ the only known fork with ongoing, active development.  While full compatibility 
 a stated goal of the QBJS project, for convenience, additions to the QB64 Core are being tracked here.  In many cases
 corresponding functionality has already been implemented in QBJS via the [QBJS standard libraries](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#qbjs-standard-modules).  However,
 for certain compelling use cases, keywords compatible with Phoenix Edition may be added.  (For example, the boolean
-operators _AndAlso and _OrElse, borrowed from Visual Basic will be included in QBJS version 0.11.0.)
+operators _AndAlso and _OrElse, borrowed from Visual Basic, will be included in QBJS version 0.11.0.)
 Keyword|Summary|Issue&nbsp;#
 -------|-------|-------
 $EMBED|used to embed any designated file (e.g. images, sounds, fonts and all other file types) into the compiled EXE file.
@@ -279,7 +279,7 @@ $UNSTABLE|exists as a way to allow usage of new language features before they ar
 $FORMAT|controls the code formatting behavior of the IDE and the -y command line switch (formatting mode).
 $USELIBRARY|used to include a library from the QB64-PE Libraries Pack add-on.
 _ADLER32|returns the Adler-32 checksum of any arbitrary string.
-_ANDALSO|a boolean logical operator that performs short-circuiting logical conjunction on two expressions.
+_ANDALSO|a boolean logical operator that performs short-circuiting logical conjunction on two expressions.|[#187](https://github.com/boxgaming/qbjs/issues/187)
 _BASE64ENCODE$|encodes a string containing binary or textual data into Base64 format.
 _BASE64DECODE$|decodes a Base64-encoded string back to its original binary or textual representation.
 _BRIGHTNESS32|returns the brightness value (HSB colorspace) of a given 32-bit ARGB color.
@@ -312,10 +312,10 @@ _MESSAGEBOX (function)|displays a message dialog box, which presents a message a
 _MIN|returns the lesser of two given numeric values.
 _MOUSEHIDDEN|returns a boolean value according to the current mouse cursor state (hidden or visible).
 _MIDISOUNDBANK|enables _SNDOPEN to use an external FM Bank or SoundFont when playing MIDI files.
-_NEGATE|a boolean logical operator that will change a false statement to a true one and vice-versa.
+_NEGATE|a boolean logical operator that will change a false statement to a true one and vice-versa.|[#187](https://github.com/boxgaming/qbjs/issues/187)
 _NOTIFYPOPUP|shows a system notification.
 _OPENFILEDIALOG$|displays a standard dialog box that prompts the user to open a file.
-_ORELSE|a boolean logical operator that performs short-circuiting inclusive logical disjunction on two expressions.
+_ORELSE|a boolean logical operator that performs short-circuiting inclusive logical disjunction on two expressions.|[#187](https://github.com/boxgaming/qbjs/issues/187)
 _READFILE$|returns the complete contents of a file in a single string, but without the usual overhead.
 _RETAIN|preserves the current contents of dynamic arrays, when resizing or changing indices.
 _ROR|rotates the bits of a numerical value to the right.
