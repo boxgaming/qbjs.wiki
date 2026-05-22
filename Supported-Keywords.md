@@ -63,12 +63,12 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Line Input](https://github.com/QB64Official/qb64/wiki/LINE-INPUT)|Full||
 |[Line Input (file statement)](https://github.com/QB64Official/qb64/wiki/LINE-INPUT-(file-statement))|Full||
 |[Loc](https://github.com/QB64Official/qb64/wiki/LOC)|Partial|Returns the present file byte position. No COM usage is supported.
-|[Locate](https://github.com/QB64Official/qb64/wiki/LOCATE)|Partial|Only monotype font 16 supported at present|
+|[Locate](https://github.com/QB64Official/qb64/wiki/LOCATE)|Full||
 |[LOF](https://github.com/QB64Official/qb64/wiki/LOF)|Full||
 |[Log](https://github.com/QB64Official/qb64/wiki/LOG)|Full||
 |[LTrim$](https://github.com/QB64Official/qb64/wiki/LTRIM$)|Full||
 |[Mid$ (function)](https://github.com/QB64Official/qb64/wiki/MID$)|Full||
-|[Mid$ (statement)](https://github.com/QB64Official/qb64/wiki/MID$-(statement))|Partial|_Available as of version 0.10.0._|
+|[Mid$ (statement)](https://github.com/QB64Official/qb64/wiki/MID$-(statement))|Full||
 |[MkDir](https://github.com/QB64Official/qb64/wiki/MKDIR)|Full||
 |[Mki$](https://github.com/QB64Official/qb64/wiki/MKI$)|Full||
 |[Mkl$](https://github.com/QB64Official/qb64/wiki/MKL$)|Full||
@@ -140,10 +140,10 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Blue32](https://github.com/QB64Official/qb64/wiki/_BLUE32)|Full||
 |[_Capslock](https://github.com/QB64Official/qb64/wiki/_CAPSLOCK-(function))|Partial|Statement version not supported as browser security prevents changing the button state.
 |[_Ceil](https://github.com/QB64Official/qb64/wiki/_CEIL)|Full||
-|[_Clipboard$ (function)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARD$)|Full|_Available as of version 0.10.0._|
-|[_Clipboard$ (statement)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARD$-(statement))|Full|_Available as of version 0.10.0._|
-|[_ClipboardImage (function)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARDIMAGE-(function))|Full|_Available as of version 0.10.0._|
-|[_ClipboardImage (statement)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARDIMAGE)|Full|_Available as of version 0.10.0._|
+|[_Clipboard$ (function)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARD$)|Full||
+|[_Clipboard$ (statement)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARD$-(statement))|Full||
+|[_ClipboardImage (function)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARDIMAGE-(function))|Full||
+|[_ClipboardImage (statement)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARDIMAGE)|Full||
 |[_CommandCount](https://github.com/QB64Official/qb64/wiki/_COMMANDCOUNT)|Limited|Always returns 0. Included for compatibility.
 |[_Continue](https://github.com/QB64Official/qb64/wiki/_CONTINUE)|Full||
 |[_Cosh](https://github.com/QB64Official/qb64/wiki/_COSH)|Full||
@@ -321,7 +321,6 @@ Import FS From "lib/io/fs.bas"
 
 ### String Utilities
 Provides extended common string utility methods.  
-_Available as of version 0.10.0._
 ```qbasic
 Import Storage From "lib/lang/string.bas"
 ```
