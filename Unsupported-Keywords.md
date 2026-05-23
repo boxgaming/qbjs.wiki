@@ -333,7 +333,7 @@ _ULINESPACING|returns the vertical line spacing (distance between two consecutiv
 _UPRINTWIDTH|returns the width in pixels of the text string specified.
 _UPRINTSTRING|prints ASCII / UNICODE text strings using graphic column and row coordinate positions.
 _WAVE|defines the waveform shape for a specified audio channel when used with SOUND or PLAY.
-_WRITEFILE|writes a string into a new file, overwriting an existing file of the same name.
+_WRITEFILE|writes a string into a new file, overwriting an existing file of the same name.|
 
 In addition to the keywords above the Phoenix Edition has also added the following large list of predefined constants:  
 https://qb64phoenix.com/qb64wiki/index.php/Constants
