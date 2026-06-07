@@ -15,6 +15,7 @@ Keyword|Summary|Issue&nbsp;#
 ACCESS (file statement)|sets the read and write access of a file when opened.|
 ALIAS (QB64 DECLARE LIBRARY statement)|denotes the actual name of an imported FUNCTION or SUB procedure.|
 _ANY_|_Not implemented in QB64._|
+ASC (statement)|Change a character at any position of a predefined STRING|
 BLOAD (statement)|transfers the contents of a BINARY BSAVE file to a specific Arrays.|
 BSAVE (statement)|transfers the contents of an Arrays to a specified size BINARY file.|
 BYVAL (statement)|assigns a numerical variable value by its value, not the name.|
