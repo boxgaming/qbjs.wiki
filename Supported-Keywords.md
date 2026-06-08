@@ -20,7 +20,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[CLng](https://github.com/QB64Official/qb64/wiki/CLNG)|Full||
 |[Close](https://github.com/QB64Official/qb64/wiki/CLOSE)|Full||
 |[Cls](https://github.com/QB64Official/qb64/wiki/CLS)|Partial|No support for optional method parameter. Entire screen will be cleared regardless of selected method.|
-|[CSng](https://github.com/QB64Official/qb64/wiki/CSNG)|Full||
+|[CSng](https://github.com/QB64Official/qb64/wiki/CSNG)|Limited|This method only returns the original value with no transformation.|
 |[Color](https://github.com/QB64Official/qb64/wiki/COLOR)|Partial|RGB colors only supported when created with one of the supported RGB functions. <br/>Legacy 256 color table supported regardless of screen mode.|
 |[Command$](https://github.com/QB64Official/qb64/wiki/COMMAND$)|Limited|Always returns an empty string|
 |[Cos](https://github.com/QB64Official/qb64/wiki/COS)|Full||
@@ -38,7 +38,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Environ$](https://github.com/QB64Official/qb64/wiki/ENVIRON$)|Limited|Always returns empty string "". Included for compatibility
 |[EOF](https://github.com/QB64Official/qb64/wiki/EOF)|Full||
 |[Error](https://github.com/QB64Official/qb64/wiki/ERROR)|Partial|Calling this method will trigger an error and halt execution. Unlike the QB/QB64 implementation, errors will be reported as "Unhandled Error #{errorNumber}" regardless of the error number passed to the method.
-|[Exit](https://github.com/QB64Official/qb64/wiki/EXIT)|Full||
+|[Exit](https://github.com/QB64Official/qb64/wiki/EXIT)|Partial|Support for Exit Select and Exit Case will be added in release 0.11.0|
 |[Exp](https://github.com/QB64Official/qb64/wiki/EXP)|Full||
 |[Files](https://github.com/QB64Official/qb64/wiki/FILES)|Full||
 |[Fix](https://github.com/QB64Official/qb64/wiki/FIX)|Full||
@@ -95,7 +95,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Screen](https://github.com/QB64Official/qb64/wiki/SCREEN)|Partial|Optional active_page and visual_page parameters are not supported.|
 |[Shared](https://github.com/QB64Official/qb64/wiki/SHARED)|Partial|Declaration of shared variables in the main module when used in combination with DIM is supported.  Declaring shared variables inside SUBs or FUNCTIONs (without DIM) is supported for syntax compatibility. However, because implicit variable declaration is not yet supported, shared variables must be declared in the main module.
 |[Seek](https://github.com/QB64Official/qb64/wiki/SEEK)|Full||
-|[Select Case](https://github.com/QB64Official/qb64/wiki/SELECT_CASE)|Partial|No support currently for "SELECT EVERYCASE" or "CASE [lowerValue] TO [upperValue]|
+|[Select Case](https://github.com/QB64Official/qb64/wiki/SELECT_CASE)|Partial|No support currently for "SELECT EVERYCASE" or "CASE [lowerValue] TO [upperValue]. Support for these will be added in release 0.11.0.|
 |[Sound](https://github.com/QB64Official/qb64/wiki/SOUND)|Full|In addition to the required frequency and duration parameters, the following option parameters are also available:<br>  ```SOUND frequency, duration, shape, decay, gain```<br>shape - the sound waveform to use. Valid options are: "square", "sine", "sawtooth", and "triangle"<br>decay - the rate at which the sound fades to silence. Valid values are in the range 0.0-1.0.<br>gain - |
 |[Space$](https://github.com/QB64Official/qb64/wiki/SPACE)|Full||
 |[Static](https://github.com/QB64Official/qb64/wiki/STATIC)|Partial|Static variable declarations within SUBs and FUNCTIONs are supported. At present using the STATIC keyword after a function or sub definition to force all variables to be static is not supported.
@@ -113,7 +113,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Timer](https://github.com/QB64Official/qb64/wiki/TIMER)|Partial|Not currently supporting the optional accuracy parameter.|
 |[UBound](https://github.com/QB64Official/qb64/wiki/UBOUND)|Full||
 |[UCase$](https://github.com/QB64Official/qb64/wiki/UCASE$)|Full||
-|[Val](https://github.com/QB64Official/qb64/wiki/VAL)|Full||
+|[Val](https://github.com/QB64Official/qb64/wiki/VAL)|Partial|Optional second type parameter is ignored|
 |[VarPtr$](https://github.com/QB64Official/qb64/wiki/VARPTR$)|Full||
 |[While...WEnd](https://github.com/QB64Official/qb64/wiki/WHILE...WEND)|Full||
 |[Window](https://github.com/QB64Official/qb64/wiki/WINDOW)|Full||
