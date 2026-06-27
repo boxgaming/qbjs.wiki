@@ -337,4 +337,5 @@ _WAVE|defines the waveform shape for a specified audio channel when used with SO
 _WRITEFILE|writes a string into a new file, overwriting an existing file of the same name.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include|
 
 In addition to the keywords above the Phoenix Edition has also added the following large list of predefined constants:  
-https://qb64phoenix.com/qb64wiki/index.php/Constants
+https://qb64phoenix.com/qb64wiki/index.php/Constants  
+_Support will be added via $Include - [#195](https://github.com/boxgaming/qbjs/issues/195)_
