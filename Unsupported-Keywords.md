@@ -286,7 +286,7 @@ _BASE64DECODE$|decodes a Base64-encoded string back to its original binary or te
 _BRIGHTNESS32|returns the brightness value (HSB colorspace) of a given 32-bit ARGB color.
 _CAST|performs a C-like cast of a numerical value to a specified numerical type.
 _CLAMP|forces the given numeric value into a specific range, returning either the given value as is, or the closest boundary if the range is exceeded.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_COLORCHOOSERDIALOG|displays a standard color picker dialog box.
+_COLORCHOOSERDIALOG|displays a standard color picker dialog box.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include
 _COMPILEDATE$|returns the date when a program was compiled.
 _COMPILETIME$|returns the time in the day when a program was compiled.
 _COMPILERVERSION$|returns the QB64-PE compiler version used to compile a program.
@@ -306,15 +306,15 @@ _LOGINFO|writes a log message at the Information level.|[#195](https://github.co
 _LOGMINLEVEL|returns the current minimum logging level that is being output.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _LOGTRACE|statement writes a log message at the Trace level.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _LOGWARN|writes a log message at the Warning level.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_MAX|returns the greater of two given numeric values.
+_MAX|returns the greater of two given numeric values.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include
 _MD5$|returns the MD5 hash value of any arbitrary string.
 _MESSAGEBOX (statement)|displays a message dialog box.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _MESSAGEBOX (function)|displays a message dialog box, which presents a message and returns the button ID clicked by the user.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _MIN|returns the lesser of two given numeric values.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_MOUSEHIDDEN|returns a boolean value according to the current mouse cursor state (hidden or visible).
+_MOUSEHIDDEN|returns a boolean value according to the current mouse cursor state (hidden or visible).|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include
 _MIDISOUNDBANK|enables _SNDOPEN to use an external FM Bank or SoundFont when playing MIDI files.
 _NEGATE|a boolean logical operator that will change a false statement to a true one and vice-versa.|[#187](https://github.com/boxgaming/qbjs/issues/187)
-_NOTIFYPOPUP|shows a system notification.
+_NOTIFYPOPUP|shows a system notification.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include
 _OPENFILEDIALOG$|displays a standard dialog box that prompts the user to open a file.
 _ORELSE|a boolean logical operator that performs short-circuiting inclusive logical disjunction on two expressions.|[#187](https://github.com/boxgaming/qbjs/issues/187)
 _READFILE$|returns the complete contents of a file in a single string, but without the usual overhead.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
@@ -334,7 +334,7 @@ _ULINESPACING|returns the vertical line spacing (distance between two consecutiv
 _UPRINTWIDTH|returns the width in pixels of the text string specified.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _UPRINTSTRING|prints ASCII / UNICODE text strings using graphic column and row coordinate positions.
 _WAVE|defines the waveform shape for a specified audio channel when used with SOUND or PLAY.
-_WRITEFILE|writes a string into a new file, overwriting an existing file of the same name.|
+_WRITEFILE|writes a string into a new file, overwriting an existing file of the same name.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include|
 
 In addition to the keywords above the Phoenix Edition has also added the following large list of predefined constants:  
 https://qb64phoenix.com/qb64wiki/index.php/Constants
