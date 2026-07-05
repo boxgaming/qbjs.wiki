@@ -10,7 +10,7 @@ Upload a file to the virtual file system.
 
 ## Examples
 _Example 1:_ Upload a file to the current directory. Only allow image files and PDFs.
-```vb
+```qbasic
 Import FS From "lib/io/fs.bas"
 
 Print "Starting upload..."
