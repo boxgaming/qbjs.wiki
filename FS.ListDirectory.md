@@ -13,7 +13,7 @@ _contents_ = **FS.ListDirectory** (_dirPath$_[, _listMode&_])
 
 ## Examples
 _Example 1:_ Display the contents of the current directory.
-```vb
+```qbasic
 Import FS From "lib/io/fs.bas"
 
 ReDim contents(0) As String
@@ -29,7 +29,7 @@ For i = 1 To UBound(contents)
 Next i
 ```
 _Example 2:_ Display the file contents of the specified directory.
-```vb
+```qbasic
 Import FS From "lib/io/fs.bas"
 
 ReDim contents(0) As String
