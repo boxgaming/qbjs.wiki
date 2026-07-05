@@ -20,7 +20,7 @@ filename = FS.GetFilename(filepath)
 
 Print filename
 ```
-Result:
+### Output
 ```
 parser.bas
 ```
