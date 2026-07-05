@@ -20,7 +20,7 @@ parentpath = FS.GetParentPath(filepath)
 
 Print parentPath
 ```
-Result:
+### Output
 ```
 /utils/tools/test
 ```
