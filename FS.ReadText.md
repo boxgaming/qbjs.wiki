@@ -19,4 +19,4 @@ Print content
 ```
 
 ## See Also
-[FS.WriteFile](FS.WriteFile)
+[FS.WriteText](FS.WriteText)
