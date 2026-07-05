@@ -313,11 +313,15 @@ Extended functionality for input/output related to the virtual filesystem.
 ```qbasic
 Import FS From "lib/io/fs.bas"
 ```  
-|Keyword|Description|
-|-------|-----------|
+|Keyword|Description|Availability|
+|-------|-----------|------------|
 |[FS.DownloadFile](FS.DownloadFile)|Downloads a file from the virtual file system.|
+|[FS.GetFilename](FS.GetFilename)|Returns the filename portion of a file path.|_0.11.0_
+|[FS.GetParentPath](FS.GetParentPath)|Returns the parent directory portion of a file path.|_0.11.0_
 |[FS.ListDirectory](FS.ListDirectory)|Lists the contents of a directory in the virtual file system.|
+|[FS.ReadText](FS.ReadText)|Returns the full contents of a text file as a string.|_0.11.0_
 |[FS.UploadFile](FS.UploadFile)|Upload a file to the virtual file system.|
+|[FS.WriteText](FS.WriteText)|Writes a string of text to a given file.|_0.11.0_
 
 ### String Utilities
 Provides extended common string utility methods.  
