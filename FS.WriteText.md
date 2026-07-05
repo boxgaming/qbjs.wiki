@@ -20,4 +20,4 @@ FS.WriteText "test.txt", content
 ```
 
 ## See Also
-[FS.ReadFile](FS.ReadFile)
+[FS.ReadText](FS.ReadText)
