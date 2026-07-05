@@ -328,9 +328,10 @@ Provides extended common string utility methods.
 ```qbasic
 Import Storage From "lib/lang/string.bas"
 ```
-|Keyword|Description|
-|-------|-----------|
+|Keyword|Description|Availibility|
+|-------|-----------|------------|
 |[String.EndsWith](String.EndsWith)|Determines whether a string ends with the characters of this string, returning true (-1) or false (0) as appropriate.|
+|[String.FormatUsing](String.FormatUsing)|Formats a string using the same format pattern as the PRINT USING keyword.|_0.11.0_
 |[String.Includes](String.Includes)|Performs a case-sensitive search to determine whether a given string may be found within this string, returning true (-1) or false (0) as appropriate.|
 |[String.Match](String.Match)|Retrieves the result of matching this string against a regular expression. Results are returned as an array of strings.|
 |[String.PadEnd](String.PadEnd)|Pads a string with a given string (repeated and/or truncated, if needed) so that the resulting string has a given length. The padding is applied from the end of this string.|
