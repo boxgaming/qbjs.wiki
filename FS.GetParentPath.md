@@ -1,4 +1,4 @@
-Returns the filename portion of a file path.  
+Returns the parent directory portion of a file path.  
 _Available in release 0.11.0_
 
 ## Syntax
