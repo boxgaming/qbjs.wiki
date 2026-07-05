@@ -8,7 +8,7 @@ Download a file from the virtual file system.
 
 ## Examples
 _Example 1:_ Download a file from the virtual file system.
-```vb
+```qbasic
 Import FS From "lib/io/fs.bas"
 
 FS.DownloadFile "/test/img/logo.png"
