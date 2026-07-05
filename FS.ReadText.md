@@ -9,7 +9,7 @@ _fileContent$_ = **FS.ReadText** (_filepath$_)
 
 ## Examples
 _Example:_ Print the full contents of a given file.
-```vb
+```qbasic
 Import FS From "lib/io/fs.bas"
 
 Dim content As String
