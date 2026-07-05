@@ -3,7 +3,7 @@ Takes a pattern and divides this string into an ordered list of substrings by se
 ## Syntax
 **String.Split** _s$_, _delimiter$_, _results$()_ [, _regex%_]  
     
-_results$()_ = **String.Split** _s$_, _delimiter$_ [, _regex%_]  
+_results$()_ = **String.Split** ( _s$_, _delimiter$_ [, _regex%_] )  
 
 ## Parameters
 * The _s$_ parameter contains the string to split.
