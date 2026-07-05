@@ -1,7 +1,9 @@
 Retrieves the result of matching this string against a [regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions). Results are returned as an array of strings.
 
 ## Syntax
-**String.Match** _s$_, regex$_, _results$()_ [, _g_]
+**String.Match** _s$_, _regex$_, _results$()_ [, _g_]  
+  
+_results$()_ = **String.Match** ( _s$_, _regex$_ [, _g_] )
 
 ## Parameters
 * The _s$_ parameter contains the string to split.
