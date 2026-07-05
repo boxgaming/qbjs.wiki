@@ -10,7 +10,7 @@ _Available in release 0.11.0_
 
 ## Examples
 _Example:_ Write a string of text to a specified file.
-```basic
+```qbasic
 Import FS From "lib/io/fs.bas"
 
 Dim content As String
