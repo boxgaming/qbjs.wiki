@@ -1,4 +1,5 @@
-Changes all elements within a range of indices in an array to a static value. It returns the modified array.
+Changes all elements within a range of indices in an array to a static value. It returns the modified array.  
+_Available in release 0.11.0_
 
 ## Syntax
 _result_ = **JSArray.Fill** ( _a_, _value_, _start%_, _end%_ )
