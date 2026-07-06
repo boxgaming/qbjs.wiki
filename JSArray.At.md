@@ -8,7 +8,7 @@ _result_ = **JSArray.At** (_a_, _index%_)
 * _index%_ specifies the 0-based index of the item to retrieve from the array. Negative integers count back from the last item in the array.
 
 ## Example
-```basic
+```qbasic
 Import JSArray From "lib/lang/array.bas"
 
 Dim colors As Object
