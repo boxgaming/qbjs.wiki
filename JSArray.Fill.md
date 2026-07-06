@@ -8,7 +8,7 @@ _result_ = **JSArray.Fill** ( _a_, _value_, _start%_, _end%_ )
 * The _a_ parameter contains the native Javascript array on which the operation will be performed.
 * The _value_ parameter specifies the number, string or object.
 * The optional _start%_ parameter specifies the index at which the fill operation will start. If not specified, the entire array will be filled with the provided _value_.
-* The options _end%_ parameter specifies the index at which the fill operation will stop.
+* The optional _end%_ parameter specifies the index at which the fill operation will stop.
 
 ## Example
 ```qbasic
