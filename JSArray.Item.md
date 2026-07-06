@@ -1,4 +1,5 @@
-Returns the value of an array at the specified index.
+Returns the value of an array at the specified index.  
+_Available in release 0.11.0_
 
 ## Syntax
 _result_ = **JSArray.Item** (_a_, _index%_)
