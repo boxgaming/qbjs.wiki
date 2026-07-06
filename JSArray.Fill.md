@@ -38,3 +38,4 @@ Print JSArray.Join(numArray)
 ## See Also
 [JSArray.Create](JSArray.Create)  
 [JSArray.Join](JSArray.Join)  
+[Javascript - Array.fill()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill)
