@@ -1,4 +1,4 @@
-Takes an integer value and returns the item at that index, allowing for positive and negative integers. Negative integers count back from the last item in the array.
+Takes an integer value and returns the item at that index, allowing for positive and negative integers. Negative integers count back from the last item in the array.  
 _Available in release 0.11.0_
 
 ## Syntax
