@@ -1,4 +1,5 @@
-Creates a new array. If no parameters are specified a new, empty array will be created.
+Creates a new array. If no parameters are specified a new, empty array will be created.  
+_Available in release 0.11.0_
 
 ## Syntax
 _a_ = **JSArray.Create** ([_item1_, _item2_, ... _itemN_])
