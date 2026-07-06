@@ -1,7 +1,7 @@
 Removes all values from a given array.
 
 ## Syntax
-**JSArray.Clear** ( _a_ )
+**JSArray.Clear** _a_ 
 
 ## Parameters
 * The _a_ parameter contains the native Javascript array on which the operation will be performed.
