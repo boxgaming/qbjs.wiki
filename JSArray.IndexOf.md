@@ -27,4 +27,5 @@ Print JSArray.IndexOf(colors, "red")
 
 ## See Also
 [JSArray.Create](JSArray.Create)  
+[JSArray.LastIndexOf](JSArray.LastIndexOf)  
 [Javascript - Array.indexOf()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
