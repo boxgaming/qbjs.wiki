@@ -27,4 +27,5 @@ Print JSArray.LastIndexOf(numbers, 5, 3)
 
 ## See Also
 [JSArray.Create](JSArray.Create)  
+[JSArray.IndexOf](JSArray.IndexOf)  
 [Javascript - Array.indexOf()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
