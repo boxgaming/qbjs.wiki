@@ -11,6 +11,8 @@ _newArray_ = **JSArray.Slice** ( _a_, _start%_ [, _end%_] )
 
 ## Example
 ```qbasic
+Import JSArray From "lib/lang/array.bas"
+
 Dim animals As Object
 animals = JSArray.Create("ant", "bison", "camel", "duck", "elephant")
 
