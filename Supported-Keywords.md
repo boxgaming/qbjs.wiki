@@ -323,6 +323,44 @@ Import FS From "lib/io/fs.bas"
 |[FS.UploadFile](FS.UploadFile)|Upload a file to the virtual file system.|
 |[FS.WriteText](FS.WriteText)|Writes a string of text to a given file.|_0.11.0_
 
+### Array Utilities
+Provides extended functionality for interacting with native JavaScript arrays.  
+_Available in release 0.11.0_
+```qbasic
+Import JSArray From "lib/lang/array.bas"
+```
+|Keyword|Description|Availibility|
+|-------|-----------|------------|
+|[JSArray.Add](JSArray.Add)                |Adds the specified element(s) to the end of an array.|_0.11.0_
+|[JSArray.At](JSArray.At)                  |Takes an integer value and returns the item at that index, allowing for positive and negative integers. Negative integers count back from the last item in the array.|_0.11.0_
+|[JSArray.Clear](JSArray.Clear)            |Removes all values from a given array.|_0.11.0_
+|[JSArray.Concat](JSArray.Concat)          |Concatenates one or more variables and/or arrays into a new array.|_0.11.0_
+|[JSArray.Create](JSArray.Create)          |Creates a new array.|_0.11.0_
+|[JSArray.Every](JSArray.Every)            |Returns false if it finds an element in the array that does not satisfy the provided testing function. Otherwise, it returns true.|_0.11.0_
+|[JSArray.Fill](JSArray.Fill)              |Changes all elements within a range of indices in an array to a static value. It returns the modified array.|_0.11.0_
+|[JSArray.Filter](JSArray.Filter)          |Creates a copy of a portion of a given array, filtered down to just the elements from the given array that pass the test implemented by the provided function.|_0.11.0_
+|[JSArray.IndexOf](JSArray.IndexOf)        |Returns the first index at which a given element can be found in the array|_0.11.0_
+|[JSArray.Insert](JSArray.Insert)          |Inserts items(s) into an array at a specified index location.|_0.11.0_
+|[JSArray.IsJSArray](JSArray.IsJSArray)    |Detects whether the specified variable is a native JavaScript array.|_0.11.0_
+|[JSArray.IsQBArray](JSArray.IsQBArray)    |Detects whether the specified variable is a QBasic array.|_0.11.0_
+|[JSArray.Item](JSArray.Item)              |Returns the value of an array at the specified index.|_0.11.0_
+|[JSArray.Join](JSArray.Join)              |Returns a new string by concatenating all of the elements the specified array, separated by commas or a specified separator string.|_0.11.0_
+|[JSArray.LastIndexOf](JSArray.LastIndexOf)|Returns the last index at which a given element can be found in the array|_0.11.0_
+|[JSArray.Length](JSArray.Length)          |Returns the number of elements in a given array.|_0.11.0_
+|[JSArray.Pop](JSArray.Pop)                |Removes the last element from an array and returns that element. |_0.11.0_
+|[JSArray.Push](JSArray.Push)              |Adds the specified element(s) to the end of an array.|_0.11.0_
+|[JSArray.Reduce](JSArray.Reduce)          |Executes a user-supplied "reducer" callback function on each element of the array, in order, passing in the return value from the calculation on the preceding element. The final result of running the reducer across all elements of the array is a single value.|_0.11.0_
+|[JSArray.ReduceRight](JSArray.ReduceRight)|Applies a function against an accumulator and each value of the array (from right-to-left) to reduce it to a single value.|_0.11.0_
+|[JSArray.Remove](JSArray.Remove)          |Removes one or more elements from an array at a specified index location.|_0.11.0_
+|[JSArray.Reverse](JSArray.Reverse)        |Reverses the order of the elements in an array.|_0.11.0_
+|[JSArray.Shift](JSArray.Shift)            |Removes the first element from an array and returns that element.|_0.11.0_
+|[JSArray.Slice](JSArray.Slice)            |Returns a copy of a portion of an array into a new array object selected from a specified starting and ending index.|_0.11.0_
+|[JSArray.Sort](JSArray.Sort)              |Sorts the elements of an array.|_0.11.0_
+|[JSArray.Splice](JSArray.Splice)          |Changes the contents of an array by removing or replacing existing elements and/or adding new elements in place.|_0.11.0_
+|[JSArray.Unshift](JSArray.Unshift)        |Adds the specified element(s) to the beginning of an array.|_0.11.0_
+|[JSArray.ToQBArray](JSArray.ToQBArray)    |Detects whether the specified variable is a QBasic array.|_0.11.0_
+
+
 ### String Utilities
 Provides extended common string utility methods.  
 ```qbasic
