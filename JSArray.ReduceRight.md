@@ -27,11 +27,11 @@ colors = JSArray.Create("red", "green", "blue", "orange", "yellow")
 
 Print JSArray.ReduceRight(colors, @ReverseConcat)
 
-Print JSArray.ReduceRight(colors, @ReverseConcat, "COLORS")
+Print JSArray.ReduceRight(colors, @ReverseConcat2, "COLORS")
 
 
-Function ReverseConcat (accumulator, currentValue, index, array)
-    ReverseConcat = accumulator + "|" + index + ":" + currentValue
+Function ReverseConcat (accumulator, currentValue)
+    ReverseConcat = accumulator + "|" + currentValue
 End Function
 
 Function ReverseConcat2 (accumulator, currentValue, index, array)
