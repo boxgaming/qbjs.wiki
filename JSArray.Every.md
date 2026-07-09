@@ -2,7 +2,7 @@ Returns false if it finds an element in the array that does not satisfy the prov
 _Available in release 0.11.0_
 
 ## Syntax
-**JSArray.Every** _a_, _callbackFn_
+_filteredArray_ = **JSArray.Every** ( _a_, _callbackFn_ )
 
 ## Parameters
 * The _a_ parameter contains the native Javascript array on which the operation will be performed.
