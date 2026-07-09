@@ -19,7 +19,8 @@ _Available in release 0.11.0_
 
   If omitted, the array elements are converted to strings, then sorted according to each character's Unicode code point value.
 
-## Example 1 - Default sort function
+## Examples
+### _Example 1_: Default sort function
 ```qbasic
 Import JSArray From "lib/lang/array.bas"
 
@@ -34,7 +35,7 @@ Print colors
 blue,green,orange,red,yellow
 ```
 
-## Example 2 - User-defined sort functions
+### _Example 2_: User-defined sort functions
 ```qbasic
 Import JSArray From "lib/lang/array.bas"
 
@@ -62,6 +63,86 @@ End Function
 27,22,20,18,9,5,4
 ```
 
+### _Example 3_: Sorting arrays of custom data types
+```qbasic
+Import JSArray From "lib/lang/array.bas"
+
+Type Person
+    As String firstName, lastName
+    As Integer age
+End Type
+
+Dim people As Object
+people = JSArray.Create( _
+            CreatePerson("John", "Doe", 23), _
+            CreatePerson("Andrew", "Jones", 45), _
+            CreatePerson("Mary", "Barnes", 19), _
+            CreatePerson("Betty", "Doe", 38), _
+            CreatePerson("Howard", "Anderson", 28))
+
+Print JSArray.Reduce(people, @ToString, "")
+Print
+JSArray.Sort people, @SortByAge
+Print JSArray.Reduce(people, @ToString, "")
+Print
+JSArray.Sort people, @SortByName
+Print JSArray.Reduce(people, @ToString, "")
+
+Function ToString (accumulator, p As Person, index)
+    If index > 0 Then accumulator = accumulator + Chr$(10)
+    ToString = accumulator + p.lastName + ", " + p.firstName + " - " + p.age
+End Sub
+
+Function SortByName (a, b)
+    Dim As String aname, bname
+    aname = a.lastName
+    bname = b.lastName
+    If aname = bname Then
+        aname = a.firstName
+        bname = b.firstName
+    End If
+    
+    If aname > bname Then
+        SortByName = 1
+    ElseIf aname < bname Then
+        SortByName = -1
+    Else
+        SortByName = 0
+    EndIf
+End Function
+
+Function SortByAge (a, b)
+    SortByAge = a.age - b.age
+End Function
+
+Function CreatePerson (firstName As String, lastName As String, age As Integer)
+    Dim p As Person
+    p.firstName = firstName
+    p.lastName = lastName
+    p.age = age
+    CreatePerson = p
+End Function
+```
+### Output
+```
+Doe, John - 23
+Jones, Andrew - 45
+Barnes, Mary - 19
+Doe, Betty - 38
+Anderson, Howard - 28
+
+Barnes, Mary - 19
+Doe, John - 23
+Anderson, Howard - 28
+Doe, Betty - 38
+Jones, Andrew - 45
+
+Anderson, Howard - 28
+Barnes, Mary - 19
+Doe, Betty - 38
+Doe, John - 23
+Jones, Andrew - 45
+```
 ## See Also
 [JSArray.Create](JSArray.Create)  
 [JSArray.Reduce](JSArray.Reduce)  
