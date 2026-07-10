@@ -38,4 +38,3 @@ Jones
 [Obj.Keys](Obj.Keys)  
 [Obj.RemoveProperty](Obj.RemoveProperty)  
 [Obj.SetProperty](Obj.SetProperty)  
-[JavaScript - Object.assign()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign)
