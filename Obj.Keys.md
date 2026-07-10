@@ -8,7 +8,7 @@ _propertyNames_ = **Obj.Keys** ( _o_ )
 * The _o_ parameter contains the object on which the operation will be applied.
 
 ## Examples
-### _Example 1_: Remove a property from an object.
+### _Example 1_: Display an object's properties
 ```qbasic
 Import Obj From "lib/lang/object.bas"
 
