@@ -10,7 +10,7 @@ _result_ = **Obj.GetProperty** ( _o_, _pname_ )
 * The _pname_ parameter specifies the name of the property which will be retrieved.
 
 ## Examples
-### _Example 1_: Set values on an object
+### _Example 1_: Set and retrieve object properties by name
 ```qbasic
 Import Obj From "lib/lang/object.bas"
 
