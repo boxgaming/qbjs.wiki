@@ -255,15 +255,16 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QBJS Standard Modules
 In an effort to provide the ability for the language to grow in a scalable, modular manner beyond the original QBasic and QB64 built-in keywords, QBJS has introduced the concept of importable modules.  The bulk of features added beyond the original core keywords will be provided as standard, optional library modules which can be imported as needed.
 
-|Library                              |Import Path        |Description|Availability|
-|-------------------------------------|-------------------|-----------|------------|
-|[2D Graphics](#2d-graphics)          |lib/graphics/2d.bas|Provides extended 2D graphics functionality.
-|[FileSystem](#filesystem)            |lib/io/fs.bas      |Extended functionality for input/output related to the virtual filesystem.
-|[Array Utilities](#array-utilities)  |lib/lang/array.bas |Provides extended functionality for interacting with native JavaScript arrays.|_0.11.0_
-|[String Utilities](#string-utilities)|lib/lang/string.bas|Provides extended common string utility methods.
-|[Console](#console)                  |lib/web/console.bas|Provides access to the console output.
-|[Dom](#dom)                          |lib/web/dom.bas    |Provides access to the current web page's document object model.
-|[Storage](#storage)                  |lib/web/storage.bas|Provides access to the browser local and session storage.
+|Library                              |Import Path           |Description|Availability|
+|-------------------------------------|----------------------|-----------|------------|
+|[2D Graphics](#2d-graphics)          |lib/graphics/2d.bas   |Provides extended 2D graphics functionality.
+|[FileSystem](#filesystem)            |lib/io/fs.bas         |Extended functionality for input/output related to the virtual filesystem.
+|[Array Utilities](#array-utilities)  |lib/lang/array.bas    |Provides extended functionality for interacting with native JavaScript arrays.|_0.11.0_
+|[Object Utilities](#object-utilities)|lib/lang/object.bas   |Provides extended functionality for interacting with JavaScript objects.|_0.11.0_
+|[String Utilities](#string-utilities)|lib/lang/string.bas   |Provides extended common string utility methods.
+|[Console](#console)                  |lib/web/console.bas   |Provides access to the console output.
+|[Dom](#dom)                          |lib/web/dom.bas       |Provides access to the current web page's document object model.
+|[Storage](#storage)                  |lib/web/storage.bas   |Provides access to the browser local and session storage.
 
 ### 2D Graphics
 Provides extended 2D graphics functionality.
@@ -340,6 +341,21 @@ Import JSArray From "lib/lang/array.bas"
 |[JSArray.Splice](JSArray.Splice)          |Changes the contents of an array by removing or replacing existing elements and/or adding new elements in place.|_0.11.0_
 |[JSArray.Unshift](JSArray.Unshift)        |Adds the specified element(s) to the beginning of an array.|_0.11.0_
 |[JSArray.ToQBArray](JSArray.ToQBArray)    |Detects whether the specified variable is a QBasic array.|_0.11.0_
+
+### Object Utilities
+Provides extended functionality for interacting with JavaScript objects.
+_Available in release _0.11.0_
+```qbasic
+Import Obj From "lib/lang/object.bas"
+```
+|Keyword|Description|Availibility|
+|-------|-----------|------------|
+|[Obj.Assign](Obj.Assign)                |Copies all properties from a source object to a target object.|_0.11.0_
+|[Obj.GetProperty](Obj.GetProperty)      |Returns the value of an object's property by name.|_0.11.0_
+|[Obj.HasProperty](Obj.HasProperty)      |Returns true (-1) if an object has a given property, or false (0) if otherwise.|_0.11.0_
+|[Obj.Keys](Obj.Keys)                    |Returns an array of a given object's property names.|_0.11.0_
+|[Obj.SetProperty](Obj.SetProperty)      |Sets the value of an object's property by name.|_0.11.0_
+|[Obj.RemoveProperty](Obj.RemoveProperty)|Removes a property by name from a given object. |_0.11.0_
 
 
 ### String Utilities
