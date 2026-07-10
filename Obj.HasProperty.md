@@ -1,12 +1,11 @@
-Returns true (-1) if an object has a given property, or false (0) if otherwise.  
+Returns an array of a given object's property names.  
 _Available in release 0.11.0_
 
 ## Syntax
-_result_ = **Obj.HasProperty** ( _o_, _pname_ )
+_propertyNames()_ = **Obj.Keys** ( _o_ )
 
 ## Parameters
 * The _o_ parameter contains the object on which the operation will be applied.
-* The _pname_ parameter specifies the name of the property to test.
 
 ## Examples
 ### _Example 1_: Remove a property from an object.
@@ -18,24 +17,23 @@ person.lastName = "Jones"
 person.firstName = "Fred"
 person.age = 30
 
-Print Obj.HasProperty(person, "age")
-Print person.age
+ReDim props(0) As String
+props = OBJ.Keys(person)
 
-Obj.RemoveProperty person, "age"
-
-Print Obj.HasProperty(person, "age")
-Print person.age
+Dim i As Integer
+For i = 1 To UBound(props)
+    Print props(i)
+Next i
 ```
 ### Output
 ```
--1
- 30
- 0
-undefined
+firstName
+lastName
+age
 ```
 
 ## See Also
 [Obj.GetProperty](Obj.GetProperty)  
-[Obj.Keys](Obj.Keys)  
+[Obj.HasProperty](Obj.HasProperty)  
 [Obj.RemoveProperty](Obj.RemoveProperty)  
 [Obj.SetProperty](Obj.SetProperty)  
