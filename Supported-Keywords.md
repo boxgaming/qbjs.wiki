@@ -255,6 +255,16 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 ## QBJS Standard Modules
 In an effort to provide the ability for the language to grow in a scalable, modular manner beyond the original QBasic and QB64 built-in keywords, QBJS has introduced the concept of importable modules.  The bulk of features added beyond the original core keywords will be provided as standard, optional library modules which can be imported as needed.
 
+|Library                              |Import Path        |Description|Availability|
+|-------------------------------------|-------------------|-----------|------------|
+|[2D Graphics](#2d-graphics)          |lib/graphics/2d.bas|Provides extended 2D graphics functionality.
+|[FileSystem](#filesystem)            |lib/io/fs.bas      |Extended functionality for input/output related to the virtual filesystem.
+|[Array Utilities](#array-utilities)  |lib/lang/array.bas |Provides extended functionality for interacting with native JavaScript arrays.|_0.11.0_
+|[String Utilities](#string-utilities)|lib/lang/string.bas|Provides extended common string utility methods.
+|[Console](#console)                  |lib/web/console.bas|Provides access to the console output.
+|[Dom](#dom)                          |lib/web/dom.bas    |Provides access to the current web page's document object model.
+|[Storage](#storage)                  |lib/web/storage.bas|Provides access to the browser local and session storage.
+
 ### 2D Graphics
 Provides extended 2D graphics functionality.
 ```qbasic
@@ -278,35 +288,6 @@ Import G2D From "lib/graphics/2d.bas"
 |[G2D.SaveImage](G2D.SaveImage)|Saves an image to the virtual filesystem in PNG format.|
 |[G2D.Shadow](G2D.Shadow)|Applies a shadow effect to subsequent drawing methods.|
 |[G2D.ShadowOff](G2D.ShadowOff)|Turns off the shadow effect for subsequent drawing methods.|
-
-### Console
-Provides access to the console output.
-```qbasic
-Import Console From "lib/web/console.bas"
-```  
-|Keyword|Description|
-|-------|-----------|
-|[Console.Echo](Console.Echo)|Prints a message to the console.|
-|[Console.Log](Console.Log)|Logs a message to the console. The log level and current program source line will prefix the written log message.|
-|[Console.LogLevel](Console.LogLevel)|Gets or sets the current console log level.|
-
-### Dom
-Provides access to the current web page's document object model.
-```qbasic
-Import Dom From "lib/web/dom.bas"
-```  
-|Keyword|Description|
-|-------|-----------|
-|[Dom.Add](Dom.Add)|Adds an existing html element to a new parent element.|
-|[Dom.Alert](Dom.Alert)|Instructs the browser to display a dialog with an optional message, and to wait until the user dismisses the dialog.|
-|[Dom.Confirm](Dom.Confirm)|Instructs the browser to display a dialog with an optional message, and to wait until the user either confirms or cancels the dialog.|
-|[Dom.Container](Dom.Container)|Returns the outermost containing html element for the QBJS application.|
-|[Dom.Create](Dom.Create)|Creates a new html element and adds it to the current page.|
-|[Dom.Event](Dom.Event)|Registers an event handler method that will be triggered when the specified event is fired.|
-|[Dom.Get](Dom.Get)|Returns an html element for a specified id.|
-|[Dom.GetImage](Dom.GetImage)|Returns the html canvas element associated with a QB image.|
-|[Dom.Remove](Dom.Remove)|Removes an html element from the page.|
-|[Dom.Prompt](Dom.Prompt)|Instructs the browser to display a dialog with an optional message prompting the user to input some text, and to wait until the user either submits the text or cancels the dialog.|
 
 ### FileSystem
 Extended functionality for input/output related to the virtual filesystem.
@@ -380,6 +361,36 @@ Import Storage From "lib/lang/string.bas"
 |[String.StartsWith](String.StartsWith)|Determines whether a string starts with the characters of this string, returning true (-1) or false (0) as appropriate.|
 |[String.TrimEnd](String.TrimEnd)|Removes whitespace from the end of this string and returns a new string, without modifying the original string.|
 |[String.TrimStart](String.TrimStart)|Removes whitespace from the beginning of this string and returns a new string, without modifying the original string.|
+
+### Console
+Provides access to the console output.
+```qbasic
+Import Console From "lib/web/console.bas"
+```  
+|Keyword|Description|
+|-------|-----------|
+|[Console.Echo](Console.Echo)|Prints a message to the console.|
+|[Console.Log](Console.Log)|Logs a message to the console. The log level and current program source line will prefix the written log message.|
+|[Console.LogLevel](Console.LogLevel)|Gets or sets the current console log level.|
+
+### Dom
+Provides access to the current web page's document object model.
+```qbasic
+Import Dom From "lib/web/dom.bas"
+```  
+|Keyword|Description|
+|-------|-----------|
+|[Dom.Add](Dom.Add)|Adds an existing html element to a new parent element.|
+|[Dom.Alert](Dom.Alert)|Instructs the browser to display a dialog with an optional message, and to wait until the user dismisses the dialog.|
+|[Dom.Confirm](Dom.Confirm)|Instructs the browser to display a dialog with an optional message, and to wait until the user either confirms or cancels the dialog.|
+|[Dom.Container](Dom.Container)|Returns the outermost containing html element for the QBJS application.|
+|[Dom.Create](Dom.Create)|Creates a new html element and adds it to the current page.|
+|[Dom.Event](Dom.Event)|Registers an event handler method that will be triggered when the specified event is fired.|
+|[Dom.Get](Dom.Get)|Returns an html element for a specified id.|
+|[Dom.GetImage](Dom.GetImage)|Returns the html canvas element associated with a QB image.|
+|[Dom.Remove](Dom.Remove)|Removes an html element from the page.|
+|[Dom.Prompt](Dom.Prompt)|Instructs the browser to display a dialog with an optional message prompting the user to input some text, and to wait until the user either submits the text or cancels the dialog.|
+
 
 ### Storage
 Provides access to the browser local and session storage.
