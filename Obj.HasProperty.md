@@ -2,7 +2,7 @@ Returns an array of a given object's property names.
 _Available in release 0.11.0_
 
 ## Syntax
-_propertyNames()_ = **Obj.Keys** ( _o_ )
+_propertyNames_ = **Obj.Keys** ( _o_ )
 
 ## Parameters
 * The _o_ parameter contains the object on which the operation will be applied.
