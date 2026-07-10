@@ -11,7 +11,7 @@ _Available in release 0.11.0_
 * The _pvalue_ parameter specifies the value to set.
 
 ## Examples
-### _Example 1_: Set values on an object
+### _Example 1_: Set and retrieve object properties by name
 ```qbasic
 Import Obj From "lib/lang/object.bas"
 
