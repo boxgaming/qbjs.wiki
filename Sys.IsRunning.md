@@ -1,0 +1,35 @@
+Returns true (-1) or false (0) depending on whether the main program execution is still active.  
+_Available in release 0.11.0_
+
+This method can be useful when implementing event-based programming which can still respond to user or timed events after the main program has completed execution.
+
+## Syntax
+_result%_ = **Sys.IsRunning
+
+## Example
+```qbasic
+Import Sys From "lib/lang/system.bas"
+
+Sys.SetTimeout @CheckTime, 1000
+
+Print "Press ESC to exit..."
+While _KeyHit <> 27
+    _Limit 60
+WEnd
+Print "End of main code"
+
+Sub CheckTime
+    Print Sys.IsRunning; ": "; Sys.TimeInMillis
+    
+    If Sys.IsRunning Then 
+        Sys.SetTimeout @CheckTime, 1000
+    End If
+End Sub
+```
+### Output
+```
+1783777331901
+```
+
+## See Also
+[Sys.SetTimeout](Sys.SetTimeout)  
