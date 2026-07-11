@@ -2,11 +2,11 @@ Calls a native asynchronous JavaScript function and waits for the return.
 _Available in release 0.11.0_
 
 ## Syntax
-_result_ = **Sys.Call** ( _func_ [, _thisArg_, _arg1_, _arg2_, ... _argN] )
+_result_ = **Sys.Await** ( _func_ [, _thisArg_, _arg1_, _arg2_, ... _argN] )
 
 _OR_
 
-**Sys.Call** _func_ [, _thisArg_, _arg1_, _arg2_, ... _argN]
+**Sys.Await** _func_ [, _thisArg_, _arg1_, _arg2_, ... _argN]
 
 ## Parameters
 - The _func_ parameter specifies the native JavaScript method to execute.
