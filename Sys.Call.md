@@ -25,7 +25,7 @@ Print
 Print GetUUID
 Print
 Dim d As Object
-d = Sys.InstanceOf("Date")
+d = Sys.Construct("Date")
 Print "Raw:    "; d
 Print "Year:   "; Sys.Call(d.getFullYear, d)
 Print "Locale: "; Sys.Call(d.toLocaleString, d)
