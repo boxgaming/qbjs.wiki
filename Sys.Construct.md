@@ -6,7 +6,7 @@ _obj_ = **Sys.Construct** ( _className$_ [, _arg1_, _arg2_, ... _argN] )
 
 ## Parameters
 - The _className$_ parameter specifies the name of the native JavaScript type to create.
-- Optional _arg_ parameters will be passed to constructor in the order listed. 
+- Optional _arg_ parameters will be passed to the type constructor in the order listed. 
 
 ## Example
 ```qbasic
