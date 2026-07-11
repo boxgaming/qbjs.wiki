@@ -4,7 +4,7 @@ _Available in release 0.11.0_
 This method can be useful when implementing event-based programming which can still respond to user or timed events after the main program has completed execution.
 
 ## Syntax
-_result%_ = **Sys.IsRunning
+_result%_ = **Sys.IsRunning**
 
 ## Example
 ```qbasic
