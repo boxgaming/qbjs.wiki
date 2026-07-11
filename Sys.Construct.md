@@ -2,7 +2,7 @@ Creates a new instance of a native JavaScript type.
 _Available in release 0.11.0_
 
 ## Syntax
-_obj_ = **Sys.InstanceOf** ( _className$_ [, _arg1_, _arg2_, ... _argN] )
+_obj_ = **Sys.Construct** ( _className$_ [, _arg1_, _arg2_, ... _argN] )
 
 ## Parameters
 - The _className$_ parameter specifies the name of the native JavaScript type to create.
@@ -13,7 +13,7 @@ _obj_ = **Sys.InstanceOf** ( _className$_ [, _arg1_, _arg2_, ... _argN] )
 Import Sys From "lib/lang/system.bas"
 
 Dim d As Object
-d = Sys.InstanceOf("Date")
+d = Sys.Construct("Date")
 Print "Raw:    "; d
 Print "Year:   "; Sys.Call(d.getFullYear, d)
 Print "Locale: "; Sys.Call(d.toLocaleString, d)
