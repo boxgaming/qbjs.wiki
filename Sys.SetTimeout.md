@@ -5,8 +5,8 @@ _Available in release 0.11.0_
 **Sys.SetTimeout** _fnCallback_ [, _delay%_]
 
 ## Parameters
-The _fnCallback_ parameter is a reference to the function or sub which will be executed after the timer expires.
-The optional _delay_ parameter is a non-negative integer indicating how long the timer should wait before the specified function or sub is executed, in milliseconds. Defaults to 0 if not specified. 
+- The _fnCallback_ parameter is a reference to the function or sub which will be executed after the timer expires.
+- The optional _delay_ parameter is a non-negative integer indicating how long the timer should wait before the specified function or sub is executed, in milliseconds. Defaults to 0 if not specified. 
 
 ## Example
 ```qbasic
