@@ -57,5 +57,5 @@ Locale: 7/11/2026, 10:54:25 AM
 
 ## See Also
 [Sys.Await](Sys.Await)  
-[Sys.InstanceOf](Sys.InstanceOf)  
+[Sys.Construct](Sys.Construct)  
 [JavaScript - Function.prototype.apply()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)
