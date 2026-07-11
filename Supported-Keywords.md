@@ -262,6 +262,7 @@ In an effort to provide the ability for the language to grow in a scalable, modu
 |[Array Utilities](#array-utilities)  |lib/lang/array.bas    |Provides extended functionality for interacting with native JavaScript arrays.|_0.11.0_
 |[Object Utilities](#object-utilities)|lib/lang/object.bas   |Provides extended functionality for interacting with JavaScript objects.|_0.11.0_
 |[String Utilities](#string-utilities)|lib/lang/string.bas   |Provides extended common string utility methods.
+|[Unit Testing](#unit-testing)        |lib/test/unit-test.bas|Provides methods for creating unit tests.|_0.11.0_
 |[Console](#console)                  |lib/web/console.bas   |Provides access to the console output.
 |[Dom](#dom)                          |lib/web/dom.bas       |Provides access to the current web page's document object model.
 |[Storage](#storage)                  |lib/web/storage.bas   |Provides access to the browser local and session storage.
@@ -361,7 +362,7 @@ Import Obj From "lib/lang/object.bas"
 ### String Utilities
 Provides extended common string utility methods.  
 ```qbasic
-Import Storage From "lib/lang/string.bas"
+Import String From "lib/lang/string.bas"
 ```
 |Keyword|Description|Availibility|
 |-------|-----------|------------|
@@ -377,6 +378,18 @@ Import Storage From "lib/lang/string.bas"
 |[String.StartsWith](String.StartsWith)|Determines whether a string starts with the characters of this string, returning true (-1) or false (0) as appropriate.|
 |[String.TrimEnd](String.TrimEnd)|Removes whitespace from the end of this string and returns a new string, without modifying the original string.|
 |[String.TrimStart](String.TrimStart)|Removes whitespace from the beginning of this string and returns a new string, without modifying the original string.|
+
+### Unit Testing
+Provides methods for creating unit tests.
+_Available in release _0.11.0_
+```qbasic
+Import UT From "lib/test/unit-test.bas"
+```
+|Keyword|Description|Availibility|
+|-------|-----------|------------|
+|[UT.AssertEquals](UT.AssertEquals)|Used to verify that two values are equal.|_0.11.0_
+|[UT.AssertTrue](UT.AssertTrue)    |Used to verify that a given condition is true.|_0.11.0_
+|[UT.AssertFalse](UT.AssertFalse)  |Used to verify that a given condition is false.|_0.11.0_
 
 ### Console
 Provides access to the console output.
