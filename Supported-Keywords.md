@@ -262,7 +262,7 @@ In an effort to provide the ability for the language to grow in a scalable, modu
 |[Array Utilities](#array-utilities)  |lib/lang/array.bas    |Provides extended functionality for interacting with native JavaScript arrays.|_0.11.0_
 |[Object Utilities](#object-utilities)|lib/lang/object.bas   |Provides extended functionality for interacting with JavaScript objects.|_0.11.0_
 |[String Utilities](#string-utilities)|lib/lang/string.bas   |Provides extended common string utility methods.
-|[Unit Testing](#unit-testing)        |lib/test/unit-test.bas|Provides methods for creating unit tests.|_0.11.0_
+|[Unit Testing](#unit-testing)        |<span style="white-space: nowrap;">lib/test/unit-test.bas</span>|Provides methods for creating unit tests.|_0.11.0_
 |[Console](#console)                  |lib/web/console.bas   |Provides access to the console output.
 |[Dom](#dom)                          |lib/web/dom.bas       |Provides access to the current web page's document object model.
 |[Storage](#storage)                  |lib/web/storage.bas   |Provides access to the browser local and session storage.
