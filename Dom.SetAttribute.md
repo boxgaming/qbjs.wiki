@@ -34,4 +34,4 @@ new data value
 ## See Also
 [Dom.GetAttribute](Dom.GetAttribute)  
 [Dom.GetAttributeNames](Dom.GetAttributeNames)  
-[JavaScript element.getAttribute()](https://developer.mozilla.org/en-US/docs/Web/API/Element/getAttribute)
+[JavaScript element.setAttribute()](https://developer.mozilla.org/en-US/docs/Web/API/Element/setAttribute)
