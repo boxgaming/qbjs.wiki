@@ -262,6 +262,7 @@ In an effort to provide the ability for the language to grow in a scalable, modu
 |[Array Utilities](#array-utilities)  |lib/lang/array.bas    |Provides extended functionality for interacting with native JavaScript arrays.|_0.11.0_
 |[Object Utilities](#object-utilities)|lib/lang/object.bas   |Provides extended functionality for interacting with JavaScript objects.|_0.11.0_
 |[String Utilities](#string-utilities)|lib/lang/string.bas   |Provides extended common string utility methods.
+|[System Library](#system-library)    |lib/lang/system.bas   |Provides low-level system access.|_0.11.0_
 |[Unit Testing](#unit-testing)        |<span style="white-space: nowrap;">lib/test/unit-test.bas</span>|Provides methods for creating unit tests.|_0.11.0_
 |[Console](#console)                  |lib/web/console.bas   |Provides access to the console output.
 |[Dom](#dom)                          |lib/web/dom.bas       |Provides access to the current web page's document object model.
@@ -344,8 +345,8 @@ Import JSArray From "lib/lang/array.bas"
 |[JSArray.ToQBArray](JSArray.ToQBArray)    |Detects whether the specified variable is a QBasic array.|_0.11.0_
 
 ### Object Utilities
-Provides extended functionality for interacting with JavaScript objects.
-_Available in release _0.11.0_
+Provides extended functionality for interacting with JavaScript objects.  
+_Available in release 0.11.0_
 ```qbasic
 Import Obj From "lib/lang/object.bas"
 ```
@@ -379,9 +380,29 @@ Import String From "lib/lang/string.bas"
 |[String.TrimEnd](String.TrimEnd)|Removes whitespace from the end of this string and returns a new string, without modifying the original string.|
 |[String.TrimStart](String.TrimStart)|Removes whitespace from the beginning of this string and returns a new string, without modifying the original string.|
 
+### System Library
+Provides low-level system access.  
+_Available in release 0.11.0_
+```qbasic
+Import Sys From "lib/lang/system.bas"
+```
+|Keyword|Description|Availibility|
+|-------|-----------|------------|
+|[Sys.Await](Sys.Await)              |Calls a native asynchronous JavaScript function and waits for the return.|_0.11.0_
+|[Sys.Call](Sys.Call)                |Calls a native JavaScript function.|_0.11.0_
+|[Sys.Construct](Sys.Construct)      |Creates a new instance of a native JavaScript type.|_0.11.0_
+|[Sys.IsRunning](Sys.IsRunning)      |Returns true (-1) or false (0) depending on whether the main program execution is still active.|_0.11.0_
+|[Sys.SetTimeout](Sys.SetTimeout)    |Sets a timer which executes a function or sub once the timer expires.|_0.11.0_
+|[Sys.TypeOf](Sys.TypeOf)            |Returns a string indicating the type of the specified variable's value.|_0.11.0_
+|[Sys.TimeInMillis](Sys.TimeInMillis)|Returns the current time in milliseconds since the Unix epoch (January 1, 1970).|_0.11.0_
+|[Sys.ToFloat](Sys.ToFloat)          |Converts a value to a floating-point number.|_0.11.0_
+|[Sys.ToInteger](Sys.ToInteger)      |Converts a value to an integer number.|_0.11.0_
+|[Sys.ToBoolean](Sys.ToBoolean)      |Converts a value to a QBasic-style boolean, -1 for true, 0 for false.|_0.11.0_
+|[Sys.ToString](Sys.ToString)        |Converts a value to a string.|_0.11.0_
+
 ### Unit Testing
-Provides methods for creating unit tests.
-_Available in release _0.11.0_
+Provides methods for creating unit tests.  
+_Available in release 0.11.0_
 ```qbasic
 Import UT From "lib/test/unit-test.bas"
 ```
