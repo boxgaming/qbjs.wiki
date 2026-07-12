@@ -260,7 +260,7 @@ In an effort to provide the ability for the language to grow in a scalable, modu
 |[2D Graphics](#2d-graphics)          |lib/graphics/2d.bas   |Provides extended 2D graphics functionality.
 |[FileSystem](#filesystem)            |lib/io/fs.bas         |Extended functionality for input/output related to the virtual filesystem.
 |[Array Utilities](#array-utilities)  |lib/lang/array.bas    |Provides extended functionality for interacting with native JavaScript arrays.|_0.11.0_
-|<span style="white-space: nowrap;">[Object Utilities](#object-utilities)</span>|lib/lang/object.bas   |Provides extended functionality for interacting with JavaScript objects.|_0.11.0_
+|[Object&nbsp;Utilities](#object-utilities)|lib/lang/object.bas   |Provides extended functionality for interacting with JavaScript objects.|_0.11.0_
 |[String Utilities](#string-utilities)|lib/lang/string.bas   |Provides extended common string utility methods.
 |[System Library](#system-library)    |lib/lang/system.bas   |Provides low-level system access.|_0.11.0_
 |[Unit Testing](#unit-testing)        |<span style="white-space: nowrap;">lib/test/unit-test.bas</span>|Provides methods for creating unit tests.|_0.11.0_
