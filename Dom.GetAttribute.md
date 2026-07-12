@@ -2,7 +2,7 @@ Returns the value of an HTML DOM element's attribute by name.
 _Available in release 0.11.0_
 
 ## Syntax
-_result_ = **Dom.GetProperty** ( _e_, _attributeName_ )
+_result_ = **Dom.GetAttribute** ( _e_, _attributeName_ )
 
 ## Parameters
 * The _e_ parameter specifies the DOM element on which the operation will be applied.
@@ -33,6 +33,6 @@ test data
 ```
 
 ## See Also
-[Dom.SetAttribute](Dom.SetAttribute)  
 [Dom.GetAttributeNames](Dom.GetAttributeNames)  
+[Dom.SetAttribute](Dom.SetAttribute)  
 [JavaScript element.getAttribute()](https://developer.mozilla.org/en-US/docs/Web/API/Element/getAttribute)
