@@ -41,12 +41,6 @@ Sub OnBtnClickMe
     Print "You clicked me!"
 End Sub
 ```
-### Output
-```
-DIV: File
-DIV: Edit
-DIV: Help
-```
 
 ## See Also
 [Dom.DialogClose](Dom.DialogClose)  
