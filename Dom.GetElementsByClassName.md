@@ -8,8 +8,7 @@ _elements_ = **Dom.GetElementsByClassName** ( _className$_ [,_parentElement_] )
 * The _className$_ parameter specifies the class name to match.
 * The optional _parentElement_ parameter specifies the DOM element which will be searched.  If not specified, the root document element will be used.
 
-## Examples
-### _Example 1_: Print a list of a DOM element's attributes
+## Example
 ```qbasic
 Import Dom From "lib/web/dom.bas"
 
