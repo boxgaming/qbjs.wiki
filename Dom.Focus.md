@@ -25,5 +25,5 @@ End Sub
 
 ## See Also
 [Dom.Create](Dom.Create)  
-[Dom.SelectAll](Dom.SelectAll)  
+[Dom.HasFocus](Dom.HasFocus)  
 [JavaScript HTMLElement: focus()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/focus)
