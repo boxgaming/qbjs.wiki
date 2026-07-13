@@ -428,18 +428,33 @@ Provides access to the current web page's document object model.
 ```qbasic
 Import Dom From "lib/web/dom.bas"
 ```  
-|Keyword|Description|
-|-------|-----------|
+|Keyword|Description|Availability|
+|-------|-----------|------------|
 |[Dom.Add](Dom.Add)|Adds an existing html element to a new parent element.|
 |[Dom.Alert](Dom.Alert)|Instructs the browser to display a dialog with an optional message, and to wait until the user dismisses the dialog.|
 |[Dom.Confirm](Dom.Confirm)|Instructs the browser to display a dialog with an optional message, and to wait until the user either confirms or cancels the dialog.|
 |[Dom.Container](Dom.Container)|Returns the outermost containing html element for the QBJS application.|
 |[Dom.Create](Dom.Create)|Creates a new html element and adds it to the current page.|
+|[Dom.DialogClose](Dom.DialogClose)|Closes the specified dialog element.|_0.11.0_
+|[Dom.DialogShow](Dom.DialogShow)|Displays the specified dialog element as a non-modal dialog.|_0.11.0_
+|[Dom.DialogShowModal](Dom.DialogShowModal)|Displays the specified dialog element as a modal dialog, over the top of any other dialogs or elements that might be visible.|_0.11.0_
+|[Dom.Document](Dom.Document)|Returns the browser window.document object.|_0.11.0_
 |[Dom.Event](Dom.Event)|Registers an event handler method that will be triggered when the specified event is fired.|
+|[Dom.Focus](Dom.Focus)|Sets the input focus to a specified element.|_0.11.0_
 |[Dom.Get](Dom.Get)|Returns an html element for a specified id.|
+|[Dom.GetAttribute](Dom.GetAttribute)|Retrieves the value of an HTML DOM element's attribute by name.|_0.11.0_
+|[Dom.GetAttributeNames](Dom.GetAttributeNames)|Returns an array containing the names of all of a specified HTML DOM element's attributes.|_0.11.0_
+|[Dom.GetElementsByClassName](Dom.GetElementsByClassName)|Returns an array containing all of the HTML DOM elements which have a given class name.|_0.11.0_
 |[Dom.GetImage](Dom.GetImage)|Returns the html canvas element associated with a QB image.|
+|[Dom.HasFocus](Dom.HasFocus)|Returns true (-1) if the specified element has the input focus, otherwise returns false (0).|_0.11.0_
 |[Dom.Remove](Dom.Remove)|Removes an html element from the page.|
+|[Dom.RequestAnimationFrame](Dom.RequestAnimationFrame)|requests the browser to call a user-supplied callback function before the next repaint.|_0.11.0_
+|[Dom.RequestFullscreen](Dom.RequestFullscreen)|Requests the browser to display a specified element in fullscreen mode.|_0.11.0_
+|[Dom.SelectAll](Dom.SelectAll)|Selects all text in a specified input or textarea element.|_0.11.0_
+|[Dom.SetAttribute](Dom.SetAttribute)|Sets the value of an HTML DOM element's attribute by name.|_0.11.0_
+|[Dom.StopPropagation](Dom.StopPropagation)|Prevents further propagation of the current event in the capturing and bubbling phases.|_0.11.0_
 |[Dom.Prompt](Dom.Prompt)|Instructs the browser to display a dialog with an optional message prompting the user to input some text, and to wait until the user either submits the text or cancels the dialog.|
+|[Dom.Window](Dom.Window)|Returns the browser window object.|_0.11.0_
 
 
 ### Storage
