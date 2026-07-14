@@ -10,12 +10,12 @@ Major updates to Import functionality to allow nested imports and relative impor
 |Library                                                               |Description|Methods Added|
 |----------------------------------------------------------------------|-----------|-------------|
 |[FileSystem](#filesystem)<br/>```lib/io/fs.bas```|Extended functionality for input/output related to the virtual filesystem.|GetFilename, GetParentPath, ReadText, WriteText
-|**[Array Utilities](#array-utilities)**<br/>```lib/lang/array.bas```|Provides extended functionality for interacting with native JavaScript arrays.|Add, At, Clear, Concat, Create, Every, Fill, Filter, IndexOf, Insert, Item, IsJSArray, IsQBArray, Join, LastIndexOf, Length, Pop, Push, Reduce, ReduceRight, Remove, Reverse, Shift, Slice, Sort, Splice, Unshift, ToQBArray 
-|**[Object Utilities](#object-utilities)**<br/>```lib/lang/object.bas```|Provides extended functionality for interacting with JavaScript objects.|_0.11.0_
-|[String Utilities](#string-utilities)<br/>```lib/lang/string.bas```   |Provides extended common string utility methods.
-|**[System Library](#system-library)**<br/>```lib/lang/system.bas```   |Provides low-level system access.|_0.11.0_
-|**[Unit Testing](#unit-testing)**<br/>```lib/test/unit-test.bas```|Provides methods for creating unit tests.|_0.11.0_
-|[Dom](#dom)                          <br/>```lib/web/dom.bas```       |Provides access to the current web page's document object model.
+|**[Array Utilities](#array-utilities) <sup>NEW</sup>**<br/>```lib/lang/array.bas```|Provides extended functionality for interacting with native JavaScript arrays.|Add, At, Clear, Concat, Create, Every, Fill, Filter, IndexOf, Insert, Item, IsJSArray, IsQBArray, Join, LastIndexOf, Length, Pop, Push, Reduce, ReduceRight, Remove, Reverse, Shift, Slice, Sort, Splice, Unshift, ToQBArray 
+|**[Object Utilities](#object-utilities)** NEW<br/>```lib/lang/object.bas```|Provides extended functionality for interacting with JavaScript objects.|Assign, GetProperty, HasProperty, Keys, SetProperty, RemoveProperty
+|[String Utilities](#string-utilities)<br/>```lib/lang/string.bas```   |Provides extended common string utility methods.|FormatUsing
+|**[System Library](#system-library)** NEW<br/>```lib/lang/system.bas```   |Provides low-level system access.|Await, Call, Construct, IsRunning, SetTimeout, TypeOf, TimeInMillis, ToFloat, ToInteger, ToBoolean, ToString
+|**[Unit Testing](#unit-testing)** NEW<br/>```lib/test/unit-test.bas```|Provides methods for creating unit tests.|AssertEquals, AssertTrue, AssertFalse
+|[Dom](#dom)                          <br/>```lib/web/dom.bas```       |Provides access to the current web page's document object model.|DialogClose, DialogShow, DialogShowModal, Document, GetAttribute, GetAttributeNames, GetElementsByClassName, HasFocus, Focus, RequestAnimationFrame, RequestFullscreen, SelectAll, SetAttribute, StopPropagation, Window
 
 - Additions to existing standard libraries
   - Dom Library
