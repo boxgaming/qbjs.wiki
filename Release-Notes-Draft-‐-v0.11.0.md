@@ -3,7 +3,7 @@ Try out the release online here: https://boxgaming.github.io/qbjs/
 # Release Highlights
 
 ## Language/Compatibility Enhancements
-This release contains a number of important language support updates which should greatly enhance the compatibility of QBJS with QBasic/QB64.
+This release contains a number of important language support updates which should greatly enhance the compatibility of QBJS with QBasic and QB64.
 
 ### Implicit Variable Declaration
 
