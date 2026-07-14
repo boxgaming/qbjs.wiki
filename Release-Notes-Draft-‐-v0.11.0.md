@@ -2,31 +2,68 @@ Try out the release online here: https://boxgaming.github.io/qbjs/
 
 # Release Highlights
 
+## New Language Features
+### Import
+Major updates to Import functionality to allow nested imports and relative import paths (#193)
+
+### Standard Library Additions
+|Library                                                               |Description|Methods Added|
+|----------------------------------------------------------------------|-----------|-------------|
+|[FileSystem](#filesystem)<br/>```lib/io/fs.bas```|Extended functionality for input/output related to the virtual filesystem.|GetFilename, GetParentPath, ReadText, WriteText
+|**[Array Utilities](#array-utilities)**<br/>```lib/lang/array.bas```|Provides extended functionality for interacting with native JavaScript arrays.|Add, At, Clear, Concat, Create, Every, Fill, Filter, IndexOf, Insert, Item, IsJSArray, IsQBArray, Join, LastIndexOf, Length, Pop, Push, Reduce, ReduceRight, Remove, Reverse, Shift, Slice, Sort, Splice, Unshift, ToQBArray 
+|**[Object Utilities](#object-utilities)**<br/>```lib/lang/object.bas```|Provides extended functionality for interacting with JavaScript objects.|_0.11.0_
+|[String Utilities](#string-utilities)<br/>```lib/lang/string.bas```   |Provides extended common string utility methods.
+|**[System Library](#system-library)**<br/>```lib/lang/system.bas```   |Provides low-level system access.|_0.11.0_
+|**[Unit Testing](#unit-testing)**<br/>```lib/test/unit-test.bas```|Provides methods for creating unit tests.|_0.11.0_
+|[Dom](#dom)                          <br/>```lib/web/dom.bas```       |Provides access to the current web page's document object model.
+
+- Additions to existing standard libraries
+  - Dom Library
+    - Add event and process control methods to Dom extension library (#185)
+    - Added accessor methods for window and document objects
+    - Added Attribute access methods. Added GetElementsByClassName. Updated to utilize Sys and JSArrray libraries.
+  - String Library
+    - Updated to utilize Sys and JSArrray libraries.
+    - Added explicit string conversion to all applicable methods
+    - Added FormatUsing, a new utility function to the which uses the same formatting logic as "PRINT USING".
+  - FS Library
+    - Added new utility methods ReadText, WriteText, GetFilename, GetParentPath
+- New standard libraries
+  - Array Library
+    - Added standard library for interacting with native javascript arrays (#183)
+  - System Library
+    - Added system library to allow invocation of any javascript method as well as low-level utility methods
+    - Added ability to create a new native javascript object. Moved setTimeOut from web\dom to lang\system library
+  - Object Library
+    - Added new low-level library for working with objects. Updated compiler to be able to use imported libraries.
+- Added new unit test framework
+
 ## Language/Compatibility Enhancements
 This release contains a number of important language support updates which should greatly enhance the compatibility of QBJS with QBasic and QB64.
 
-### Implicit Variable Declaration
+* Programs can now utilize the [$Include](https://github.com/QB64Official/qb64/wiki/$INCLUDE) metacommand to include source code from additional source files. 
+* INPUT keyword will now utilize the virtual keyboard on mobile devices.
+* Outstanding Select Case features have now been implemented:
+  * SELECT CASE [lowerValue] TO [upperValue] 
+  * SELECT EVERYCASE
+  * EXIT SELECT
+  * EXIT CASE
+* Support for PRINT USING
+* Additional miscellaneous keywords including:
+  * COMMON, MKS$, MKD$, CVS, CVD
 
-### Integer Division Operator
+### QB64PE Compatibility
+For the first time, this release includes support for QB64PE-specific functionality. For some context, the QBJS project began during the period in which there was a single QB64 fork maintained by the [QB64 Team](https://github.com/QB64Team/qb64). Since that time the QB64 Team was dissolved and new, separate forks were created to carry on QB64 maintenance and development. The goals of QBJS are to maintain compatibility with this core, QB64 functionality which is common between each of the descendants of the original QB64 project. Of the current forks, the [QB64 Phoenix Edition](https://www.qb64phoenix.com/) has emerged as the only known fork with ongoing, active development. While full compatibility with descendent forks is not a stated goal of the QBJS project, for certain compelling use cases, keywords compatible with Phoenix Edition may be added.
 
-### More Keywords
-Support has been added for QBasic Mid$ statement as well as the QB64 Clipboard methods:
-- _Clipboard (statement)
-- _Clipboard (function)
-- _ClipboardImage (statement)
-- _ClipboardImage (function)
+In this release, support has been added for the boolean operators _AndAlso, _OrElse, and _Negate. As part of the overarching effort to implement $Include, support for the $IncludeOnce metacommand has also been added. The parser has also been updated to  in  convenience, additions to the QB64 Core are being tracked here. In many cases corresponding functionality has already been implemented in QBJS via the QBJS standard libraries. However,  (For example, the boolean operators _AndAlso and _OrElse, borrowed from Visual Basic, will be included in QBJS version 0.11.0.)
 
 Numerous other compatibility enhancements and fixes can be found in the full release notes below.
 
-## New Language Features
-This release adds support for [Method Pointers](https://github.com/boxgaming/qbjs/wiki/QBasic-Language-Support-v0.10.0#method-pointers) which provide the ability to define Functions and Subs as variable types. Pointers to existing subs or functions can be referenced with the new '@' operator.  Also included is a new standard [String library](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#string-utilities) containing commonly used string operations (e.g. Replace, Split) as well as advanced regular expression matching.
 
-## IDE Updates
 
 # Release Notes
 
 ### Language/Compatibility Updates
-- Major updates to Import functionality to allow nested imports and relative import paths (#193)
 - Added support for $Include directive (#64)
 - SELECT CASE enhancements
   - Added support for Select CASE [lowerValue] TO [upperValue] (#169) and EVERYCASE (#191)
@@ -47,6 +84,7 @@ This release adds support for [Method Pointers](https://github.com/boxgaming/qbj
      _BASE64ENCODE$, _BASE64DECODE$, _CLAMP, _ColorChooserDialog, _DECODEURL$, _ENCODEURL$, _FULLPATH$, _IIF, _INPUTBOX$, _LOGERROR, _LOGINFO, _LOGMINLEVEL, _LOGTRACE, _LOGWARN, _MAX, _MESSAGEBOX (statement), _MESSAGEBOX (function), _MIN, _MOUSEHIDDEN, _NOTIFYPOPUP, _READFILE$, _SAVEIMAGE, _TOSTR$, _UFONTHEIGHT, _UPRINTWIDTH, _WRITEFILE  
 
 ### New Language Features
+- Major updates to Import functionality to allow nested imports and relative import paths (#193)
 - Additions to existing standard libraries
   - Dom Library
     - Add event and process control methods to Dom extension library (#185)
