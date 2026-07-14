@@ -264,9 +264,9 @@ _WINDOWHASFOCUS (function)|returns true (-1) if the current program's window has
 
 ## QB64 Phoenix Edition
 The QBJS project began during the period in which there was a single QB64 fork maintained by the [QB64 Team](https://github.com/QB64Team/qb64).
-Since that time the QB64 Team was dissolved and new, separate forks were created to carry on QB64 mainenance/development.
+Since that time the QB64 Team was dissolved and new, separate forks were created to carry on QB64 maintenance/development.
 The goals of QBJS are to maintain compatibility with this core, QB64 functionality which is common between each
-of the descendents of the original QB64 project. Of the current forks, the [QB64 Phoenix Edition](https://www.qb64phoenix.com/) has emerged as
+of the descendants of the original QB64 project. Of the current forks, the [QB64 Phoenix Edition](https://www.qb64phoenix.com/) has emerged as
 the only known fork with ongoing, active development.  While full compatibility with descendent forks are not
 a stated goal of the QBJS project, for convenience, additions to the QB64 Core are being tracked here.  In many cases
 corresponding functionality has already been implemented in QBJS via the [QBJS standard libraries](https://github.com/boxgaming/qbjs/wiki/Supported-Keywords#qbjs-standard-modules).  However,
