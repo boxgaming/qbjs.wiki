@@ -21,7 +21,7 @@ This release contains a significant update to the standard QBJS extension librar
 
 
 ## Language/Compatibility Enhancements
-This release contains a number of important language support updates which should greatly enhance the compatibility of QBJS with QBasic and QB64.
+This release contains a number of important language support updates to further enhance the compatibility of QBJS with QBasic and QB64.
 
 * Programs can now utilize the [$Include](https://github.com/QB64Official/qb64/wiki/$INCLUDE) metacommand to include source code from additional source files. 
 * INPUT keyword will now utilize the virtual keyboard on mobile devices.
@@ -47,10 +47,11 @@ Finally, a number of additional QB64PE-specific keywords can be supported via an
 
 Once included the following additional methods will be available:  
 * _BASE64ENCODE$, _BASE64DECODE$, _CLAMP, _ColorChooserDialog, _DECODEURL$, _ENCODEURL$,
- _FULLPATH$, _IIF, _INPUTBOX$, _LOGERROR, _LOGINFO, _LOGMINLEVEL, _LOGMINLEVEL (statement)**,
+ _FULLPATH$, _IIF, _INPUTBOX$, _LOGERROR, _LOGINFO, _LOGMINLEVEL,
  _LOGTRACE, _LOGWARN, _MAX, _MESSAGEBOX (statement), _MESSAGEBOX (function), _MIN, _MOUSEHIDDEN,
  _NOTIFYPOPUP, _READFILE$, _SAVEIMAGE, _TOSTR$, _UFONTHEIGHT, _UPRINTWIDTH, _WRITEFILE
- ** This method does not exist in QB64PE but is added here as a convenience to set the log level
+
+Including this file will also make available additional [QB64PE-specific constants](https://qb64phoenix.com/qb64wiki/index.php/Constants).
 
 Numerous other compatibility enhancements and fixes can be found in the full release notes below.
 
