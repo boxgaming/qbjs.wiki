@@ -43,9 +43,11 @@ This release now supports the following features which are present in the QB64PE
 * The parser has also been updated to allow main module code between and after SUB and FUNCTION definitions.
 
 Finally, a number of additional QB64PE-specific keywords can be supported via an optional include file.  To enable this support, add the following line to the top of your program:
-```'$Include: 'lib/compatibility/qb64pe.bi'```
+```
+'$Include: 'lib/compatibility/qb64pe.bi'
+```
 
-Once included the following additional methods will be available:  
+Once included, the following additional methods will be available:  
 * _BASE64ENCODE$, _BASE64DECODE$, _CLAMP, _ColorChooserDialog, _DECODEURL$, _ENCODEURL$,
  _FULLPATH$, _IIF, _INPUTBOX$, _LOGERROR, _LOGINFO, _LOGMINLEVEL,
  _LOGTRACE, _LOGWARN, _MAX, _MESSAGEBOX (statement), _MESSAGEBOX (function), _MIN, _MOUSEHIDDEN,
