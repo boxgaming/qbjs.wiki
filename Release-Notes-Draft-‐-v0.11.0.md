@@ -4,10 +4,10 @@ Try out the release online here: https://boxgaming.github.io/qbjs/
 
 ## New Language Features
 ### Import
-Major updates to Import functionality to allow nested imports and relative import paths (#193)
+This release includes a major update to [Import](https://github.com/boxgaming/qbjs/wiki/Import) functionality.  The Import keyword provides the ability to include library modules from external source files.  Prior to this release, Import statements could only be used in the main program.  With this release that restriction has been removed and Import statements can appear in nested imported modules. The same library can now be imported multiple times.  Support for relative import paths has also been included as part of the update.
 
 ### Standard Library Additions
-This release contains a significant update to the standard QBJS extension libraries.
+This release contains a significant number of additions to the standard QBJS extension libraries.  Three new libraries: Array Utilities, Object Utilities, and the System Library, have been added to provide greater access to lower-level Javascript functionality using QBasic syntax.  The Dom library has been greatly expanded to provide more event handling and process control.
 
 |Library                                                               |Description|Methods Added|
 |----------------------------------------------------------------------|-----------|-------------|
@@ -19,6 +19,8 @@ This release contains a significant update to the standard QBJS extension librar
 |**[Unit Testing](#unit-testing)** <sup>NEW</sup><br/>```lib/test/unit-test.bas```|Provides methods for creating unit tests.|AssertEquals, AssertTrue, AssertFalse
 |[Dom](#dom)                          <br/>```lib/web/dom.bas```       |Provides access to the current web page's document object model.|DialogClose, DialogShow, DialogShowModal, Document, GetAttribute, GetAttributeNames, GetElementsByClassName, HasFocus, Focus, RequestAnimationFrame, RequestFullscreen, SelectAll, SetAttribute, StopPropagation, Window
 
+### Unit Test Framework
+A new Unit Test library provides basic functionality to create unit tests using the simple assertion methods.  A suite of unit tests has been developed using this library to regression test QBJS itself.  The tests can be found in the project [test](https://github.com/boxgaming/qbjs/tree/main/test) directory.  With each subsequent release more tests will be added to this suite to expand the test coverage.
 
 ## Language/Compatibility Enhancements
 This release contains a number of important language support updates to further enhance the compatibility of QBJS with QBasic and QB64.
@@ -87,9 +89,9 @@ Numerous other compatibility enhancements and fixes can be found in the full rel
   - Dom Library
     - Add event and process control methods to Dom extension library (#185)
     - Added accessor methods for window and document objects
-    - Added Attribute access methods. Added GetElementsByClassName. Updated to utilize Sys and JSArrray libraries.
+    - Added Attribute access methods. 
+    - Added GetElementsByClassName.
   - String Library
-    - Updated to utilize Sys and JSArrray libraries.
     - Added explicit string conversion to all applicable methods
     - Added FormatUsing, a new utility function to the which uses the same formatting logic as "PRINT USING".
   - FS Library
@@ -99,7 +101,7 @@ Numerous other compatibility enhancements and fixes can be found in the full rel
     - Added standard library for interacting with native javascript arrays (#183)
   - System Library
     - Added system library to allow invocation of any javascript method as well as low-level utility methods
-    - Added ability to create a new native javascript object. Moved setTimeOut from web\dom to lang\system library
+    - Added ability to create a new native Javascript object.
   - Object Library
     - Added new low-level library for working with objects. Updated compiler to be able to use imported libraries.
 - Added new unit test framework
@@ -107,7 +109,7 @@ Numerous other compatibility enhancements and fixes can be found in the full rel
 ### IDE Updates
 - Fixed issue preventing focus from being correctly set back to the editor when selecting a method from the methods (f2) dialog.
 - IDE - Updated to escape html written to console as part of an error message
-- Add link in About dialog to wiki page with open source attributions and licenses. (#135)
+- Added link in About dialog to wiki page with open source attributions and licenses. (#135)
 
 ### General Fixes
 - Added missing FreeFile keyword implementation
