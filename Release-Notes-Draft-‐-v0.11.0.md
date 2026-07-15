@@ -105,7 +105,7 @@ Numerous other compatibility enhancements and fixes can be found in the full rel
 - Added new unit test framework
 
 ### IDE Updates
-- Fixed issue preventing focus from being correctly set back to the editor when selecting a method from the methods (f2) dialog.*** - is it though??
+- Fixed issue preventing focus from being correctly set back to the editor when selecting a method from the methods (f2) dialog.
 - IDE - Updated to escape html written to console as part of an error message
 - Add link in About dialog to wiki page with open source attributions and licenses. (#135)
 
