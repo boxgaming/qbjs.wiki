@@ -512,7 +512,7 @@ In addition to the keywords listed below, a large list of [QB64PE-specific const
 |[_LOGERROR](https://qb64phoenix.com/qb64wiki/index.php/LOGERROR)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_
 |[_LOGINFO](https://qb64phoenix.com/qb64wiki/index.php/LOGINFO)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_
 |[_LOGMINLEVEL](https://qb64phoenix.com/qb64wiki/index.php/LOGMINLEVEL)|Full|_Available in 0.11.0_
-_LOGMINLEVEL (statement)|N/A|This method does not exist in QB64PE but is added here as a convenience to set the log level.
+|_LOGMINLEVEL (statement)|N/A|This method does not exist in QB64PE but is added here as a convenience to set the log level.
 |[_LOGTRACE](https://qb64phoenix.com/qb64wiki/index.php/LOGTRACE)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_
 |[_LOGWARN](https://qb64phoenix.com/qb64wiki/index.php/LOGWARN)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_
 |[_MAX](https://qb64phoenix.com/qb64wiki/index.php/MAX)|Full|_Available in 0.11.0_
