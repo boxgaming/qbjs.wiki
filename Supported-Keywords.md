@@ -487,10 +487,10 @@ the only known fork with ongoing, active development.  While full compatibility 
 a stated goal of the QBJS project, for convenience, additions to the QB64 Core are being tracked here.
 |Keyword|Support|Notes|
 |-------|-------|-------|
-[$INCLUDEONCE](https://qb64phoenix.com/qb64wiki/index.php/$INCLUDEONCE)|Full|_Available in 0.11.0_|
-[_ANDALSO](https://qb64phoenix.com/qb64wiki/index.php/ANDALSO)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
-[_NEGATE](https://qb64phoenix.com/qb64wiki/index.php/NEGATE)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
-[_ORELSE](https://qb64phoenix.com/qb64wiki/index.php/ORELSE)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
+|[$INCLUDEONCE](https://qb64phoenix.com/qb64wiki/index.php/$INCLUDEONCE)|Full|_Available in 0.11.0_|
+|[_ANDALSO](https://qb64phoenix.com/qb64wiki/index.php/ANDALSO)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
+|[_NEGATE](https://qb64phoenix.com/qb64wiki/index.php/NEGATE)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
+|[_ORELSE](https://qb64phoenix.com/qb64wiki/index.php/ORELSE)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
 
 The majority of the QB64PE-specific keywords are provided through an optional include file which can be enabled by adding the following line at the top of the program:
 ```qbasic
