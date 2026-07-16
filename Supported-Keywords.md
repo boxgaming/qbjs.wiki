@@ -512,12 +512,12 @@ In addition to the keywords listed below, a large list of [QB64PE-specific const
 |[_LogError](https://qb64phoenix.com/qb64wiki/index.php/LOGERROR)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
 |[_LogInfo](https://qb64phoenix.com/qb64wiki/index.php/LOGINFO)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
 |[_LogMinLevel](https://qb64phoenix.com/qb64wiki/index.php/LOGMINLEVEL)|Full|_Available in 0.11.0_|
-|_LogMinLevel (statement)|N/A|This method does not exist in QB64PE but is added here as a convenience to set the log level.|
+|_LogMinLevel&nbsp;(statement)|N/A|This method does not exist in QB64PE but is added here as a convenience to set the log level.|
 |[_LogTrace](https://qb64phoenix.com/qb64wiki/index.php/LOGTRACE)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
 |[_LogWarn](https://qb64phoenix.com/qb64wiki/index.php/LOGWARN)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
 |[_Max](https://qb64phoenix.com/qb64wiki/index.php/MAX)|Full|_Available in 0.11.0_|
-|[_MessageBox (statement)](https://qb64phoenix.com/qb64wiki/index.php/MESSAGEBOX)|Full|_Available in 0.11.0_|
-|[_MessageBox (function)](https://qb64phoenix.com/qb64wiki/index.php/MESSAGEBOX_(function))|Full|_Available in 0.11.0_|
+|[_MessageBox&nbsp;(statement)](https://qb64phoenix.com/qb64wiki/index.php/MESSAGEBOX)|Full|_Available in 0.11.0_|
+|[_MessageBox&nbsp;(function)](https://qb64phoenix.com/qb64wiki/index.php/MESSAGEBOX_(function))|Full|_Available in 0.11.0_|
 |[_Min](https://qb64phoenix.com/qb64wiki/index.php/MIN)|Full|_Available in 0.11.0_|
 |[_MouseHidden](https://qb64phoenix.com/qb64wiki/index.php/MOUSEHIDDEN)|Full|_Available in 0.11.0_|
 |[_NotifyPopup](https://qb64phoenix.com/qb64wiki/index.php/NOTIFYPOPUP)|Full|_Available in 0.11.0_|
