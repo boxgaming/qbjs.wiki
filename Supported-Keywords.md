@@ -488,10 +488,10 @@ the only known fork with ongoing, active development.  While full compatibility 
 a stated goal of the QBJS project, for convenience, additions to the QB64 Core are being tracked here.
 |Keyword|Support|Notes|
 |-------|-------|-------|
-|[$INCLUDEONCE](https://qb64phoenix.com/qb64wiki/index.php/$INCLUDEONCE)|Full|_Available in 0.11.0_|
-|[_ANDALSO](https://qb64phoenix.com/qb64wiki/index.php/ANDALSO)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
-|[_NEGATE](https://qb64phoenix.com/qb64wiki/index.php/NEGATE)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
-|[_ORELSE](https://qb64phoenix.com/qb64wiki/index.php/ORELSE)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
+|[$IncludeOnce](https://qb64phoenix.com/qb64wiki/index.php/$INCLUDEONCE)|Full|_Available in 0.11.0_|
+|[_AndAlso](https://qb64phoenix.com/qb64wiki/index.php/ANDALSO)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
+|[_Negate](https://qb64phoenix.com/qb64wiki/index.php/NEGATE)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
+|[_OrElse](https://qb64phoenix.com/qb64wiki/index.php/ORELSE)|Full|The underscore ( _ ) prefix is optional in QBJS.<br/>_Available in 0.11.0_|
 
 The majority of the QB64PE-specific keywords are provided through an optional include file which can be enabled by adding the following line at the top of the program:
 ```qbasic
@@ -500,29 +500,29 @@ The majority of the QB64PE-specific keywords are provided through an optional in
 In addition to the keywords listed below, a large list of [QB64PE-specific constants](https://qb64phoenix.com/qb64wiki/index.php/Constants) will also be available when the compatibility file is included.  
 |Keyword|Support|Notes|
 |-------|-------|-------|
-|[_BASE64ENCODE$](https://qb64phoenix.com/qb64wiki/index.php/BASE64ENCODE$)|Full|_Available in 0.11.0_|
-|[_BASE64DECODE$](https://qb64phoenix.com/qb64wiki/index.php/BASE64DECODE$)|Full|_Available in 0.11.0_|
-|[_CLAMP](https://qb64phoenix.com/qb64wiki/index.php/CLAMP)|Full|_Available in 0.11.0_|
-|[_COLORCHOOSERDIALOG](https://qb64phoenix.com/qb64wiki/index.php/COLORCHOOSERDIALOG)|Full|_Available in 0.11.0_|
-|[_DECODEURL$](https://qb64phoenix.com/qb64wiki/index.php/DECODEURL$)|Full|_Available in 0.11.0_|
-|[_ENCODEURL$](https://qb64phoenix.com/qb64wiki/index.php/ENCODEURL$)|Full|_Available in 0.11.0_|
-|[_FULLPATH$](https://qb64phoenix.com/qb64wiki/index.php/FULLPATH$)|Partial|All returned paths replace any backslashes with forward slashes.<br/>_Available in 0.11.0_|
+|[_Base64Encode$](https://qb64phoenix.com/qb64wiki/index.php/BASE64ENCODE$)|Full|_Available in 0.11.0_|
+|[_Base64Decode$](https://qb64phoenix.com/qb64wiki/index.php/BASE64DECODE$)|Full|_Available in 0.11.0_|
+|[_Clamp](https://qb64phoenix.com/qb64wiki/index.php/CLAMP)|Full|_Available in 0.11.0_|
+|[_ColorChooserDialog](https://qb64phoenix.com/qb64wiki/index.php/COLORCHOOSERDIALOG)|Full|_Available in 0.11.0_|
+|[_DecodeURL$](https://qb64phoenix.com/qb64wiki/index.php/DECODEURL$)|Full|_Available in 0.11.0_|
+|[_EncodeURL$](https://qb64phoenix.com/qb64wiki/index.php/ENCODEURL$)|Full|_Available in 0.11.0_|
+|[_FullPath$](https://qb64phoenix.com/qb64wiki/index.php/FULLPATH$)|Partial|All returned paths replace any backslashes with forward slashes.<br/>_Available in 0.11.0_|
 |[_IIF](https://qb64phoenix.com/qb64wiki/index.php/IIF)|Full|_Available in 0.11.0_|
-|[_INPUTBOX$](https://qb64phoenix.com/qb64wiki/index.php/INPUTBOX$)|Full|_Available in 0.11.0_|
-|[_LOGERROR](https://qb64phoenix.com/qb64wiki/index.php/LOGERROR)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
-|[_LOGINFO](https://qb64phoenix.com/qb64wiki/index.php/LOGINFO)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
-|[_LOGMINLEVEL](https://qb64phoenix.com/qb64wiki/index.php/LOGMINLEVEL)|Full|_Available in 0.11.0_|
-|_LOGMINLEVEL (statement)|N/A|This method does not exist in QB64PE but is added here as a convenience to set the log level.|
-|[_LOGTRACE](https://qb64phoenix.com/qb64wiki/index.php/LOGTRACE)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
-|[_LOGWARN](https://qb64phoenix.com/qb64wiki/index.php/LOGWARN)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
-|[_MAX](https://qb64phoenix.com/qb64wiki/index.php/MAX)|Full|_Available in 0.11.0_|
-|[_MESSAGEBOX (statement)](https://qb64phoenix.com/qb64wiki/index.php/MESSAGEBOX)|Full|_Available in 0.11.0_|
-|[_MESSAGEBOX (function)](https://qb64phoenix.com/qb64wiki/index.php/MESSAGEBOX_(function))|Full|_Available in 0.11.0_|
-|[_MIN](https://qb64phoenix.com/qb64wiki/index.php/MIN)|Full|_Available in 0.11.0_|
-|[_MOUSEHIDDEN](https://qb64phoenix.com/qb64wiki/index.php/MOUSEHIDDEN)|Full|_Available in 0.11.0_|
-|[_NOTIFYPOPUP](https://qb64phoenix.com/qb64wiki/index.php/NOTIFYPOPUP)|Full|_Available in 0.11.0_|
-|[_READFILE$](https://qb64phoenix.com/qb64wiki/index.php/READFILE$)|Full|_Available in 0.11.0_|
-|[_SAVEIMAGE](https://qb64phoenix.com/qb64wiki/index.php/SAVEIMAGE)|Partial|Currently, only the PNG file format is supported as an output format.<br/>_Available in 0.11.0_|
-|[_TOSTR$](https://qb64phoenix.com/qb64wiki/index.php/TOSTR$)|Full|_Available in 0.11.0_|
-|[_WRITEFILE](https://qb64phoenix.com/qb64wiki/index.php/WRITEFILE)|Full|_Available in 0.11.0_|
+|[_InputBox$](https://qb64phoenix.com/qb64wiki/index.php/INPUTBOX$)|Full|_Available in 0.11.0_|
+|[_LogError](https://qb64phoenix.com/qb64wiki/index.php/LOGERROR)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
+|[_LogInfo](https://qb64phoenix.com/qb64wiki/index.php/LOGINFO)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
+|[_LogMinLevel](https://qb64phoenix.com/qb64wiki/index.php/LOGMINLEVEL)|Full|_Available in 0.11.0_|
+|_LogMinLevel (statement)|N/A|This method does not exist in QB64PE but is added here as a convenience to set the log level.|
+|[_LogTrace](https://qb64phoenix.com/qb64wiki/index.php/LOGTRACE)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
+|[_LogWarn](https://qb64phoenix.com/qb64wiki/index.php/LOGWARN)|Partial|When the program is run in the QBJS IDE, log output is written to the Console panel.<br/>For compiled programs, log output is written to the browser console.<br/>_Available in 0.11.0_|
+|[_Max](https://qb64phoenix.com/qb64wiki/index.php/MAX)|Full|_Available in 0.11.0_|
+|[_MessageBox (statement)](https://qb64phoenix.com/qb64wiki/index.php/MESSAGEBOX)|Full|_Available in 0.11.0_|
+|[_MessageBox (function)](https://qb64phoenix.com/qb64wiki/index.php/MESSAGEBOX_(function))|Full|_Available in 0.11.0_|
+|[_Min](https://qb64phoenix.com/qb64wiki/index.php/MIN)|Full|_Available in 0.11.0_|
+|[_MouseHidden](https://qb64phoenix.com/qb64wiki/index.php/MOUSEHIDDEN)|Full|_Available in 0.11.0_|
+|[_NotifyPopup](https://qb64phoenix.com/qb64wiki/index.php/NOTIFYPOPUP)|Full|_Available in 0.11.0_|
+|[_ReadFile$](https://qb64phoenix.com/qb64wiki/index.php/READFILE$)|Full|_Available in 0.11.0_|
+|[_SaveImage](https://qb64phoenix.com/qb64wiki/index.php/SAVEIMAGE)|Partial|Currently, only the PNG file format is supported as an output format.<br/>_Available in 0.11.0_|
+|[_ToStr$](https://qb64phoenix.com/qb64wiki/index.php/TOSTR$)|Full|_Available in 0.11.0_|
+|[_WriteFile](https://qb64phoenix.com/qb64wiki/index.php/WRITEFILE)|Full|_Available in 0.11.0_|
 
