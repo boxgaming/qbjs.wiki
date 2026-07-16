@@ -24,10 +24,7 @@ _CALLS (non-BASIC call statement)_|_Not implemented in QB64._|
 _CDECL (DECLARE (non-BASIC statement))_|_Not implemented in QB64._|
 CHAIN (statement)|sends a program to another specified program module or compiled program.|
 CLEAR (statement)|sets all variable and array values to zero number values or empty STRINGs.|
-COMMON (statement)|sets a variable name as shared by CHAINed program modules.|
-CVD (function)|returns the DOUBLE numerical value of an 8 byte MKD$ STRING.|[#72](https://github.com/boxgaming/qbjs/issues/72)
 CVDMBF (function)|returns the DOUBLE numerical value of a MKDMBF$ STRING.|[#73](https://github.com/boxgaming/qbjs/issues/73)
-CVS (function)|returns the SINGLE numerical value of a 4 byte MKS$ STRING.|[#72](https://github.com/boxgaming/qbjs/issues/72)
 CVSMBF (function)|returns the SINGLE numerical value of a MKSMBF$ STRING.|[#73](https://github.com/boxgaming/qbjs/issues/73)
 _DATE$ (statement)_|_sets the date of the Operating System using a mm-dd-yyyy STRING format. (Not implemented in QB64)_|
 DECLARE (BASIC statement)|declares a SUB or FUNCTION procedure at the start of a program. Not required in QB64.|
@@ -74,9 +71,7 @@ LPOS (function)|returns the printer head position.|
 LPRINT (statement)|sends STRING data to the default LPT or USB printer.|
 LPRINT USING (statement)|sends template formatted text to the default LPT or USB printer.|
 LSET (statement)|left justifies the text in a string so that there are no leading spaces.|
-MKD$ (function)|returns an 8 byte ASCII STRING representation of a DOUBLE numerical value.|[#72](https://github.com/boxgaming/qbjs/issues/72)
 MKDMBF$ (function)|returns an 8 byte Microsoft Binary Format STRING representation of a DOUBLE numerical value.|[#73](https://github.com/boxgaming/qbjs/issues/73)
-MKS$ (function)|returns a 4 byte ASCII STRING representation of a SINGLE numerical value.|[#72](https://github.com/boxgaming/qbjs/issues/72)
 MKSMBF$ (function)|returns an 8 byte Microsoft Binary Format STRING representation of a DOUBLE numerical value.|[#73](https://github.com/boxgaming/qbjs/issues/73)
 OFF (event statement)|turns off all ON event checking.|
 ON COM(n) (statement)|sets up a COM port event procedure call.|
@@ -275,67 +270,36 @@ operators _AndAlso and _OrElse, borrowed from Visual Basic, will be included in 
 Keyword|Summary|Issue&nbsp;#
 -------|-------|-------
 $EMBED|used to embed any designated file (e.g. images, sounds, fonts and all other file types) into the compiled EXE file.
-$INCLUDEONCE|when placed in include files, prevents that file's contents from being injected multiple times into a program, even if the file is included multiple times directly or indirectly through other include files.|[#196](https://github.com/boxgaming/qbjs/issues/196)
 $UNSTABLE|exists as a way to allow usage of new language features before they are finalized as part of the language.
 $FORMAT|controls the code formatting behavior of the IDE and the -y command line switch (formatting mode).
 $USELIBRARY|used to include a library from the QB64-PE Libraries Pack add-on.
 _ADLER32|returns the Adler-32 checksum of any arbitrary string.
-_ANDALSO|a boolean logical operator that performs short-circuiting logical conjunction on two expressions.|[#187](https://github.com/boxgaming/qbjs/issues/187)
-_BASE64ENCODE$|encodes a string containing binary or textual data into Base64 format.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include
-_BASE64DECODE$|decodes a Base64-encoded string back to its original binary or textual representation.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _BRIGHTNESS32|returns the brightness value (HSB colorspace) of a given 32-bit ARGB color.
 _CAST|performs a C-like cast of a numerical value to a specified numerical type.
-_CLAMP|forces the given numeric value into a specific range, returning either the given value as is, or the closest boundary if the range is exceeded.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_COLORCHOOSERDIALOG|displays a standard color picker dialog box.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include
 _COMPILEDATE$|returns the date when a program was compiled.
 _COMPILETIME$|returns the time in the day when a program was compiled.
 _COMPILERVERSION$|returns the QB64-PE compiler version used to compile a program.
 _CRC32|returns the Crc-32 checksum of any arbitrary string.
-_DECODEURL$|the counterpart for _ENCODEURL$, it returns the decoded plain text URL of the given encoded URL.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _EMBEDDED$|used to recall the data of a file which was earlier embedded into the EXE file using the $EMBED metacommand.
-_ENCODEURL$|returns the so called percent encoded representation of the given URL.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _FILES$|returns a file or directory name that matches the specified pattern.
-_FULLPATH$|returns an absolute or full path name for the specified relative path name.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _HSB32|specifies a color using the HSB colorspace and returns the 32-bit ARGB color value representing the color with the specified hue, saturation and brightness.
 _HSBA32|specifies a color using the HSB colorspace and returns the 32-bit ARGB color value representing the color with the specified hue, saturation, brightness and opacity level (alpha channel).
 _HUE32|returns the hue value (HSB colorspace) of a given 32-bit ARGB color.
-_IIF|a conditional operator-like feature allowing conditional evaluations with short-circuiting behavior.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_INPUTBOX$|displays a prompt in a dialog box|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_LOGERROR|writes a log message at the Error level with an accompanying stacktrace.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_LOGINFO|writes a log message at the Information level.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_LOGMINLEVEL|returns the current minimum logging level that is being output.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_LOGTRACE|statement writes a log message at the Trace level.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_LOGWARN|writes a log message at the Warning level.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_MAX|returns the greater of two given numeric values.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include
 _MD5$|returns the MD5 hash value of any arbitrary string.
-_MESSAGEBOX (statement)|displays a message dialog box.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_MESSAGEBOX (function)|displays a message dialog box, which presents a message and returns the button ID clicked by the user.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_MIN|returns the lesser of two given numeric values.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
-_MOUSEHIDDEN|returns a boolean value according to the current mouse cursor state (hidden or visible).|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include
 _MIDISOUNDBANK|enables _SNDOPEN to use an external FM Bank or SoundFont when playing MIDI files.
-_NEGATE|a boolean logical operator that will change a false statement to a true one and vice-versa.|[#187](https://github.com/boxgaming/qbjs/issues/187)
-_NOTIFYPOPUP|shows a system notification.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include
 _OPENFILEDIALOG$|displays a standard dialog box that prompts the user to open a file.
-_ORELSE|a boolean logical operator that performs short-circuiting inclusive logical disjunction on two expressions.|[#187](https://github.com/boxgaming/qbjs/issues/187)
-_READFILE$|returns the complete contents of a file in a single string, but without the usual overhead.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _RETAIN|preserves the current contents of dynamic arrays, when resizing or changing indices.
 _ROR|rotates the bits of a numerical value to the right.
 _ROL|rotates the bits of a numerical value to the left.
 _SATURATION32|returns the saturation value (HSB colorspace) of a given 32-bit ARGB color.
 _SAVEFILEDIALOG$|displays a standard dialog box that prompts the user to save a file.
-_SAVEIMAGE|saves the contents of an image or screen page to an image file.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _SELECTFOLDERDIALOG$|displays a dialog box that enables the user to select a folder (directory).
 _SNDRAWBATCH|plays a batch of sound wave sample frequencies created by a program. 
 _STATUSCODE|gives the HTTP status code of an HTTP response that was opened using _OPENCLIENT.
-_TOSTR$|returns the STRING representation of a numerical value. It's a successor of the legacy STR$ function.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
 _UCHARPOS|calculates the starting pixel positions of every codepoint of the text string (0 being the starting pixel position of the first codepoint).
-_UFONTHEIGHT|returns the global glyph height (incl. ascender/descender) of a font loaded by _LOADFONT.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
+_UFONTHEIGHT|returns the global glyph height (incl. ascender/descender) of a font loaded by _LOADFONT.| 
 _ULINESPACING|returns the vertical line spacing (distance between two consecutive baselines) in pixels.
-_UPRINTWIDTH|returns the width in pixels of the text string specified.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include 
+_UPRINTWIDTH|returns the width in pixels of the text string specified.| 
 _UPRINTSTRING|prints ASCII / UNICODE text strings using graphic column and row coordinate positions.
-_WAVE|defines the waveform shape for a specified audio channel when used with SOUND or PLAY.
-_WRITEFILE|writes a string into a new file, overwriting an existing file of the same name.|[#195](https://github.com/boxgaming/qbjs/issues/195) - via $Include|
+_WAVE|defines the waveform shape for a specified audio channel when used with SOUND or PLAY.|
 
-In addition to the keywords above the Phoenix Edition has also added the following large list of predefined constants:  
-https://qb64phoenix.com/qb64wiki/index.php/Constants  
-_Support will be added via $Include - [#195](https://github.com/boxgaming/qbjs/issues/195)_
