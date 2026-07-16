@@ -16,7 +16,7 @@ This release contains a significant number of additions to the standard QBJS ext
 |**[Object Utilities](#object-utilities) <sup>NEW</sup>**<br/>```lib/lang/object.bas```|Provides extended functionality for interacting with JavaScript objects.|Assign, GetProperty, HasProperty, Keys, SetProperty, RemoveProperty
 |[String Utilities](#string-utilities)<br/>```lib/lang/string.bas```   |Provides extended common string utility methods.|FormatUsing
 |**[System Library](#system-library) <sup>NEW</sup><br/>**```lib/lang/system.bas```   |Provides low-level system access.|Await, Call, Construct, IsRunning, SetTimeout, TypeOf, TimeInMillis, ToFloat, ToInteger, ToBoolean, ToString
-|**[Unit Testing](#unit-testing)** <sup>NEW</sup><br/>```lib/test/unit-test.bas```|Provides methods for creating unit tests.|AssertEquals, AssertTrue, AssertFalse
+|**[Unit Testing](#unit-testing) <sup>NEW</sup>**<br/>```lib/test/unit-test.bas```|Provides methods for creating unit tests.|AssertEquals, AssertTrue, AssertFalse
 |[Dom](#dom)                          <br/>```lib/web/dom.bas```       |Provides access to the current web page's document object model.|DialogClose, DialogShow, DialogShowModal, Document, GetAttribute, GetAttributeNames, GetElementsByClassName, HasFocus, Focus, RequestAnimationFrame, RequestFullscreen, SelectAll, SetAttribute, StopPropagation, Window
 
 ### Unit Test Framework
@@ -51,9 +51,9 @@ Finally, a number of additional QB64PE-specific keywords can be supported via an
 
 Once included, the following additional methods will be available:  
 * _BASE64ENCODE$, _BASE64DECODE$, _CLAMP, _ColorChooserDialog, _DECODEURL$, _ENCODEURL$,
- _FULLPATH$, _IIF, _INPUTBOX$, _LOGERROR, _LOGINFO, _LOGMINLEVEL,
- _LOGTRACE, _LOGWARN, _MAX, _MESSAGEBOX (statement), _MESSAGEBOX (function), _MIN, _MOUSEHIDDEN,
- _NOTIFYPOPUP, _READFILE$, _SAVEIMAGE, _TOSTR$, _UFONTHEIGHT, _UPRINTWIDTH, _WRITEFILE
+ _FULLPATH$, _IIF, _INPUTBOX$, _LOGERROR, _LOGINFO, _LOGMINLEVEL, _LOGTRACE, _LOGWARN,
+ _MAX, _MESSAGEBOX (statement), _MESSAGEBOX (function), _MIN, _MOUSEHIDDEN,
+ _NOTIFYPOPUP, _READFILE$, _SAVEIMAGE, _TOSTR$, _WRITEFILE
 
 Including this file will also make available additional [QB64PE-specific constants](https://qb64phoenix.com/qb64wiki/index.php/Constants).
 
