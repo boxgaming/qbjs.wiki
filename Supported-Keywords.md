@@ -523,6 +523,6 @@ _LOGMINLEVEL (statement)|N/A|This method does not exist in QB64PE but is added h
 [_NOTIFYPOPUP](https://qb64phoenix.com/qb64wiki/index.php/NOTIFYPOPUP)|Full|_Available in 0.11.0_
 [_READFILE$](https://qb64phoenix.com/qb64wiki/index.php/READFILE$)|Full|_Available in 0.11.0_
 [_SAVEIMAGE](https://qb64phoenix.com/qb64wiki/index.php/SAVEIMAGE)|Partial|Currently, only the PNG file format is supported as an output format.<br/>_Available in 0.11.0_
-[_TOSTR$](https://qb64phoenix.com/qb64wiki/index.php/TOSTR$)|Full|_Available in 0.11.0
-[_WRITEFILE](https://qb64phoenix.com/qb64wiki/index.php/WRITEFILE)|Full|_Available in 0.11.0_
+[_TOSTR$](https://qb64phoenix.com/qb64wiki/index.php/TOSTR$)|Full|_Available in 0.11.0_
+[_WRITEFILE](https://qb64phoenix.com/qb64wiki/index.php/WRITEFILE)|Full|_Available in 0.11.0_|
 
