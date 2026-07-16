@@ -3,7 +3,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 * [QB64 Keywords](#qb64-keywords)
 * [QBJS Keywords](#qbjs-keywords)
 * [QBJS Standard Modules](#qbjs-standard-modules)
-* [QB64PE Keywords](#qb64pe-keywords)
+* _[QB64PE Keywords](#qb64pe-keywords)_
 
 ## QBasic 4.5 Keywords
 |Keyword|Support|Notes|
@@ -24,10 +24,13 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[CSng](https://github.com/QB64Official/qb64/wiki/CSNG)|Limited|This method only returns the original value with no transformation.|
 |[Color](https://github.com/QB64Official/qb64/wiki/COLOR)|Partial|RGB colors only supported when created with one of the supported RGB functions. <br/>Legacy 256 color table supported regardless of screen mode.|
 |[Command$](https://github.com/QB64Official/qb64/wiki/COMMAND$)|Limited|Always returns an empty string|
+|[Common](https://github.com/QB64Official/qb64/wiki/COMMON)|Full||
 |[Cos](https://github.com/QB64Official/qb64/wiki/COS)|Full||
-|[Csrlin](https://github.com/QB64Official/qb64/wiki/CSRLIN)|Full||
-|[Cvi](https://github.com/QB64Official/qb64/wiki/CVI)|Full||
-|[Cvl](https://github.com/QB64Official/qb64/wiki/CVL)|Full||
+|[CsrLin](https://github.com/QB64Official/qb64/wiki/CSRLIN)|Full||
+|[CVD](https://github.com/QB64Official/qb64/wiki/CVD)|Full|_Available in 0.11.0_|
+|[CVI](https://github.com/QB64Official/qb64/wiki/CVI)|Full||
+|[CVL](https://github.com/QB64Official/qb64/wiki/CVL)|Full||
+|[CVS](https://github.com/QB64Official/qb64/wiki/CVS)|Full|_Available in 0.11.0_|
 |[Data](https://github.com/QB64Official/qb64/wiki/DATA)|Full||
 |[Date$](https://github.com/QB64Official/qb64/wiki/DATE$)|Full||
 |[Dim](https://github.com/QB64Official/qb64/wiki/DIM)|Full||
@@ -71,8 +74,10 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[Mid$ (function)](https://github.com/QB64Official/qb64/wiki/MID$)|Full||
 |[Mid$ (statement)](https://github.com/QB64Official/qb64/wiki/MID$-(statement))|Full||
 |[MkDir](https://github.com/QB64Official/qb64/wiki/MKDIR)|Full||
-|[Mki$](https://github.com/QB64Official/qb64/wiki/MKI$)|Full||
-|[Mkl$](https://github.com/QB64Official/qb64/wiki/MKL$)|Full||
+|[MKD$](https://github.com/QB64Official/qb64/wiki/MKD$)|Full|_Available in 0.11.0_|
+|[MKI$](https://github.com/QB64Official/qb64/wiki/MKI$)|Full||
+|[MKL$](https://github.com/QB64Official/qb64/wiki/MKL$)|Full||
+|[MKS$](https://github.com/QB64Official/qb64/wiki/MKS$)|Full|_Available in 0.11.0_|
 |[Name](https://github.com/QB64Official/qb64/wiki/NAME)|Full||
 |[Oct$](https://github.com/QB64Official/qb64/wiki/OCT$)|Full||
 |[Open](https://github.com/QB64Official/qb64/wiki/OPEN)|Full||
@@ -128,9 +133,9 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Acosh](https://github.com/QB64Official/qb64/wiki/_ACOSH)|Full||
 |[_Alpha](https://github.com/QB64Official/qb64/wiki/_ALPHA)|Partial|Optional imageHandle parameter is not supported|
 |[_Alpha32](https://github.com/QB64Official/qb64/wiki/_ALPHA32)|Full||
-|_Arccot|Full||
-|_Arccsc|Full||
-|_Arcsec|Full||
+|_Arccot|Full|_Undocumented QB64 keyword_|
+|_Arccsc|Full|_Undocumented QB64 keyword_|
+|_Arcsec|Full|_Undocumented QB64 keyword_|
 |[_Asin](https://github.com/QB64Official/qb64/wiki/_ASIN)|Full||
 |[_Asinh](https://github.com/QB64Official/qb64/wiki/_ASINH)|Full||
 |[_Atan2](https://github.com/QB64Official/qb64/wiki/_ATAN2)|Full||
@@ -148,10 +153,10 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_CommandCount](https://github.com/QB64Official/qb64/wiki/_COMMANDCOUNT)|Limited|Always returns 0. Included for compatibility.
 |[_Continue](https://github.com/QB64Official/qb64/wiki/_CONTINUE)|Full||
 |[_Cosh](https://github.com/QB64Official/qb64/wiki/_COSH)|Full||
-|_Cot|Full||
+|_Cot|Full|_Undocumented QB64 keyword_|
 |[_Coth](https://github.com/QB64Official/qb64/wiki/_COTH)|Full||
 |[_CopyImage](https://github.com/QB64Official/qb64/wiki/_COPYIMAGE)|Full||
-|_Csc|Full||
+|_Csc|Full|_Undocumented QB64 keyword_|
 |[_Csch](https://github.com/QB64Official/qb64/wiki/_CSCH)|Full||
 |[_CWD$](https://github.com/QB64Official/qb64/wiki/_CWD$)|Full||
 |[_D2G](https://github.com/QB64Official/qb64/wiki/_D2G)|Full||
@@ -222,8 +227,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_ScreenMove](https://github.com/QB64Official/qb64/wiki/_SCREENMOVE)|Limited|No-op. Included for compatibility.
 |[_ScreenX](https://github.com/QB64Official/qb64/wiki/_SCREENX)|Full||
 |[_ScreenY](https://github.com/QB64Official/qb64/wiki/_SCREENY)|Full||
-|_Sec|Full||
-|_Sech|Full||
+|_Sec|Full|_Undocumented QB64 keyword_|
+|_Sech|Full|_Undocumented QB64 keyword_|
 |[_SetBit](https://github.com/QB64Official/qb64/wiki/_SETBIT)|Full||
 |[_Shl](https://github.com/QB64Official/qb64/wiki/_SHL)|Full||
 |[_Shr](https://github.com/QB64Official/qb64/wiki/_SHR)|Full||
