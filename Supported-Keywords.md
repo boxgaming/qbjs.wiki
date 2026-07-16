@@ -185,6 +185,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_Green32](https://github.com/QB64Official/qb64/wiki/_GREEN32)|Full||
 |[_Height](https://github.com/QB64Official/qb64/wiki/_HEIGHT)|Full||
 |[_Hypot](https://github.com/QB64Official/qb64/wiki/_HYPOT)|Full||
+|[$Include](https://github.com/QB64Official/qb64/wiki/$include)|Full|_Available in 0.11.0_|
 |[_Inflate$](https://github.com/QB64Official/qb64/wiki/_INFLATE$)|Full|
 |[_InStrRev](https://github.com/QB64Official/qb64/wiki/_INSTRREV)|Full||
 |[_KeyClear](https://github.com/QB64Official/qb64/wiki/_KEYCLEAR)|Partial|Option 3 has no effect for buffer parameter as there is no support for INP(&H60) buffer.|
