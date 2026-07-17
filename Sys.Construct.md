@@ -2,10 +2,11 @@ Creates a new instance of a native JavaScript type.
 _Available in release 0.11.0_
 
 ## Syntax
-_obj_ = **Sys.Construct** ( _className$_ [, _arg1_, _arg2_, ... _argN] )
+_obj_ = **Sys.Construct** ( _className$_ [, thisArg, _arg1_, _arg2_, ... _argN] )
 
 ## Parameters
 - The _className$_ parameter specifies the name of the native JavaScript type to create.
+- The optional _thisArg_ parameter specifies the parent scope of the constructor.  If not specified, the global scope will be used.
 - Optional _arg_ parameters will be passed to the type constructor in the order listed. 
 
 ## Example
