@@ -120,4 +120,5 @@ Numerous other compatibility enhancements and fixes can be found in the full rel
 - Fixed bug with RmDir method
 - Fixed JS reserved words as method parameter issue (#199)
 - Fixed CSng and CDbl functions (#200)
+- IncludeJS will now wait for the Javascript to load before continuing execution, unless a callback method is specified.
 
