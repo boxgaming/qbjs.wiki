@@ -195,7 +195,7 @@ End Sub
 ```
 
 ## Metacommands
-QBasic and QB64 support a number of metacommands prefixed with '$' (e.g. $Include, $Dynamic). All metacommands are currently ignored by QBJS with two exceptions.  Any content included between the $If Javascript Then ... $End If will be evaluated as native javascript.
+QBasic and QB64 support a number of metacommands prefixed with '$' (e.g. $Include, $Dynamic). All metacommands are currently ignored by QBJS with three exceptions.  Any content included between the $If Javascript Then ... $End If will be evaluated as native javascript.
 ```qbasic
 Dim n as Integer
 Input "Enter a number: ", n
@@ -233,4 +233,5 @@ $Else
 $End If
 End Sub
 ```
-Full support of the $If, $ElseIf, $Else and $Include metacommands is planned for future inclusion.
+As of release _0.11.0_ the $Include metacommand is supported.  
+Full support of the $If, $ElseIf, $Else metacommands is planned for future inclusion.
