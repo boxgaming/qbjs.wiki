@@ -95,8 +95,6 @@ PCOPY (statement)|swaps two designated memory page images when page swapping is 
 _PLAY(n) (function)_|_returns the number of notes currently in the background music queue. (Not implemented in QB64)_|
 PMAP (function)|returns the physical or WINDOW view graphic coordinates.|
 POKE (statement)|writes a numerical value to a specified segment address in memory.|
-PRINT USING (statement)|prints a template formatted STRING to the SCREEN.|[#107](https://github.com/boxgaming/qbjs/issues/107)
-PRINT USING (file statement)|prints a template formatted STRING to a file.|[#107](https://github.com/boxgaming/qbjs/issues/107)
 PUT (TCP/IP statement)|sends raw data to a user's connection handle.|
 PUT (graphics statement)|places pixel data stored in an INTEGER array to a specified area of the SCREEN.|
 RANDOM (file mode)|creates a file or opens an existing file to GET and PUT records of a set byte size.|[#59](https://github.com/boxgaming/qbjs/issues/59)
