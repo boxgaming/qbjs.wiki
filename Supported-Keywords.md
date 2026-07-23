@@ -88,6 +88,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[PReset](https://github.com/QB64Official/qb64/wiki/PRESET)|Full||
 |[Print](https://github.com/QB64Official/qb64/wiki/PRINT)|Full||
 |[Print (file statement)](https://github.com/QB64Official/qb64/wiki/PRINT-(file-statement))|Full||
+|[Print Using (statement)](https://github.com/QB64Official/qb64/wiki/PRINT-USING)|Full||
+|[PRINT Using (file statement)](https://github.com/QB64Official/qb64/wiki/PRINT-USING-(file-statement))|Full||
 |[PSet](https://github.com/QB64Official/qb64/wiki/PSET)|Full||
 |[Put](https://github.com/QB64Official/qb64/wiki/PUT)|Full||
 |[Randomize](https://github.com/QB64Official/qb64/wiki/RANDOMIZE)|Full||
