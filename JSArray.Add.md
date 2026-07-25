@@ -1,6 +1,5 @@
 Adds the specified elements to the end of an array.  
 _This method is functionally identical to the [Push](JSArray.Push) method._  
-_Available in release 0.11.0_
 
 ## Syntax
 **JSArray.Add** _a_, _item1_ [, _item2_, ... _itemN_]
