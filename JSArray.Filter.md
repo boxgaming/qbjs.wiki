@@ -1,5 +1,4 @@
 Returns false if it finds an element in the array that does not satisfy the provided testing function. Otherwise, it returns true.  
-_Available in release 0.11.0_
 
 ## Syntax
 _filteredArray_ = **JSArray.Filter** ( _a_, _callbackFn_ )
