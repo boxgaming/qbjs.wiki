@@ -1,6 +1,5 @@
 Applies a function against an accumulator and each value of the array (from right-to-left) to reduce it to a single value.  
 See also [JSArray.Reduce](JSArray.Reduce) for left-to-right.  
-_Available in release 0.11.0_
 
 ## Syntax
 **JSArray.ReduceRight** _a_, _callbackFn_ [,_initialValue_]
