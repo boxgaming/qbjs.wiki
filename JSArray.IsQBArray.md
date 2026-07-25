@@ -1,6 +1,5 @@
 Detects whether the specified variable is a QBasic array.  
 The result is returned as a QBasic-style boolean: 0 for False, -1 for True.  
-_Available in release 0.11.0_
 
 ## Syntax
 _result%_ = **JSArray.IsQBArray** ( _a_  )
