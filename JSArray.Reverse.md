@@ -1,5 +1,4 @@
 Reverses the order of the elements in an array.  
-_Available in release 0.11.0_
 
 ## Syntax
 **JSArray.Reverse** _a_
