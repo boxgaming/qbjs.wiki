@@ -1,5 +1,4 @@
-Formats a string using the same format pattern as the PRINT USING keyword.  
-_Available in release 0.11.0_
+Formats a string using the same format pattern as the PRINT USING keyword.
 
 ## Syntax
 _result$_ = **String.FormatUsing** ( _s$_, _format$_ )
