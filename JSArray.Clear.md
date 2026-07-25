@@ -1,5 +1,4 @@
 Removes all values from a given array.  
-_Available in release 0.11.0_
 
 ## Syntax
 **JSArray.Clear** _a_ 
