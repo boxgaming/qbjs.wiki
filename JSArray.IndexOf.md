@@ -1,5 +1,4 @@
 Returns the first index at which a given element can be found in the array, or -1 if it is not present.  
-_Available in release 0.11.0_
 
 ## Syntax
 _result%_ = **JSArray.IndexOf** ( _a_, _searchElement_ [,_fromIndex%_] )
