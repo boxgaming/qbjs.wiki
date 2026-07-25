@@ -1,5 +1,4 @@
 Returns false (0) if it finds an element in the array that does not satisfy the provided testing function. Otherwise, it returns true (-1).  
-_Available in release 0.11.0_
 
 ## Syntax
 _result_ = **JSArray.Every** ( _a_, _callbackFn_ )
