@@ -1,5 +1,4 @@
 Returns the last index at which a given element can be found in the array, or -1 if it is not present. The array is searched backwards, starting at fromIndex. 
-_Available in release 0.11.0_
 
 ## Syntax
 _result%_ = **JSArray.LastIndexOf** ( _a_, _searchElement_ [,_fromIndex%_] )
