@@ -1,5 +1,4 @@
 Adds the specified elements to the beginning of an array.  
-_Available in release 0.11.0_
 
 ## Syntax
 **JSArray.Unshift** _a_, _item1_ [, _item2_, ... _itemN_]
