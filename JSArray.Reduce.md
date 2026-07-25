@@ -1,5 +1,4 @@
 Executes a user-supplied "reducer" callback function on each element of the array, in order, passing in the return value from the calculation on the preceding element. The final result of running the reducer across all elements of the array is a single value.  
-_Available in release 0.11.0_
 
 ## Syntax
 **JSArray.Reduce** _a_, _callbackFn_ [,_initialValue_]
