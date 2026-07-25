@@ -1,5 +1,4 @@
 Returns a new string by concatenating all of the elements the specified array, separated by commas or a specified separator string.  
-_Available in release 0.11.0_
 
 ## Syntax
 _result_ = **JSArray.Join** ( _a_ [, _separator$_] )
