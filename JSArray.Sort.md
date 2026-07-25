@@ -1,5 +1,4 @@
 Sorts the elements of an array.  
-_Available in release 0.11.0_
 
 ## Syntax
 **JSArray.Sort** _a_ [, _compareFn_]
