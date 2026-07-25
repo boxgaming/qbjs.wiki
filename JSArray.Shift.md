@@ -1,5 +1,4 @@
 Removes the first element from an array and returns that element.  
-_Available in release 0.11.0_
 
 ## Syntax
 _result_ = **JSArray.Shift** ( _a_ )
