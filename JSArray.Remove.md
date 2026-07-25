@@ -1,5 +1,4 @@
 Removes one or more elements from an array at a specified index location.  
-_Available in release 0.11.0_
 
 ## Syntax
 **JSArray.Remove** _a_, _start%_ [, _deleteCount%_]
