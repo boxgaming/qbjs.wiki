@@ -1,5 +1,4 @@
 Changes the contents of an array by removing or replacing existing elements and/or adding new elements in place.  
-_Available in release 0.11.0_
 
 ## Syntax
 **JSArray.Splice** _a_, _start%_ [, _deleteCount%_, _item1_, _item2_ ..., _itemN_]
