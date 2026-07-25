@@ -1,5 +1,4 @@
 Returns a copy of a portion of an array into a new array object selected from a specified starting and ending index.  
-_Available in release 0.11.0_
 
 ## Syntax
 _newArray_ = **JSArray.Slice** ( _a_, _start%_ [, _end%_] )
