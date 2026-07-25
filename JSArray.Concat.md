@@ -1,5 +1,4 @@
 Concatenates one or more variables and/or arrays into a new array.  
-_Available in release 0.11.0_
 
 ## Syntax
 _newArray_ = **JSArray.Concat** (_a_, _item1_ [, _item2_, ... _itemN_])
