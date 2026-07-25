@@ -1,5 +1,4 @@
 Inserts items(s) into an array at a specified index location.  
-_Available in release 0.11.0_
 
 ## Syntax
 **JSArray.Insert** _a_, _index%_, _item1_ [, _item2_, ... _itemN_]
