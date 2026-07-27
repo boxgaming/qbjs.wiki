@@ -50,7 +50,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[FreeFile](https://github.com/QB64Official/qb64/wiki/FREEFILE)|Full||
 |[Function](https://github.com/QB64Official/qb64/wiki/FUNCTION)|Full||
 |[Get](https://github.com/QB64Official/qb64/wiki/GET)|Full||
-|[Hex$](https://github.com/QB64Official/qb64/wiki/HEX$)|Full||
+|[Hex$](https://github.com/QB64Official/qb64/wiki/HEX$)|Partial|Negative inputs return a negative signed string.|
 |[If...Then](https://github.com/QB64Official/qb64/wiki/IF...THEN)|Partial|No support for "IF _(condition)_ GOTO"
 |[InKey$](https://github.com/QB64Official/qb64/wiki/INKEY$)|Full||
 |[Input](https://github.com/QB64Official/qb64/wiki/INPUT)|Full||
@@ -79,7 +79,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[MKL$](https://github.com/QB64Official/qb64/wiki/MKL$)|Full||
 |[MKS$](https://github.com/QB64Official/qb64/wiki/MKS$)|Full||
 |[Name](https://github.com/QB64Official/qb64/wiki/NAME)|Full||
-|[Oct$](https://github.com/QB64Official/qb64/wiki/OCT$)|Full||
+|[Oct$](https://github.com/QB64Official/qb64/wiki/OCT$)|Partial|Negative inputs return a negative signed string.|
 |[Open](https://github.com/QB64Official/qb64/wiki/OPEN)|Full||
 |[Paint](https://github.com/QB64Official/qb64/wiki/PAINT)|Partial|Tiling patterns are not currently supported for the fillColor parameter|
 |[Play](https://github.com/QB64Official/qb64/wiki/PLAY)|Full||
