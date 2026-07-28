@@ -154,6 +154,8 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_ClipboardImage (statement)](https://github.com/QB64Official/qb64/wiki/_CLIPBOARDIMAGE)|Full||
 |[_CommandCount](https://github.com/QB64Official/qb64/wiki/_COMMANDCOUNT)|Limited|Always returns 0. Included for compatibility.
 |[_Continue](https://github.com/QB64Official/qb64/wiki/_CONTINUE)|Full||
+|[_ControlChr (function)](https://github.com/QB64Official/qb64/wiki/_CONTROLCHR)|Full|_Available in 0.11.2_|
+|[_ControlChr (statement)](https://github.com/QB64Official/qb64/wiki/_CONTROLCHR-(function))|Full|_Available in 0.11.2_|
 |[_Cosh](https://github.com/QB64Official/qb64/wiki/_COSH)|Full||
 |_Cot|Full|_Undocumented QB64 keyword_|
 |[_Coth](https://github.com/QB64Official/qb64/wiki/_COTH)|Full||
