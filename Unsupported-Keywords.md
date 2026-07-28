@@ -165,8 +165,6 @@ _CONNECTIONADDRESS$ (TCP/IP function)|returns a connected user's STRING IP addre
 _CONSOLE (statement)|used to turn a console window OFF or ON or to designate _DEST _CONSOLE for output.|
 _CONSOLEINPUT (function)|fetches input data from a $CONSOLE window to be read later (both mouse and keyboard)|
 _CONSOLETITLE (statement)|creates the title of the console window using a literal or variable STRING.|
-_CONTROLCHR (statement)|OFF allows the control characters to be used as text characters. ON (default) can use them as commands.|
-_CONTROLCHR (function)|returns the current state of _CONTROLCHR as 1 when OFF and 0 when ON.|
 _COPYPALETTE (statement)|copies the color palette intensities from one 4 or 8 BPP image to another image.|
 _CV (function)|converts any _MK$ STRING value to the designated numerical type value.|
 _DEFINE (statement)|defines a range of variable names according to their first character as a data type.|
