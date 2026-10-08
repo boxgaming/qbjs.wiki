@@ -269,12 +269,14 @@ $UNSTABLE|exists as a way to allow usage of new language features before they ar
 $FORMAT|controls the code formatting behavior of the IDE and the -y command line switch (formatting mode).
 $USELIBRARY|used to include a library from the QB64-PE Libraries Pack add-on.
 _ADLER32|returns the Adler-32 checksum of any arbitrary string.
+_ARRAYCOPY|copies elements between arrays.
 _BRIGHTNESS32|returns the brightness value (HSB colorspace) of a given 32-bit ARGB color.
 _CAST|performs a C-like cast of a numerical value to a specified numerical type.
 _COMPILEDATE$|returns the date when a program was compiled.
 _COMPILETIME$|returns the time in the day when a program was compiled.
 _COMPILERVERSION$|returns the QB64-PE compiler version used to compile a program.
 _CRC32|returns the Crc-32 checksum of any arbitrary string.
+_DESKTOPREFRESHRATE|returns the vertical refresh rate (Hz) of the monitor currently displaying the application window
 _EMBEDDED$|used to recall the data of a file which was earlier embedded into the EXE file using the $EMBED metacommand.
 _FILES$|returns a file or directory name that matches the specified pattern.
 _HSB32|specifies a color using the HSB colorspace and returns the 32-bit ARGB color value representing the color with the specified hue, saturation and brightness.
@@ -282,6 +284,8 @@ _HSBA32|specifies a color using the HSB colorspace and returns the 32-bit ARGB c
 _HUE32|returns the hue value (HSB colorspace) of a given 32-bit ARGB color.
 _MD5$|returns the MD5 hash value of any arbitrary string.
 _MIDISOUNDBANK|enables _SNDOPEN to use an external FM Bank or SoundFont when playing MIDI files.
+_MOUSECURSOR|sets a custom hardware mouse cursor from an image handle.
+_MOUSEDISABLED|returns TRUE (-1) if the mouse cursor is in disabled/raw motion capture mode (_MOUSEHIDE _DISABLE).
 _OPENFILEDIALOG$|displays a standard dialog box that prompts the user to open a file.
 _RETAIN|preserves the current contents of dynamic arrays, when resizing or changing indices.
 _ROR|rotates the bits of a numerical value to the right.
@@ -296,5 +300,7 @@ _UFONTHEIGHT|returns the global glyph height (incl. ascender/descender) of a fon
 _ULINESPACING|returns the vertical line spacing (distance between two consecutive baselines) in pixels.
 _UPRINTWIDTH|returns the width in pixels of the text string specified.| 
 _UPRINTSTRING|prints ASCII / UNICODE text strings using graphic column and row coordinate positions.
-_WAVE|defines the waveform shape for a specified audio channel when used with SOUND or PLAY.|
+_UPTIME|returns application uptime as a high-resolution, monotonic double-precision floating-point number in seconds.
+_WAVE|defines the waveform shape for a specified audio channel when used with SOUND or PLAY.
+_WINDOWSIZELIMIT|restricts the user-resizable dimensions of the window to minimum and/or maximum width/height bounds.|
 
