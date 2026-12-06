@@ -139,7 +139,6 @@ $DEBUG (metacommand)|enables debugging features, allowing you to step through yo
 $ERROR (precompiler metacommand)|used to trigger compiler errors.|
 $EXEICON (Pre-Compiler Metacommand)|used with a .ICO icon file name to embed the image into the QB64 executable.|
 $LET (Pre-Compiler Metacommand)|used to set a flag variable for the precompiler.|
-$NOPREFIX (metacommand)|allows QB64-specific keywords to be used without the underscore prefix.|
 $RESIZE (Metacommand)|used with ON allows a user to resize the program window where OFF does not.|
 $SCREENHIDE ([QB64 [Metacommand]])|hides the program window from view.|
 $SCREENSHOW (QB64 Metacommand)|displays that program window after it was hidden by $SCREENHIDE.|
