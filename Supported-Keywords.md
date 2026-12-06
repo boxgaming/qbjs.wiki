@@ -206,6 +206,7 @@ The following table lists the QBasic and QB64 keywords that are currently suppor
 |[_MouseX](https://github.com/QB64Official/qb64/wiki/_MOUSEX)|Full||
 |[_MouseY](https://github.com/QB64Official/qb64/wiki/_MOUSEY)|Full||
 |[_NewImage](https://github.com/QB64Official/qb64/wiki/_NEWIMAGE)|Full||
+|[$NOPREFIX](https://github.com/QB64Official/qb64/wiki/$NOPREFIX)|Full|Keywords can be used with or without underscore prefixes in QBJS regardless of the $NOPREFIX setting|
 |[_Numlock](https://github.com/QB64Official/qb64/wiki/_NUMLOCK-(function))|Partial|Statement version not supported as browser security prevents changing the button state.
 |[_OS$](https://github.com/QB64Official/qb64/wiki/_OS$)|Full|Returns WEB as the OS and the name of the browser instead of the compiler bit format (e.g. [WEB][CHROME])|
 |[_Pi](https://github.com/QB64Official/qb64/wiki/_PI)|Full||
