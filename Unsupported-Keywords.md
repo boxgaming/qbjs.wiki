@@ -53,7 +53,7 @@ FREE (QB64 TIMER statement)|frees a numbered TIMER event in QB64.|
 GET (TCP/IP statement)|reads a connection port to return a value.|
 GET (graphics statement)|maps an area the current SCREEN video information and places it in an INTEGER arrays.|
 GOSUB (statement)|sends the program to a designated line label procedure in the main program.|[#237](https://github.com/boxgaming/qbjs/issues/237)
-GOTO (statement)|sends the program to a designated line number or line label in a procedure.||[#237](https://github.com/boxgaming/qbjs/issues/237)
+GOTO (statement)|sends the program to a designated line number or line label in a procedure.|[#237](https://github.com/boxgaming/qbjs/issues/237)
 INP (function)|returns a numerical value from a specified port register address. See Keyboard scancodes|
 IMP (logic operator)|is used to compare two numerical values bitwise.|
 INPUT$ (function)|returns a designated number of STRING bytes from the keyboard entry or a file number.|
