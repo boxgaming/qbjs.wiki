@@ -51,7 +51,7 @@ FIELD (statement)|defines the variable sizes to be written or read from a file.|
 _FRE (function)_|_returns the number of bytes of Memory available to running programs. (Not implemented in QB64)_|
 FREE (QB64 TIMER statement)|frees a numbered TIMER event in QB64.|
 GET (TCP/IP statement)|reads a connection port to return a value.|
-GET (graphics statement)|maps an area the current SCREEN video information and places it in an INTEGER arrays.|
+GET (graphics statement)|maps an area the current SCREEN video information and places it in an INTEGER arrays.|[#197](https://github.com/boxgaming/qbjs/issues/197)
 GOSUB (statement)|sends the program to a designated line label procedure in the main program.|[#237](https://github.com/boxgaming/qbjs/issues/237)
 GOTO (statement)|sends the program to a designated line number or line label in a procedure.|[#237](https://github.com/boxgaming/qbjs/issues/237)
 INP (function)|returns a numerical value from a specified port register address. See Keyboard scancodes|
@@ -96,7 +96,7 @@ _PLAY(n) (function)_|_returns the number of notes currently in the background mu
 PMAP (function)|returns the physical or WINDOW view graphic coordinates.|
 POKE (statement)|writes a numerical value to a specified segment address in memory.|
 PUT (TCP/IP statement)|sends raw data to a user's connection handle.|
-PUT (graphics statement)|places pixel data stored in an INTEGER array to a specified area of the SCREEN.|
+PUT (graphics statement)|places pixel data stored in an INTEGER array to a specified area of the SCREEN.|[#197](https://github.com/boxgaming/qbjs/issues/197)
 RANDOM (file mode)|creates a file or opens an existing file to GET and PUT records of a set byte size.|[#59](https://github.com/boxgaming/qbjs/issues/59)
 RESET (statement)|closes all files and writes the directory information to a diskette before it is removed from a disk drive.|
 RESUME (statement)|an ERROR Codes handling procedure exit that can send the program to a line number or the NEXT code line.|
