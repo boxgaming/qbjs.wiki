@@ -38,7 +38,6 @@ All data types from QBasic and QB64 (including custom types) are supported with 
 ### Flexible typing
 QBJS takes advantage of the fact that the underlying Javascript runtime is not strongly typed.  This allows for a more flexible variable assignment than would have been allowed in traditional QBasic.  For example, the following is valid in QBJS, but would cause an error in traditional QBasic:
 ```qbasic
-Dim a As Integer
 a = 3
 Print a
 
