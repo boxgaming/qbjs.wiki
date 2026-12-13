@@ -277,7 +277,7 @@ _COMPILERVERSION$|returns the QB64-PE compiler version used to compile a program
 _CRC32|returns the Crc-32 checksum of any arbitrary string.
 _DESKTOPREFRESHRATE|returns the vertical refresh rate (Hz) of the monitor currently displaying the application window
 _EMBEDDED$|used to recall the data of a file which was earlier embedded into the EXE file using the $EMBED metacommand.
-_FILEDATETIME$|returns the date and time when a file was last modified as a string. The format is "mm-dd-yyyy hh:mm:ss", which matches the format used by [DATE$](https://qb64phoenix.com/qb64wiki/index.php/DATE$) and [TIME$](https://qb64phoenix.com/qb64wiki/index.php/TIME$) functions.
+_FILEDATETIME$|returns the date and time when a file was last modified as a string. The format is "mm-dd-yyyy hh:mm:ss", which matches the format used by DATE$ and TIME$ functions.
 _FILELEN|returns the size of a file in bytes.
 _FILES$|returns a file or directory name that matches the specified pattern.
 _GETATTR|returns the size of a file in bytes.
